@@ -1,3 +1,4 @@
+import { Trailer } from "@/components/Trailer";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -17,13 +18,12 @@ export default function AlbumRecordingPage() {
       </Link>
       <h1 className="sr-only">Album Recording Behind the Scenes</h1>
       <div className="mt-8 w-full">
-        <iframe
-          className="aspect-video w-full bg-black"
-          src="https://www.youtube-nocookie.com/embed/1GjRDZwAsPY"
-          title="Kill the Painting — Album Recording Behind the Scenes"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-          allowFullScreen
+        <Trailer
+          youTubeId="1GjRDZwAsPY"
+          still={null}
+          stillAlt=""
+          filmTitle="Kill the Painting"
+          videoTitle="Kill the Painting — Album Recording Behind the Scenes"
         />
       </div>
     </main>

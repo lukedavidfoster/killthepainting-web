@@ -122,13 +122,12 @@ export default function Home() {
               <h3 className="font-display text-pink mb-8 text-3xl leading-tight sm:text-4xl lg:text-5xl">
                 TWO YEARS IN THE MAKING.
               </h3>
-              <iframe
-                className="aspect-video w-full"
-                src="https://www.youtube-nocookie.com/embed/CM-RmHYANlE"
-                title="Kill the Painting — Release Announcement Teaser"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
+              <Trailer
+                youTubeId="CM-RmHYANlE"
+                still={null}
+                stillAlt=""
+                filmTitle="Kill the Painting"
+                videoTitle="Kill the Painting — Release Announcement Teaser"
               />
               <p className="text-bone mt-6 text-[1.1rem] leading-[1.65] lg:text-[1.4rem]">
                 coming fucking soon.
@@ -152,14 +151,15 @@ export default function Home() {
               <span className="text-right">Store Coming Soon</span>
             </div>
             <figure className="@container w-full">
-              <iframe
-                className="mx-auto aspect-video w-full max-w-[42rem]"
-                src="https://www.youtube-nocookie.com/embed/IfS3z6lp4jM"
-                title="Human Designed - Hand Printed - 100% Cotton - Holistically Analog - Seductively Sexy."
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
+              <div className="mx-auto max-w-[42rem]">
+                <Trailer
+                  youTubeId="IfS3z6lp4jM"
+                  still={null}
+                  stillAlt=""
+                  filmTitle="Kill the Painting"
+                  videoTitle="Kill the Painting — Merch"
+                />
+              </div>
               <figcaption className="text-haze mt-5 text-[2.9cqw] leading-[1.65] whitespace-nowrap">
                 Human Designed - Hand Printed - 100% Cotton - Holistically Analog -
                 Seductively Sexy.

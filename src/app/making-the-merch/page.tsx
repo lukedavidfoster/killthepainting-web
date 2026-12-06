@@ -1,3 +1,4 @@
+import { Trailer } from "@/components/Trailer";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -17,13 +18,13 @@ export default function MakingTheMerchPage() {
       </Link>
       <h1 className="sr-only">Kill the Painting — Making the Merch</h1>
       <div className="mx-auto mt-8 max-w-[24rem]">
-        <iframe
-          className="aspect-[9/16] w-full bg-black"
-          src="https://www.youtube-nocookie.com/embed/ped-EoxUefs?fs=1&controls=1"
-          title="Kill the Painting — See How We Made the Merch"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-          allowFullScreen
+        <Trailer
+          youTubeId="ped-EoxUefs"
+          still={null}
+          stillAlt=""
+          filmTitle="Kill the Painting"
+          videoTitle="Kill the Painting — See How We Made the Merch"
+          portrait
         />
       </div>
     </main>
