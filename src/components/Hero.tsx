@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { TitleLockup } from "@/components/TitleLockup";
+import { Trailer } from "@/components/Trailer";
 import { film } from "@/content/film";
 import { publicAsset } from "@/lib/assets";
 
@@ -46,20 +47,23 @@ export function Hero() {
         <div className="flex w-full max-w-[34rem] flex-col items-center text-center lg:max-w-[52rem]">
           <div id="watch-the-movie" className="mt-9 w-full scroll-mt-28">
             <h2 className="caps text-pink mb-8 text-[0.74rem]">WATCH THE MOVIE</h2>
-            <iframe
-              className="mx-auto aspect-[9/16] w-full max-w-[24rem]"
-              src="https://www.youtube-nocookie.com/embed/aeKT0L2l1nE"
-              title="Kill the Painting — Watch the Movie"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
+            <div className="mx-auto w-full max-w-[24rem]">
+              <Trailer
+                youTubeId="aeKT0L2l1nE"
+                still={null}
+                stillAlt="Please Release Me teaser thumbnail"
+                filmTitle={film.title}
+                videoTitle="Kill the Painting — Please Release Me"
+                portrait
+              />
+            </div>
           </div>
 
           <a
-            href="/behind-the-scenes"
+            href="#watch"
             className="caps border-pink text-pink hover:bg-pink hover:text-night mt-9 inline-flex items-center gap-3 border-2 px-8 py-4 text-[0.72rem] transition-colors sm:text-[0.8rem] lg:gap-4 lg:px-10 lg:py-5 lg:text-[1rem]"
           >
-            BEHIND THE SCENES
+            WATCH TRAILER
             <svg
               width="11"
               height="13"
