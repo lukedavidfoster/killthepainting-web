@@ -75,6 +75,15 @@ export function Hero() {
             </div>
           </div>
 
+          <Image
+            src="/images/release-party-dec20.jpg"
+            alt="Kill the Painting release party and world premiere livestream, Sunday December 20 at The Gutter in Williamsburg. Doors 6 PM, screening 7 PM, Q&A and music jam after. $15 tickets. 200 N 14th St, Brooklyn, NY. Featuring Miss J and Swim Swanson."
+            width={1200}
+            height={1800}
+            sizes="(max-width: 432px) calc(100vw - 48px), 384px"
+            className="mt-9 h-auto w-full max-w-[24rem]"
+          />
+
           <a
             href="#watch"
             className="caps border-pink text-pink hover:bg-pink hover:text-night mt-9 inline-flex items-center gap-3 border-2 px-8 py-4 text-[0.72rem] transition-colors sm:text-[0.8rem] lg:gap-4 lg:px-10 lg:py-5 lg:text-[1rem]"
