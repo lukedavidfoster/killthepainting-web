@@ -156,18 +156,18 @@ export default function Home() {
                 Go to Store
               </Link>
             </div>
-            <figure className="mx-auto max-w-[42rem]">
+            <figure className="@container mx-auto max-w-[42rem]">
               <iframe
                 className="mx-auto aspect-video w-full max-w-[42rem]"
                 src="https://www.youtube-nocookie.com/embed/IfS3z6lp4jM"
-                title="Human Designed - Hand Printed - 100% Cotton - Completely Analog - Absolutely Sexy."
+                title="Human Designed - Hand Printed - 100% Cotton - Analog as Fuck - Seductively Sexy."
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
-              <figcaption className="text-haze mt-5 text-[1.1rem] leading-[1.65]">
-                Human Designed - Hand Printed - 100% Cotton - Completely Analog -
-                Absolutely Sexy.
+              <figcaption className="text-haze mt-5 text-[2.4cqw] leading-[1.65] whitespace-nowrap">
+                Human Designed - Hand Printed - 100% Cotton - Analog as Fuck - Seductively
+                Sexy.
               </figcaption>
             </figure>
             <p className="mt-10 text-center">
