@@ -80,7 +80,7 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="mx-auto w-fit max-w-full text-left">
+          <div className="mx-auto w-fit max-w-full text-center">
             <p
               id="live-premiere"
               className="font-display mt-9 flex items-center justify-center gap-2 text-[clamp(0.75rem,3.2vw,2rem)] leading-tight whitespace-nowrap text-white sm:gap-3"
@@ -98,7 +98,7 @@ export function Hero() {
             </p>
 
             <h3 className="font-display mt-9 text-[clamp(0.75rem,3.2vw,2rem)] leading-tight whitespace-nowrap text-white">
-              ATTEND THE PREMIERE
+              NYC PREMIERE
             </h3>
           </div>
           <p className="text-bone mt-6 max-w-[34rem] text-[1.1rem] leading-[1.65]">
