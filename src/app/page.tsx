@@ -156,7 +156,7 @@ export default function Home() {
                 Go to Store
               </Link>
             </div>
-            <figure className="@container mx-auto max-w-[42rem]">
+            <figure className="@container w-full">
               <iframe
                 className="mx-auto aspect-video w-full max-w-[42rem]"
                 src="https://www.youtube-nocookie.com/embed/IfS3z6lp4jM"
