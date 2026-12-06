@@ -75,6 +75,10 @@ export function Hero() {
             </div>
           </div>
 
+          <p className="font-display mt-9 text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">
+            WATCH THE LIVE PREMIERE.
+          </p>
+
           <a
             href="https://partiful.com/e/bEwyrg98ducalFlauSzJ?c=h8DgfzXp"
             aria-label="View the Kill the Painting release party on Partiful"
