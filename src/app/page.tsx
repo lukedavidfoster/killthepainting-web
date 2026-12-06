@@ -165,7 +165,7 @@ export default function Home() {
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
-              <figcaption className="text-haze mt-5 text-[2.4cqw] leading-[1.65] whitespace-nowrap">
+              <figcaption className="text-haze mt-5 text-[2.9cqw] leading-[1.65] whitespace-nowrap">
                 Human Designed - Hand Printed - 100% Cotton - Holistically Analog -
                 Seductively Sexy.
               </figcaption>
