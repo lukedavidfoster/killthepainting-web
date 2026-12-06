@@ -75,7 +75,7 @@ export function Hero() {
             </div>
           </div>
 
-          <p className="font-display mt-9 text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">
+          <p className="font-display mt-9 text-[clamp(0.75rem,3.6vw,2rem)] leading-tight whitespace-nowrap text-white">
             WATCH THE LIVE PREMIERE.
           </p>
 
