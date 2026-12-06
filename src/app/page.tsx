@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Hero } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
-import { BehindTheScenes } from "@/components/BehindTheScenes";
+import Link from "next/link";
 import { Trailer } from "@/components/Trailer";
 import { film } from "@/content/film";
 import { publicAsset } from "@/lib/assets";
@@ -112,61 +112,112 @@ export default function Home() {
         )}
 
         <section
-          id="behind-the-scenes"
-          aria-label="Behind the scenes"
+          id="announcement"
+          aria-label="Release announcement teaser"
           className="border-t border-white/8"
         >
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <BehindTheScenes />
+            <SectionLabel>Release announcement teaser</SectionLabel>
+            <div className="mx-auto max-w-[52rem] text-center">
+              <h3 className="font-display text-pink mb-8 text-3xl leading-tight sm:text-4xl lg:text-5xl">
+                TWO YEARS IN THE MAKING.
+              </h3>
+              <Trailer
+                youTubeId="CM-RmHYANlE"
+                still={null}
+                stillAlt=""
+                filmTitle="Kill the Painting"
+                videoTitle="Kill the Painting — Release Announcement Teaser"
+              />
+              <p className="text-bone mt-6 text-[1.1rem] leading-[1.65] lg:text-[1.4rem]">
+                coming fucking soon.
+              </p>
+            </div>
+            <p className="mt-16 text-center">
+              <Link
+                href="/behind-the-scenes"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (WATCH THE BEHIND THE SCENES)
+              </Link>
+            </p>
           </div>
         </section>
 
         <section id="merch" className="border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <SectionLabel>Merch</SectionLabel>
-            <figure className="mx-auto max-w-[42rem]">
-              <iframe
-                className="mx-auto aspect-video w-full max-w-[42rem]"
-                src="https://www.youtube-nocookie.com/embed/IfS3z6lp4jM"
-                title="Human Designed, Hand Printed, 100% Cotton, Sexy as Fuck."
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
-              <figcaption className="text-haze mt-5 text-[1.1rem] leading-[1.65]">
-                Human Designed, Hand Printed, 100% Cotton, Sexy as Fuck.
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
+              <h2>Merch</h2>
+              <span className="text-right">Store Coming Soon</span>
+            </div>
+            <figure className="@container w-full">
+              <div className="mx-auto max-w-[42rem]">
+                <Trailer
+                  youTubeId="IfS3z6lp4jM"
+                  still={null}
+                  stillAlt=""
+                  filmTitle="Kill the Painting"
+                  videoTitle="Kill the Painting — Merch"
+                />
+              </div>
+              <figcaption className="text-haze mt-5 text-[2.9cqw] leading-[1.65] whitespace-nowrap">
+                Human Designed - Hand Printed - 100% Cotton - Holistically Analog -
+                Seductively Sexy.
               </figcaption>
             </figure>
+            <p className="mt-5 text-right">
+              <Link
+                href="/gallery"
+                className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
+              >
+                VIEW GALLERY →
+              </Link>
+            </p>
+            <p className="mt-10 text-center">
+              <Link
+                href="/making-the-merch"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (SEE HOW WE MADE THEM)
+              </Link>
+            </p>
           </div>
         </section>
 
         <section id="soundtrack" className="border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <div>
-              <SectionLabel>Soundtrack</SectionLabel>
-            </div>
-
-            <figure className="mb-12">
-              <figcaption className="text-haze mb-5 max-w-[34rem] text-[1.1rem] leading-[1.65]">
-                Behind the Scenes Look:
-              </figcaption>
-              <iframe
-                className="mx-auto aspect-video w-full max-w-[42rem]"
-                src="https://www.youtube-nocookie.com/embed/1GjRDZwAsPY"
-                title="Behind the Scenes Look"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
-            </figure>
-
-            <p className="caps mx-auto max-w-[42rem] text-center text-[0.82rem]">
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
+              <h2>Soundtrack</h2>
               <a
                 href={film.links.soundtrack}
-                className="text-pink hover:text-bone underline underline-offset-4 transition-colors"
+                className="text-right underline underline-offset-4"
               >
-                LISTEN TO THE ORIGINAL SOUNDTRACK
+                LISTEN HERE →
               </a>
+            </div>
+
+            <a
+              href={film.links.soundtrack}
+              aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
+              className="mx-auto mb-10 block w-full max-w-[24rem]"
+            >
+              <Image
+                src="/images/original-soundtrack.png"
+                alt="Kill the Painting Original Soundtrack by David and the Lenny’s"
+                width={3000}
+                height={3000}
+                sizes="(max-width: 432px) calc(100vw - 48px), 384px"
+                className="h-auto w-full"
+              />
+            </a>
+
+            <p className="mt-8 text-center">
+              <Link
+                href="/album-recording"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (ALBUM RECORDING BEHIND THE SCENES)
+              </Link>
             </p>
           </div>
         </section>
