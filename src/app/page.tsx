@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Hero } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
-import { BehindTheScenes } from "@/components/BehindTheScenes";
+import Link from "next/link";
 import { Trailer } from "@/components/Trailer";
 import { film } from "@/content/film";
 import { publicAsset } from "@/lib/assets";
@@ -134,12 +134,14 @@ export default function Home() {
                 coming fucking soon.
               </p>
             </div>
-            <div id="behind-the-scenes" className="mt-16">
-              <h3 className="caps text-haze mb-6 text-center text-[0.82rem]">
-                (BEHIND THE SCENES)
-              </h3>
-              <BehindTheScenes />
-            </div>
+            <p className="mt-16 text-center">
+              <Link
+                href="/behind-the-scenes"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (WATCH THE BEHIND THE SCENES)
+              </Link>
+            </p>
           </div>
         </section>
 
