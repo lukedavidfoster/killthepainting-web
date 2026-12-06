@@ -101,17 +101,6 @@ export function Hero() {
               NYC PREMIERE
             </h3>
           </div>
-          <p className="text-bone mt-6 max-w-[34rem] text-justify text-[1.1rem] leading-[1.65]">
-            Join us for a live screening and release party in Brooklyn, NY on December 20.
-            Doors at 6 PM, screening at 7 PM, Q&amp;A and music jam afterward.
-          </p>
-          <a
-            href="https://partiful.com/e/bEwyrg98ducalFlauSzJ?c=h8DgfzXp"
-            className="caps text-pink hover:text-bone mt-4 text-[0.9rem] underline underline-offset-4 transition-colors"
-          >
-            Get Tickets
-          </a>
-
           <a
             href="https://partiful.com/e/bEwyrg98ducalFlauSzJ?c=h8DgfzXp"
             aria-label="View the Kill the Painting release party on Partiful"
@@ -125,6 +114,17 @@ export function Hero() {
               sizes="(max-width: 432px) calc(100vw - 48px), 384px"
               className="h-auto w-full"
             />
+          </a>
+
+          <p className="text-bone mt-6 max-w-[34rem] text-justify text-[1.1rem] leading-[1.65]">
+            Join us for a live screening and release party in Brooklyn, NY on December 20.
+            Doors at 6 PM, screening at 7 PM, Q&amp;A and music jam afterward.
+          </p>
+          <a
+            href="https://partiful.com/e/bEwyrg98ducalFlauSzJ?c=h8DgfzXp"
+            className="caps text-pink hover:text-bone mt-4 text-[0.9rem] underline underline-offset-4 transition-colors"
+          >
+            Get Tickets
           </a>
 
           <a
