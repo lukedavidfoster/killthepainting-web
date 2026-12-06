@@ -46,7 +46,9 @@ export function Hero() {
 
         <div className="flex w-full max-w-[34rem] flex-col items-center text-center lg:max-w-[52rem]">
           <div id="watch-the-movie" className="mt-9 w-full scroll-mt-28">
-            <h2 className="caps text-pink mb-8 text-[0.74rem]">WATCH THE MOVIE</h2>
+            <h2 className="font-display text-pink mb-8 text-3xl leading-tight sm:text-4xl lg:text-5xl">
+              THE WAIT IS OVER.
+            </h2>
             <div className="mx-auto w-full max-w-[24rem]">
               <Trailer
                 youTubeId="aeKT0L2l1nE"
