@@ -97,7 +97,7 @@ export function Hero() {
               </svg>
             </p>
 
-            <h3 className="font-display mt-9 text-[clamp(0.75rem,3.2vw,2rem)] leading-tight whitespace-nowrap text-white">
+            <h3 className="font-display mt-9 text-[clamp(1.5rem,4vw,2.5rem)] leading-tight whitespace-nowrap text-white">
               NYC PREMIERE
             </h3>
           </div>
@@ -116,16 +116,17 @@ export function Hero() {
             />
           </a>
 
+          <a
+            href="https://partiful.com/e/bEwyrg98ducalFlauSzJ?c=h8DgfzXp"
+            className="caps text-pink hover:text-bone mt-2 block w-full max-w-[24rem] text-left text-[0.9rem] underline underline-offset-4 transition-colors"
+          >
+            Get Tickets
+          </a>
+
           <p className="text-bone mt-6 max-w-[34rem] text-justify text-[1.1rem] leading-[1.65]">
             Join us for a live screening and release party in Brooklyn, NY on December 20.
             Doors at 6 PM, screening at 7 PM, Q&amp;A and music jam afterward.
           </p>
-          <a
-            href="https://partiful.com/e/bEwyrg98ducalFlauSzJ?c=h8DgfzXp"
-            className="caps text-pink hover:text-bone mt-4 text-[0.9rem] underline underline-offset-4 transition-colors"
-          >
-            Get Tickets
-          </a>
 
           <a
             href="#watch"
