@@ -193,16 +193,14 @@ export default function Home() {
               <SectionLabel>Soundtrack</SectionLabel>
             </div>
 
-            <figure className="mb-12">
-              <iframe
-                className="mx-auto aspect-video w-full max-w-[42rem]"
-                src="https://www.youtube-nocookie.com/embed/1GjRDZwAsPY"
-                title="Behind the Scenes Look"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
-            </figure>
+            <Image
+              src="/images/original-soundtrack.png"
+              alt="Kill the Painting Original Soundtrack by David and the Lenny’s"
+              width={3000}
+              height={3000}
+              sizes="(max-width: 640px) calc(100vw - 48px), 544px"
+              className="mx-auto mb-10 h-auto w-full max-w-[34rem]"
+            />
 
             <p className="caps mx-auto max-w-[42rem] text-center text-[0.82rem]">
               <a
@@ -211,6 +209,14 @@ export default function Home() {
               >
                 LISTEN TO THE ORIGINAL SOUNDTRACK
               </a>
+            </p>
+            <p className="mt-8 text-center">
+              <Link
+                href="/album-recording"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (ALBUM RECORDING BEHIND THE SCENES)
+              </Link>
             </p>
           </div>
         </section>
