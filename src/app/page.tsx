@@ -161,6 +161,14 @@ export default function Home() {
                 Human Designed, Hand Printed, 100% Cotton, Sexy as Fuck.
               </figcaption>
             </figure>
+            <p className="mt-10 text-center">
+              <Link
+                href="/making-the-merch"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (SEE HOW WE MADE THEM)
+              </Link>
+            </p>
           </div>
         </section>
 
