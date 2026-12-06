@@ -97,14 +97,14 @@ export function Hero() {
               </svg>
             </p>
 
-            <h3 className="font-display mt-9 text-[clamp(1.5rem,4vw,2.5rem)] leading-tight whitespace-nowrap text-white">
+            <h3 className="font-display mt-9 text-[clamp(2rem,5vw,3rem)] leading-tight whitespace-nowrap text-white">
               NYC PREMIERE
             </h3>
           </div>
           <a
             href="https://partiful.com/e/bEwyrg98ducalFlauSzJ?c=h8DgfzXp"
             aria-label="View the Kill the Painting release party on Partiful"
-            className="mt-9 block w-full max-w-[24rem]"
+            className="mt-3 block w-full max-w-[24rem]"
           >
             <Image
               src="/images/release-party-dec20.jpg"
