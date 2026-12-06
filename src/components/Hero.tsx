@@ -96,6 +96,9 @@ export function Hero() {
             </svg>
           </p>
 
+          <h3 className="font-display mt-9 text-[clamp(0.75rem,3.2vw,2rem)] leading-tight whitespace-nowrap text-white">
+            ATTEND THE PREMIERE
+          </h3>
           <p className="text-bone mt-6 max-w-[34rem] text-[1.1rem] leading-[1.65]">
             Join us for a live screening and release party at The Gutter in Williamsburg,
             Brooklyn, NY, on December 20. Doors at 6 PM, screening at 7 PM, with a Q&amp;A
