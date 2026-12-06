@@ -46,7 +46,7 @@ export function Hero() {
 
         <div className="flex w-full max-w-[34rem] flex-col items-center text-center lg:max-w-[52rem]">
           <div id="watch-the-movie" className="mt-9 w-full scroll-mt-28">
-            <h2 className="font-display mb-4 text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">
+            <h2 className="font-display text-pink mb-4 text-3xl leading-tight sm:text-4xl lg:text-5xl">
               THE WAIT IS OVER.
             </h2>
             <p className="caps text-bone mb-8 text-[0.9rem] sm:text-[1.1rem]">
