@@ -61,7 +61,7 @@ export function Hero() {
               <div className="px-[2.85%] pt-[2.41%]">
                 <div className="relative">
                   <Trailer
-                    youTubeId="aeKT0L2l1nE"
+                    youTubeId="DVgcdMSuCLI"
                     still={null}
                     stillAlt="Please Release Me teaser thumbnail"
                     filmTitle={film.title}
