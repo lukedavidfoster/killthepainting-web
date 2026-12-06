@@ -101,10 +101,9 @@ export function Hero() {
               NYC PREMIERE
             </h3>
           </div>
-          <p className="text-bone mt-6 max-w-[34rem] text-[1.1rem] leading-[1.65]">
-            Join us for a live screening and release party at The Gutter in Williamsburg,
-            Brooklyn, NY, on December 20. Doors at 6 PM, screening at 7 PM, with a Q&amp;A
-            and music jam afterward.
+          <p className="text-bone mt-6 max-w-[34rem] text-justify text-[1.1rem] leading-[1.65]">
+            Join us for a live screening and release party in Brooklyn, NY on December 20.
+            Doors at 6 PM, screening at 7 PM, Q&amp;A and music jam afterward.
           </p>
           <a
             href="https://partiful.com/e/bEwyrg98ducalFlauSzJ?c=h8DgfzXp"
