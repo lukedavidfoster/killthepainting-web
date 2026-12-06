@@ -53,10 +53,7 @@ export function Hero() {
               COMING DECEMBER 20.
             </p>
             <h3 className="caps text-pink mb-8 text-[0.74rem]">
-              <a
-                href="#live-premiere"
-                className="hover:text-bone transition-colors"
-              >
+              <a href="#live-premiere" className="hover:text-bone transition-colors">
                 WATCH THE MOVIE
               </a>
             </h3>
@@ -85,9 +82,18 @@ export function Hero() {
 
           <p
             id="live-premiere"
-            className="font-display mt-9 text-[clamp(0.75rem,3.6vw,2rem)] leading-tight whitespace-nowrap text-white"
+            className="font-display mt-9 flex items-center justify-center gap-2 text-[clamp(0.75rem,3.2vw,2rem)] leading-tight whitespace-nowrap text-white sm:gap-3"
           >
             WATCH THE LIVE PREMIERE.
+            <svg
+              viewBox="0 0 24 24"
+              className="h-[1em] w-[1.4em] shrink-0"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect x="1" y="4" width="22" height="16" rx="4" fill="currentColor" />
+              <path d="M10 8l6 4-6 4z" fill="#141416" />
+            </svg>
           </p>
 
           <p className="text-bone mt-6 max-w-[34rem] text-[1.1rem] leading-[1.65]">
