@@ -183,8 +183,14 @@ export default function Home() {
 
         <section id="soundtrack" className="border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <div>
-              <SectionLabel>Soundtrack</SectionLabel>
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
+              <h2>Soundtrack</h2>
+              <a
+                href={film.links.soundtrack}
+                className="text-right underline underline-offset-4"
+              >
+                LISTEN HERE
+              </a>
             </div>
 
             <Image
@@ -196,14 +202,6 @@ export default function Home() {
               className="mx-auto mb-10 h-auto w-full max-w-[34rem]"
             />
 
-            <p className="caps mx-auto max-w-[42rem] text-center text-[0.82rem]">
-              <a
-                href={film.links.soundtrack}
-                className="text-pink hover:text-bone underline underline-offset-4 transition-colors"
-              >
-                LISTEN TO THE ORIGINAL SOUNDTRACK
-              </a>
-            </p>
             <p className="mt-8 text-center">
               <Link
                 href="/album-recording"
