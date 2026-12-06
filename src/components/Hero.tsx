@@ -53,15 +53,23 @@ export function Hero() {
               COMING DECEMBER 20.
             </p>
             <div className="mx-auto w-full max-w-[24rem] bg-white p-3 sm:p-4">
-              <Trailer
-                youTubeId="aeKT0L2l1nE"
-                still={null}
-                stillAlt="Please Release Me teaser thumbnail"
-                filmTitle={film.title}
-                videoTitle="Kill the Painting — Please Release Me"
-                portrait
-                autoPlay
-              />
+              <div className="relative">
+                <Trailer
+                  youTubeId="aeKT0L2l1nE"
+                  still={null}
+                  stillAlt="Please Release Me teaser thumbnail"
+                  filmTitle={film.title}
+                  videoTitle="Kill the Painting — Please Release Me"
+                  portrait
+                  autoPlay
+                />
+                <p className="pointer-events-none absolute inset-x-0 bottom-2 px-1 text-center font-[Arial,sans-serif] text-[clamp(0.75rem,3.5vw,1.15rem)] leading-tight font-bold text-white [text-shadow:0_1px_3px_rgb(0_0_0/70%)]">
+                  starring Michael Pezzuto
+                </p>
+              </div>
+              <p className="pt-1 text-center font-[Arial,sans-serif] text-[clamp(0.75rem,3.5vw,1.15rem)] leading-tight font-bold text-black">
+                a film by Luke David Foster
+              </p>
             </div>
           </div>
 
