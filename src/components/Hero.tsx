@@ -49,13 +49,13 @@ export function Hero() {
             <h2 className="font-display text-pink mb-4 text-3xl leading-tight sm:text-4xl lg:text-5xl">
               THE WAIT IS OVER.
             </h2>
-            <p className="caps text-bone mb-8 text-[0.9rem] sm:text-[1.1rem]">
+            <p className="caps text-bone mb-4 text-[0.9rem] sm:text-[1.1rem]">
               COMING DECEMBER 20.
             </p>
             <h3 className="caps text-pink mb-8 text-[0.74rem]">
               <a
                 href="#live-premiere"
-                className="hover:text-bone underline underline-offset-4 transition-colors"
+                className="hover:text-bone transition-colors"
               >
                 WATCH THE MOVIE
               </a>
