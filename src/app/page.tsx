@@ -134,16 +134,12 @@ export default function Home() {
                 coming fucking soon.
               </p>
             </div>
-          </div>
-        </section>
-
-        <section
-          id="behind-the-scenes"
-          aria-label="Behind the scenes"
-          className="border-t border-white/8"
-        >
-          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <BehindTheScenes />
+            <div id="behind-the-scenes" className="mt-16">
+              <h3 className="caps text-haze mb-6 text-center text-[0.82rem]">
+                (BEHIND THE SCENES)
+              </h3>
+              <BehindTheScenes />
+            </div>
           </div>
         </section>
 
