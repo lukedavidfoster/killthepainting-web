@@ -193,14 +193,20 @@ export default function Home() {
               </a>
             </div>
 
-            <Image
-              src="/images/original-soundtrack.png"
-              alt="Kill the Painting Original Soundtrack by David and the Lenny’s"
-              width={3000}
-              height={3000}
-              sizes="(max-width: 640px) calc(100vw - 48px), 544px"
-              className="mx-auto mb-10 h-auto w-full max-w-[34rem]"
-            />
+            <a
+              href={film.links.soundtrack}
+              aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
+              className="mx-auto mb-10 block w-full max-w-[24rem]"
+            >
+              <Image
+                src="/images/original-soundtrack.png"
+                alt="Kill the Painting Original Soundtrack by David and the Lenny’s"
+                width={3000}
+                height={3000}
+                sizes="(max-width: 432px) calc(100vw - 48px), 384px"
+                className="h-auto w-full"
+              />
+            </a>
 
             <p className="mt-8 text-center">
               <Link
