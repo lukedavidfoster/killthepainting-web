@@ -132,8 +132,8 @@ export const film = {
 export const sections = [
   { id: "top", label: "Home" },
   { id: "watch-the-movie", label: "WATCH THE MOVIE" },
-  { id: "about", label: "About" },
   { id: "announcement", label: "Release Announcement Teaser" },
+  { id: "about", label: "About" },
   { id: "merch", label: "Merch" },
   { id: "soundtrack", label: "Soundtrack" },
   { id: "credits", label: "Credits" },

@@ -29,6 +29,39 @@ export default function Home() {
       <main>
         <Hero />
 
+        <section
+          id="announcement"
+          aria-label="Release announcement teaser"
+          className="border-t border-white/8"
+        >
+          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
+            <SectionLabel>Release announcement teaser</SectionLabel>
+            <div className="mx-auto max-w-[52rem] text-center">
+              <h3 className="font-display text-pink mb-8 text-3xl leading-tight sm:text-4xl lg:text-5xl">
+                TWO YEARS IN THE MAKING.
+              </h3>
+              <Trailer
+                youTubeId="CM-RmHYANlE"
+                still={null}
+                stillAlt=""
+                filmTitle="Kill the Painting"
+                videoTitle="Kill the Painting — Release Announcement Teaser"
+              />
+              <p className="text-bone mt-6 text-[1.1rem] leading-[1.65] lg:text-[1.4rem]">
+                coming fucking soon.
+              </p>
+            </div>
+            <p className="mt-16 text-center">
+              <Link
+                href="/behind-the-scenes"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (WATCH THE BEHIND THE SCENES)
+              </Link>
+            </p>
+          </div>
+        </section>
+
         {/* About and trailer sit together: the frame on the left, the pitch on
             the right, the way the key art pairs image with type. */}
         <section id="about" className="bg-ink border-t border-white/8">
@@ -110,39 +143,6 @@ export default function Home() {
             </ul>
           </section>
         )}
-
-        <section
-          id="announcement"
-          aria-label="Release announcement teaser"
-          className="border-t border-white/8"
-        >
-          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <SectionLabel>Release announcement teaser</SectionLabel>
-            <div className="mx-auto max-w-[52rem] text-center">
-              <h3 className="font-display text-pink mb-8 text-3xl leading-tight sm:text-4xl lg:text-5xl">
-                TWO YEARS IN THE MAKING.
-              </h3>
-              <Trailer
-                youTubeId="CM-RmHYANlE"
-                still={null}
-                stillAlt=""
-                filmTitle="Kill the Painting"
-                videoTitle="Kill the Painting — Release Announcement Teaser"
-              />
-              <p className="text-bone mt-6 text-[1.1rem] leading-[1.65] lg:text-[1.4rem]">
-                coming fucking soon.
-              </p>
-            </div>
-            <p className="mt-16 text-center">
-              <Link
-                href="/behind-the-scenes"
-                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
-              >
-                (WATCH THE BEHIND THE SCENES)
-              </Link>
-            </p>
-          </div>
-        </section>
 
         <section id="merch" className="border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
