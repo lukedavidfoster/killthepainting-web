@@ -58,7 +58,7 @@ export function Hero() {
               </a>
             </h3>
             <div className="@container mx-auto w-full max-w-[24rem] bg-white">
-              <div className="px-[3.52%] pt-[2.98%]">
+              <div className="px-[3.17%] pt-[2.68%]">
                 <div className="relative">
                   <Trailer
                     youTubeId="aeKT0L2l1nE"
