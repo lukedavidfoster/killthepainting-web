@@ -151,13 +151,13 @@ export default function Home() {
               <h2>Merch</h2>
               <Link
                 href="/gallery"
-                className="text-center underline-offset-4 hover:underline"
+                className="text-center underline underline-offset-4"
               >
                 Gallery
               </Link>
               <Link
                 href="/store"
-                className="text-right underline-offset-4 hover:underline"
+                className="text-right underline underline-offset-4"
               >
                 Go to Store
               </Link>
