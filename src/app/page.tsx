@@ -192,7 +192,7 @@ export default function Home() {
                 href={film.links.soundtrack}
                 className="text-right underline underline-offset-4"
               >
-                LISTEN HERE
+                LISTEN HERE →
               </a>
             </div>
 
