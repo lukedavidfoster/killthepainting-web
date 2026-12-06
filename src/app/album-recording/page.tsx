@@ -16,7 +16,7 @@ export default function AlbumRecordingPage() {
         ← Back to Soundtrack
       </Link>
       <h1 className="sr-only">Album Recording Behind the Scenes</h1>
-      <div className="mx-auto mt-8 max-w-[42rem]">
+      <div className="mt-8 w-full">
         <iframe
           className="aspect-video w-full bg-black"
           src="https://www.youtube-nocookie.com/embed/1GjRDZwAsPY"
