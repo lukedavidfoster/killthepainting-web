@@ -55,6 +55,7 @@ export function Hero() {
                 filmTitle={film.title}
                 videoTitle="Kill the Painting — Please Release Me"
                 portrait
+                autoPlay
               />
             </div>
           </div>

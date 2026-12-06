@@ -11,11 +11,12 @@ type Props = {
   filmTitle: string;
   portrait?: boolean;
   videoTitle?: string;
+  autoPlay?: boolean;
 };
 
 /**
- * A facade in front of the YouTube embed. The iframe mounts on click only, so
- * the page does not pay for three third-party connections on load.
+ * Show a thumbnail until clicked, or mount a muted player immediately when
+ * autoplay is requested.
  */
 export function Trailer({
   youTubeId,
@@ -24,8 +25,9 @@ export function Trailer({
   filmTitle,
   portrait = false,
   videoTitle,
+  autoPlay = false,
 }: Props) {
-  const [playing, setPlaying] = useState(false);
+  const [playing, setPlaying] = useState(autoPlay);
   const title = videoTitle ?? `${filmTitle} trailer`;
   const pending = youTubeId.startsWith("TODO");
   const frame =
@@ -38,7 +40,7 @@ export function Trailer({
       {playing ? (
         <iframe
           className="absolute inset-0 h-full w-full"
-          src={`https://www.youtube-nocookie.com/embed/${youTubeId}?autoplay=1&rel=0&modestbranding=1`}
+          src={`https://www.youtube-nocookie.com/embed/${youTubeId}?autoplay=1&playsinline=1&rel=0${autoPlay ? "&mute=1" : ""}`}
           title={title}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
