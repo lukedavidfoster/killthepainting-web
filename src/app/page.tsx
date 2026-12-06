@@ -152,9 +152,9 @@ export default function Home() {
               <Link href="/gallery" className="text-center underline underline-offset-4">
                 Gallery
               </Link>
-              <Link href="/store" className="text-right underline underline-offset-4">
-                Go to Store
-              </Link>
+              <span className="text-right underline underline-offset-4">
+                Store Coming Soon
+              </span>
             </div>
             <figure className="@container w-full">
               <iframe
