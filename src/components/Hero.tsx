@@ -52,7 +52,7 @@ export function Hero() {
             <p className="caps text-bone mb-8 text-[0.9rem] sm:text-[1.1rem]">
               COMING DECEMBER 20.
             </p>
-            <div className="mx-auto w-full max-w-[24rem]">
+            <div className="mx-auto w-full max-w-[24rem] bg-white p-3 sm:p-4">
               <Trailer
                 youTubeId="aeKT0L2l1nE"
                 still={null}
