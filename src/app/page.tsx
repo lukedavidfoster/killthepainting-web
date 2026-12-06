@@ -149,9 +149,7 @@ export default function Home() {
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
               <h2>Merch</h2>
-              <span className="text-right underline underline-offset-4">
-                Store Coming Soon
-              </span>
+              <span className="text-right">Store Coming Soon</span>
             </div>
             <figure className="@container w-full">
               <iframe
