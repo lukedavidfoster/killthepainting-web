@@ -149,16 +149,10 @@ export default function Home() {
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div className="caps text-pink mb-8 grid grid-cols-3 items-start gap-2 text-[0.74rem]">
               <h2>Merch</h2>
-              <Link
-                href="/gallery"
-                className="text-center underline underline-offset-4"
-              >
+              <Link href="/gallery" className="text-center underline underline-offset-4">
                 Gallery
               </Link>
-              <Link
-                href="/store"
-                className="text-right underline underline-offset-4"
-              >
+              <Link href="/store" className="text-right underline underline-offset-4">
                 Go to Store
               </Link>
             </div>
