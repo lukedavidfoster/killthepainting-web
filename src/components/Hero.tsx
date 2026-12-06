@@ -53,7 +53,7 @@ export function Hero() {
               COMING DECEMBER 20.
             </p>
             <div className="@container mx-auto w-full max-w-[24rem] bg-white">
-              <div className="px-[4.14%] pt-[4.92%]">
+              <div className="px-[3%] pt-[3.5%]">
                 <div className="relative">
                   <Trailer
                     youTubeId="aeKT0L2l1nE"
