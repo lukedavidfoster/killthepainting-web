@@ -75,14 +75,20 @@ export function Hero() {
             </div>
           </div>
 
-          <Image
-            src="/images/release-party-dec20.jpg"
-            alt="Kill the Painting release party and world premiere livestream, Sunday December 20 at The Gutter in Williamsburg. Doors 6 PM, screening 7 PM, Q&A and music jam after. $15 tickets. 200 N 14th St, Brooklyn, NY. Featuring Miss J and Swim Swanson."
-            width={1200}
-            height={1800}
-            sizes="(max-width: 432px) calc(100vw - 48px), 384px"
-            className="mt-9 h-auto w-full max-w-[24rem]"
-          />
+          <a
+            href="https://partiful.com/e/bEwyrg98ducalFlauSzJ?c=h8DgfzXp"
+            aria-label="View the Kill the Painting release party on Partiful"
+            className="mt-9 block w-full max-w-[24rem]"
+          >
+            <Image
+              src="/images/release-party-dec20.jpg"
+              alt="Kill the Painting release party and world premiere livestream, Sunday December 20 at The Gutter in Williamsburg. Doors 6 PM, screening 7 PM, Q&A and music jam after. $15 tickets. 200 N 14th St, Brooklyn, NY. Featuring Miss J and Swim Swanson."
+              width={1200}
+              height={1800}
+              sizes="(max-width: 432px) calc(100vw - 48px), 384px"
+              className="h-auto w-full"
+            />
+          </a>
 
           <a
             href="#watch"
