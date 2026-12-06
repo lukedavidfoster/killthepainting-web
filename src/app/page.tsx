@@ -147,11 +147,8 @@ export default function Home() {
 
         <section id="merch" className="border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <div className="caps text-pink mb-8 grid grid-cols-3 items-start gap-2 text-[0.74rem]">
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
               <h2>Merch</h2>
-              <Link href="/gallery" className="text-center underline underline-offset-4">
-                Gallery
-              </Link>
               <span className="text-right underline underline-offset-4">
                 Store Coming Soon
               </span>
@@ -170,6 +167,14 @@ export default function Home() {
                 Seductively Sexy.
               </figcaption>
             </figure>
+            <p className="mt-5 text-right">
+              <Link
+                href="/gallery"
+                className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
+              >
+                VIEW GALLERY →
+              </Link>
+            </p>
             <p className="mt-10 text-center">
               <Link
                 href="/making-the-merch"
