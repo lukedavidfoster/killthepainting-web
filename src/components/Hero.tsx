@@ -44,19 +44,16 @@ export function Hero() {
         </div>
 
         <div className="flex w-full max-w-[34rem] flex-col items-center text-center lg:max-w-[52rem]">
-          <div id="announcement" className="mt-9 w-full scroll-mt-28">
+          <div id="watch-the-movie" className="mt-9 w-full scroll-mt-28">
+            <h2 className="caps text-pink mb-8 text-[0.74rem]">WATCH THE MOVIE</h2>
             <iframe
-              className="aspect-video w-full"
-              src="https://www.youtube-nocookie.com/embed/CM-RmHYANlE"
-              title="Kill the Painting announcement"
+              className="mx-auto aspect-[9/16] w-full max-w-[24rem]"
+              src="https://www.youtube-nocookie.com/embed/aeKT0L2l1nE"
+              title="Kill the Painting — Watch the Movie"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
             />
           </div>
-
-          <p className="text-bone mt-6 text-[1.1rem] leading-[1.65] lg:text-[1.4rem]">
-            coming fucking soon.
-          </p>
 
           <a
             href="#behind-the-scenes"

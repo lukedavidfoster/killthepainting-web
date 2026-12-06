@@ -112,6 +112,32 @@ export default function Home() {
         )}
 
         <section
+          id="announcement"
+          aria-label="Release announcement teaser"
+          className="border-t border-white/8"
+        >
+          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
+            <SectionLabel>Release announcement teaser</SectionLabel>
+            <div className="mx-auto max-w-[52rem] text-center">
+              <h3 className="font-display text-pink mb-8 text-3xl leading-tight sm:text-4xl lg:text-5xl">
+                TWO YEARS IN THE MAKING.
+              </h3>
+              <iframe
+                className="aspect-video w-full"
+                src="https://www.youtube-nocookie.com/embed/CM-RmHYANlE"
+                title="Kill the Painting — Release Announcement Teaser"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+              <p className="text-bone mt-6 text-[1.1rem] leading-[1.65] lg:text-[1.4rem]">
+                coming fucking soon.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section
           id="behind-the-scenes"
           aria-label="Behind the scenes"
           className="border-t border-white/8"
