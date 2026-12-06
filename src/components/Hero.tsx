@@ -46,9 +46,12 @@ export function Hero() {
 
         <div className="flex w-full max-w-[34rem] flex-col items-center text-center lg:max-w-[52rem]">
           <div id="watch-the-movie" className="mt-9 w-full scroll-mt-28">
-            <h2 className="font-display text-pink mb-8 text-3xl leading-tight sm:text-4xl lg:text-5xl">
+            <h2 className="font-display mb-4 text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">
               THE WAIT IS OVER.
             </h2>
+            <p className="caps text-bone mb-8 text-[0.9rem] sm:text-[1.1rem]">
+              COMING DECEMBER 20.
+            </p>
             <div className="mx-auto w-full max-w-[24rem]">
               <Trailer
                 youTubeId="aeKT0L2l1nE"
@@ -66,7 +69,7 @@ export function Hero() {
             href="#watch"
             className="caps border-pink text-pink hover:bg-pink hover:text-night mt-9 inline-flex items-center gap-3 border-2 px-8 py-4 text-[0.72rem] transition-colors sm:text-[0.8rem] lg:gap-4 lg:px-10 lg:py-5 lg:text-[1rem]"
           >
-            WATCH TRAILER
+            WATCH THE TRAILER
             <svg
               width="11"
               height="13"
