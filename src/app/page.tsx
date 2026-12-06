@@ -147,7 +147,21 @@ export default function Home() {
 
         <section id="merch" className="border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <SectionLabel>Merch</SectionLabel>
+            <div className="caps text-pink mb-8 grid grid-cols-3 items-start gap-2 text-[0.74rem]">
+              <h2>Merch</h2>
+              <Link
+                href="/gallery"
+                className="text-center underline-offset-4 hover:underline"
+              >
+                Gallery
+              </Link>
+              <Link
+                href="/store"
+                className="text-right underline-offset-4 hover:underline"
+              >
+                Go to Store
+              </Link>
+            </div>
             <figure className="mx-auto max-w-[42rem]">
               <iframe
                 className="mx-auto aspect-video w-full max-w-[42rem]"
