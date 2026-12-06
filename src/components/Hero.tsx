@@ -52,6 +52,7 @@ export function Hero() {
             <p className="caps text-bone mb-8 text-[0.9rem] sm:text-[1.1rem]">
               COMING DECEMBER 20.
             </p>
+            <h3 className="caps text-pink mb-8 text-[0.74rem]">WATCH THE MOVIE</h3>
             <div className="@container mx-auto w-full max-w-[24rem] bg-white">
               <div className="px-[3.52%] pt-[2.98%]">
                 <div className="relative">
