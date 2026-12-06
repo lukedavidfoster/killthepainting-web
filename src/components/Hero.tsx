@@ -54,7 +54,7 @@ export function Hero() {
             </p>
             <h3 className="caps text-pink mb-8 text-[0.74rem]">
               <a href="#live-premiere" className="hover:text-bone transition-colors">
-                WATCH THE MOVIE
+                WATCH THE MOVIE.
               </a>
             </h3>
             <div className="@container mx-auto w-full max-w-[24rem] bg-white">
