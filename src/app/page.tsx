@@ -234,7 +234,7 @@ export default function Home() {
                   <div>
                     <dt className="caps text-haze text-[0.65rem]">Recorded at</dt>
                     <dd className="text-bone mt-1 text-[1rem] leading-snug">
-                      BROTHERS WASH AND DRY,
+                      Brothers Wash and Dry,
                       <br />
                       Ridgewood, Queens, NY.
                     </dd>
