@@ -192,7 +192,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="soundtrack" className="border-t border-white/8">
+        <section id="soundtrack" className="bg-ink border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
               <h2>Soundtrack</h2>
@@ -287,7 +287,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section aria-label="Film posters" className="border-t border-white/8">
+        <section aria-label="Film posters" className="bg-ink border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div
               aria-label="Film poster triptych"
