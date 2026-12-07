@@ -169,7 +169,7 @@ export default function Home() {
                   <span className="block">100% Cotton, Seductively Sexy,</span>
                 </p>
                 <div className="mt-6 text-right">
-                  <p className="caps text-bone mb-3 text-[0.82rem]">
+                  <p className="caps text-bone mb-3 text-[1.1rem] leading-[1.5] sm:text-[1.5rem] lg:text-[1.8rem]">
                     KILL THE PAINTING TEES
                   </p>
                   <Link
