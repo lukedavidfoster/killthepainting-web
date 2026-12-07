@@ -161,7 +161,6 @@ export default function Home() {
                 />
               </div>
               <figcaption className="text-haze mt-6 max-w-[28rem] text-left">
-                <p className="mb-2 text-[1.1rem]">kill the painting tees</p>
                 <p>
                   <span className="font-body text-bone block text-[1.6rem] leading-[1.2] sm:text-[1.8rem]">
                     Holistically Analog
@@ -175,14 +174,15 @@ export default function Home() {
                 </p>
               </figcaption>
             </figure>
-            <p className="mt-5 text-right">
+            <div className="mt-5 text-right">
+              <p className="caps text-bone mb-3 text-[0.82rem]">KILL THE PAINTING TEES</p>
               <Link
                 href="/gallery"
                 className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
               >
                 VIEW THE GALLERY →
               </Link>
-            </p>
+            </div>
             <p className="mt-10 text-center">
               <Link
                 href="/making-the-merch"
