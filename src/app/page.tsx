@@ -144,6 +144,73 @@ export default function Home() {
           </section>
         )}
 
+        <section id="credits" className="border-t border-white/8">
+          <div className="mx-auto flex max-w-[82rem] flex-col gap-14 px-6 py-20 sm:px-10 lg:px-16">
+            <div className="max-w-[34rem] grow">
+              <SectionLabel>Credits</SectionLabel>
+              <dl className="space-y-4">
+                {credits.map((credit) => (
+                  <div
+                    key={credit.role}
+                    className="grid grid-cols-[13rem_1fr] gap-x-5 gap-y-1 max-[30rem]:grid-cols-1"
+                  >
+                    <dt className="caps text-haze pt-1 text-[0.66rem]">{credit.role}</dt>
+                    <dd className="text-bone m-0 text-[1.05rem]">{credit.name}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </div>
+        </section>
+
+        <section id="merch" className="bg-ink border-t border-white/8">
+          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
+              <h2>Merch</h2>
+              <span className="text-right">Store Coming Soon</span>
+            </div>
+            <figure className="@container w-full">
+              <div className="mx-auto max-w-[42rem]">
+                <Trailer
+                  youTubeId="IfS3z6lp4jM"
+                  still={null}
+                  stillAlt=""
+                  filmTitle="Kill the Painting"
+                  videoTitle="Kill the Painting — Merch"
+                />
+              </div>
+              <figcaption className="text-haze mt-6 text-left">
+                <p className="caps text-[0.68rem] leading-[2] sm:text-[0.78rem]">
+                  <span className="block">
+                    <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
+                    Human Designed, Hand Printed,
+                  </span>
+                  <span className="block">100% Cotton, Seductively Sexy.</span>
+                </p>
+                <div className="mt-6 text-right">
+                  <p className="caps text-bone mb-3 text-[1.1rem] leading-[1.5] sm:text-[1.5rem] lg:text-[1.8rem]">
+                    KILL THE PAINTING TEES
+                  </p>
+                  <Link
+                    href="/gallery"
+                    className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
+                  >
+                    VIEW THE GALLERY →
+                  </Link>
+                </div>
+              </figcaption>
+            </figure>
+            <p className="mt-10 text-center">
+              <Link
+                href="/making-the-merch"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (TEE-SHIRT MAKING BEHIND THE SCENES)
+              </Link>
+            </p>
+          </div>
+        </section>
+
         <section id="soundtrack" className="border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
@@ -217,73 +284,6 @@ export default function Home() {
                 (ALBUM RECORDING BEHIND THE SCENES)
               </Link>
             </p>
-          </div>
-        </section>
-
-        <section id="merch" className="bg-ink border-t border-white/8">
-          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
-              <h2>Merch</h2>
-              <span className="text-right">Store Coming Soon</span>
-            </div>
-            <figure className="@container w-full">
-              <div className="mx-auto max-w-[42rem]">
-                <Trailer
-                  youTubeId="IfS3z6lp4jM"
-                  still={null}
-                  stillAlt=""
-                  filmTitle="Kill the Painting"
-                  videoTitle="Kill the Painting — Merch"
-                />
-              </div>
-              <figcaption className="text-haze mt-6 text-left">
-                <p className="caps text-[0.68rem] leading-[2] sm:text-[0.78rem]">
-                  <span className="block">
-                    <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
-                    Human Designed, Hand Printed,
-                  </span>
-                  <span className="block">100% Cotton, Seductively Sexy.</span>
-                </p>
-                <div className="mt-6 text-right">
-                  <p className="caps text-bone mb-3 text-[1.1rem] leading-[1.5] sm:text-[1.5rem] lg:text-[1.8rem]">
-                    KILL THE PAINTING TEES
-                  </p>
-                  <Link
-                    href="/gallery"
-                    className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
-                  >
-                    VIEW THE GALLERY →
-                  </Link>
-                </div>
-              </figcaption>
-            </figure>
-            <p className="mt-10 text-center">
-              <Link
-                href="/making-the-merch"
-                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
-              >
-                (TEE-SHIRT MAKING BEHIND THE SCENES)
-              </Link>
-            </p>
-          </div>
-        </section>
-
-        <section id="credits" className="border-t border-white/8">
-          <div className="mx-auto flex max-w-[82rem] flex-col gap-14 px-6 py-20 sm:px-10 lg:px-16">
-            <div className="max-w-[34rem] grow">
-              <SectionLabel>Credits</SectionLabel>
-              <dl className="space-y-4">
-                {credits.map((credit) => (
-                  <div
-                    key={credit.role}
-                    className="grid grid-cols-[13rem_1fr] gap-x-5 gap-y-1 max-[30rem]:grid-cols-1"
-                  >
-                    <dt className="caps text-haze pt-1 text-[0.66rem]">{credit.role}</dt>
-                    <dd className="text-bone m-0 text-[1.05rem]">{credit.name}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
           </div>
         </section>
 
