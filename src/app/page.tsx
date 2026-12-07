@@ -160,29 +160,31 @@ export default function Home() {
                   videoTitle="Kill the Painting — Merch"
                 />
               </div>
-              <figcaption className="text-haze mt-6 max-w-[28rem] text-left">
+              <figcaption className="text-haze mt-6 grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] items-start gap-4 text-left sm:gap-8">
                 <p>
                   <span className="font-body text-bone block text-[1.6rem] leading-[1.2] sm:text-[1.8rem]">
-                    Holistically Analog
+                    Holistically Analog,
                   </span>
                   <span className="mt-2 block text-[1.1rem] leading-[1.45] sm:text-[1.2rem]">
-                    <span className="block">Human Designed</span>
-                    <span className="block">Hand Printed</span>
-                    <span className="block">100% Cotton</span>
-                    <span className="block">Seductively Sexy.</span>
+                    <span className="block">Human Designed,</span>
+                    <span className="block">Hand Printed,</span>
+                    <span className="block">100% Cotton,</span>
+                    <span className="block">Seductively Sexy,</span>
                   </span>
                 </p>
+                <div className="pt-1 text-right">
+                  <p className="caps text-bone mb-3 text-[0.82rem]">
+                    KILL THE PAINTING TEES
+                  </p>
+                  <Link
+                    href="/gallery"
+                    className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
+                  >
+                    VIEW THE GALLERY →
+                  </Link>
+                </div>
               </figcaption>
             </figure>
-            <div className="mt-5 text-right">
-              <p className="caps text-bone mb-3 text-[0.82rem]">KILL THE PAINTING TEES</p>
-              <Link
-                href="/gallery"
-                className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
-              >
-                VIEW THE GALLERY →
-              </Link>
-            </div>
             <p className="mt-10 text-center">
               <Link
                 href="/making-the-merch"
