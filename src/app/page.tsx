@@ -160,28 +160,19 @@ export default function Home() {
                   videoTitle="Kill the Painting — Merch"
                 />
               </div>
-              <figcaption className="text-haze mt-8 max-w-[28rem] text-left">
+              <figcaption className="text-haze mt-6 max-w-[28rem] text-left">
+                <p className="mb-2 text-[1.1rem]">kill the painting tees</p>
                 <p>
-                  <span className="font-body text-bone block text-[clamp(2rem,5vw,3rem)] leading-[1.2]">
+                  <span className="font-body text-bone block text-[1.6rem] leading-[1.2] sm:text-[1.8rem]">
                     Holistically Analog
                   </span>
-                  <span className="mt-3 block text-[1.4rem] leading-[1.5] sm:text-[1.6rem]">
+                  <span className="mt-2 block text-[1.1rem] leading-[1.45] sm:text-[1.2rem]">
                     <span className="block">Human Designed</span>
                     <span className="block">Hand Printed</span>
                     <span className="block">100% Cotton</span>
                     <span className="block">Seductively Sexy.</span>
                   </span>
                 </p>
-                <svg
-                  viewBox="0 0 160 24"
-                  className="text-pink mt-4 h-6 w-40 opacity-70"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1"
-                  aria-hidden="true"
-                >
-                  <path d="M2 16C24 5 52 22 77 12S125 3 158 12M65 15C80 20 95 8 87 5C79 2 75 18 92 18M103 9C113 0 120 5 110 9" />
-                </svg>
               </figcaption>
             </figure>
             <p className="mt-5 text-right">
@@ -189,7 +180,7 @@ export default function Home() {
                 href="/gallery"
                 className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
               >
-                VIEW GALLERY →
+                VIEW THE GALLERY →
               </Link>
             </p>
             <p className="mt-10 text-center">
