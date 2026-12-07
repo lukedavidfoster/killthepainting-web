@@ -232,7 +232,7 @@ export default function Home() {
                     </dd>
                   </div>
                   <div>
-                    <dt className="caps text-haze text-[0.65rem]">Recorded at</dt>
+                    <dt className="caps text-haze text-[0.65rem]">At</dt>
                     <dd className="text-bone mt-0.5 text-[1rem] leading-snug">
                       Brothers Wash and Dry,
                       <br />
