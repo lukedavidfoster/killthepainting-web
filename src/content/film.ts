@@ -133,8 +133,8 @@ export const sections = [
   { id: "top", label: "Home" },
   { id: "watch-the-movie", label: "WATCH THE MOVIE" },
   { id: "about", label: "About" },
-  { id: "merch", label: "Merch" },
   { id: "soundtrack", label: "Soundtrack" },
+  { id: "merch", label: "Merch" },
   { id: "credits", label: "Credits" },
   { id: "contact", label: "Contact" },
 ] as const;
