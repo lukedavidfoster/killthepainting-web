@@ -161,11 +161,9 @@ export default function Home() {
                 />
               </div>
               <figcaption className="text-haze mt-6 grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] items-start gap-4 text-left sm:gap-8">
-                <p>
-                  <span className="font-body text-bone block text-[1.6rem] leading-[1.2] sm:text-[1.8rem]">
-                    Holistically Analog,
-                  </span>
-                  <span className="mt-2 block text-[1.1rem] leading-[1.45] sm:text-[1.2rem]">
+                <p className="caps text-[0.68rem] leading-[2] sm:text-[0.78rem]">
+                  <span className="text-bone block">Holistically Analog,</span>
+                  <span className="block">
                     <span className="block">Human Designed,</span>
                     <span className="block">Hand Printed,</span>
                     <span className="block">100% Cotton,</span>
