@@ -163,8 +163,8 @@ export default function Home() {
               <figcaption className="text-haze mt-6 text-left">
                 <p className="caps text-[0.68rem] leading-[2] sm:text-[0.78rem]">
                   <span className="block">
-                    <span className="text-bone">Holistically Analog,</span> Human
-                    Designed, Hand Printed,
+                    <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
+                    Human Designed, Hand Printed,
                   </span>
                   <span className="block">100% Cotton, Seductively Sexy,</span>
                 </p>
