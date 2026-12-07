@@ -206,10 +206,40 @@ export default function Home() {
 
             <div className="mb-10 grid items-center gap-8 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-12">
               <div className="max-w-[18rem]">
-                <p className="caps text-haze mb-3 text-[0.68rem]">Music by</p>
-                <p className="text-bone text-[1.2rem] leading-relaxed">
-                  David and the Lenny’s
-                </p>
+                <dl className="space-y-3">
+                  {[
+                    ["Guitar", "Daniel Sofer דניאל סופר"],
+                    ["Bass", "Daniel Brandon (Daan Hutting)"],
+                    ["Drums", "James Salzer"],
+                    ["Sax", "John Layton"],
+                    ["Vocals", "Michelle Shaubi"],
+                    ["Piano", "Sampson Dahl"],
+                    ["Keys", "Michael Pezzuto"],
+                  ].map(([role, name]) => (
+                    <div key={role}>
+                      <dt className="caps text-haze text-[0.65rem]">{role}</dt>
+                      <dd className="text-bone mt-1 text-[1rem] leading-snug">
+                        <bdi>{name}</bdi>
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+                <dl className="mt-8 space-y-3">
+                  <div>
+                    <dt className="caps text-haze text-[0.65rem]">Recorded by</dt>
+                    <dd className="text-bone mt-1 text-[1rem] leading-snug">
+                      Sampson Dahl
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="caps text-haze text-[0.65rem]">Recorded at</dt>
+                    <dd className="text-bone mt-1 text-[1rem] leading-snug">
+                      BROTHERS WASH AND DRY,
+                      <br />
+                      Ridgewood, Queens, NY.
+                    </dd>
+                  </div>
+                </dl>
               </div>
               <a
                 href={film.links.soundtrack}
