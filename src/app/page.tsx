@@ -160,9 +160,9 @@ export default function Home() {
                   videoTitle="Kill the Painting — Merch"
                 />
               </div>
-              <figcaption className="text-haze mt-8 max-w-[28rem] text-left italic">
+              <figcaption className="text-haze mt-8 max-w-[28rem] text-left">
                 <p>
-                  <span className="font-italic text-bone block text-[clamp(2rem,5vw,3rem)] leading-[1.2]">
+                  <span className="font-body text-bone block text-[clamp(2rem,5vw,3rem)] leading-[1.2]">
                     Holistically Analog
                   </span>
                   <span className="mt-3 block text-[1.4rem] leading-[1.5] sm:text-[1.6rem]">
