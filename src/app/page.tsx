@@ -160,17 +160,15 @@ export default function Home() {
                   videoTitle="Kill the Painting — Merch"
                 />
               </div>
-              <figcaption className="text-haze mt-6 grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] items-start gap-4 text-left sm:gap-8">
+              <figcaption className="text-haze mt-6 text-left">
                 <p className="caps text-[0.68rem] leading-[2] sm:text-[0.78rem]">
-                  <span className="text-bone block">Holistically Analog,</span>
                   <span className="block">
-                    <span className="block">Human Designed,</span>
-                    <span className="block">Hand Printed,</span>
-                    <span className="block">100% Cotton,</span>
-                    <span className="block">Seductively Sexy,</span>
+                    <span className="text-bone">Holistically Analog,</span> Human
+                    Designed, Hand Printed,
                   </span>
+                  <span className="block">100% Cotton, Seductively Sexy,</span>
                 </p>
-                <div className="pt-1 text-right">
+                <div className="mt-6 text-right">
                   <p className="caps text-bone mb-3 text-[0.82rem]">
                     KILL THE PAINTING TEES
                   </p>
