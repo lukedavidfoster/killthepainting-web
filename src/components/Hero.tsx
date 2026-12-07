@@ -58,7 +58,7 @@ export function Hero() {
               </a>
             </h3>
             <div className="@container mx-auto w-full max-w-[24rem] bg-white">
-              <div className="px-[2.85%] pt-[2.41%]">
+              <div className="px-[2.565%] pt-[2.169%]">
                 <div className="relative">
                   <Trailer
                     youTubeId="DVgcdMSuCLI"
@@ -80,9 +80,21 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="mx-auto w-fit max-w-full text-center">
-            <h3 className="font-display mt-9 text-[clamp(2rem,5vw,3rem)] leading-tight whitespace-nowrap text-white">
-              NYC PREMIERE
+          <div className="mx-auto mt-9 w-full max-w-[24rem] text-center">
+            <h3 className="font-display text-white">
+              <span className="sr-only">NYC PREMIERE</span>
+              <svg viewBox="0 0 384 48" className="block w-full" aria-hidden="true">
+                <text
+                  x="0"
+                  y="39"
+                  fontSize="42"
+                  fill="currentColor"
+                  textLength="384"
+                  lengthAdjust="spacingAndGlyphs"
+                >
+                  NYC PREMIERE
+                </text>
+              </svg>
             </h3>
           </div>
           <a
