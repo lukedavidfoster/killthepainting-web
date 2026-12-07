@@ -58,10 +58,10 @@ export function Hero() {
               </a>
             </h3>
             <div className="@container mx-auto w-full max-w-[24rem] bg-white">
-              <div className="px-[2.85%] pt-[2.41%]">
+              <div className="px-[2.565%] pt-[2.169%]">
                 <div className="relative">
                   <Trailer
-                    youTubeId="aeKT0L2l1nE"
+                    youTubeId="DVgcdMSuCLI"
                     still={null}
                     stillAlt="Please Release Me teaser thumbnail"
                     filmTitle={film.title}
@@ -80,25 +80,25 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="mx-auto w-fit max-w-full text-center">
-            <p
-              id="live-premiere"
-              className="font-display mt-9 flex items-center justify-center gap-2 text-[clamp(0.75rem,3.2vw,2rem)] leading-tight whitespace-nowrap text-white sm:gap-3"
-            >
-              WATCH THE LIVE PREMIERE
+          <div className="mx-auto mt-9 w-full max-w-[24rem] text-center">
+            <h3 className="font-display text-white">
+              <span className="sr-only">NYC PREMIERE</span>
               <svg
-                viewBox="0 0 24 24"
-                className="h-[1em] w-[1.4em] shrink-0"
-                fill="none"
+                viewBox="0 0 384 48"
+                className="mx-auto block w-[92%]"
                 aria-hidden="true"
               >
-                <rect x="1" y="4" width="22" height="16" rx="4" fill="currentColor" />
-                <path d="M10 8l6 4-6 4z" fill="#141416" />
+                <text
+                  x="0"
+                  y="39"
+                  fontSize="42"
+                  fill="currentColor"
+                  textLength="384"
+                  lengthAdjust="spacingAndGlyphs"
+                >
+                  NYC PREMIERE
+                </text>
               </svg>
-            </p>
-
-            <h3 className="font-display mt-9 text-[clamp(2rem,5vw,3rem)] leading-tight whitespace-nowrap text-white">
-              NYC PREMIERE
             </h3>
           </div>
           <a
@@ -126,6 +126,22 @@ export function Hero() {
           <p className="text-bone mt-6 max-w-[34rem] text-justify text-[1.1rem] leading-[1.65]">
             Join us for a live screening and release party in Brooklyn, NY on December 20.
             Doors at 6 PM, screening at 7 PM, Q&amp;A and music jam afterward.
+          </p>
+
+          <p
+            id="live-premiere"
+            className="font-display mt-9 flex items-center justify-center gap-2 text-[clamp(0.75rem,3.2vw,2rem)] leading-tight whitespace-nowrap text-white sm:gap-3"
+          >
+            WATCH THE LIVE PREMIERE
+            <svg
+              viewBox="0 0 24 24"
+              className="h-[1em] w-[1.4em] shrink-0"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect x="1" y="4" width="22" height="16" rx="4" fill="currentColor" />
+              <path d="M10 8l6 4-6 4z" fill="#141416" />
+            </svg>
           </p>
 
           <a

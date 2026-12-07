@@ -29,6 +29,39 @@ export default function Home() {
       <main>
         <Hero />
 
+        <section
+          id="announcement"
+          aria-label="Release announcement teaser"
+          className="border-t border-white/8"
+        >
+          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
+            <SectionLabel>Release announcement teaser</SectionLabel>
+            <div className="mx-auto max-w-[52rem] text-center">
+              <h3 className="font-display text-pink mb-8 text-3xl leading-tight sm:text-4xl lg:text-5xl">
+                TWO YEARS IN THE MAKING.
+              </h3>
+              <Trailer
+                youTubeId="CM-RmHYANlE"
+                still={null}
+                stillAlt=""
+                filmTitle="Kill the Painting"
+                videoTitle="Kill the Painting — Release Announcement Teaser"
+              />
+              <p className="text-bone mt-6 text-[1.1rem] leading-[1.65] lg:text-[1.4rem]">
+                coming fucking soon.
+              </p>
+            </div>
+            <p className="mt-16 text-center">
+              <Link
+                href="/behind-the-scenes"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (WATCH THE BEHIND THE SCENES)
+              </Link>
+            </p>
+          </div>
+        </section>
+
         {/* About and trailer sit together: the frame on the left, the pitch on
             the right, the way the key art pairs image with type. */}
         <section id="about" className="bg-ink border-t border-white/8">
@@ -111,39 +144,6 @@ export default function Home() {
           </section>
         )}
 
-        <section
-          id="announcement"
-          aria-label="Release announcement teaser"
-          className="border-t border-white/8"
-        >
-          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <SectionLabel>Release announcement teaser</SectionLabel>
-            <div className="mx-auto max-w-[52rem] text-center">
-              <h3 className="font-display text-pink mb-8 text-3xl leading-tight sm:text-4xl lg:text-5xl">
-                TWO YEARS IN THE MAKING.
-              </h3>
-              <Trailer
-                youTubeId="CM-RmHYANlE"
-                still={null}
-                stillAlt=""
-                filmTitle="Kill the Painting"
-                videoTitle="Kill the Painting — Release Announcement Teaser"
-              />
-              <p className="text-bone mt-6 text-[1.1rem] leading-[1.65] lg:text-[1.4rem]">
-                coming fucking soon.
-              </p>
-            </div>
-            <p className="mt-16 text-center">
-              <Link
-                href="/behind-the-scenes"
-                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
-              >
-                (WATCH THE BEHIND THE SCENES)
-              </Link>
-            </p>
-          </div>
-        </section>
-
         <section id="merch" className="border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
@@ -160,25 +160,33 @@ export default function Home() {
                   videoTitle="Kill the Painting — Merch"
                 />
               </div>
-              <figcaption className="text-haze mt-5 text-[2.9cqw] leading-[1.65] whitespace-nowrap">
-                Human Designed - Hand Printed - 100% Cotton - Holistically Analog -
-                Seductively Sexy.
+              <figcaption className="text-haze mt-6 text-left">
+                <p className="caps text-[0.68rem] leading-[2] sm:text-[0.78rem]">
+                  <span className="block">
+                    <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
+                    Human Designed, Hand Printed,
+                  </span>
+                  <span className="block">100% Cotton, Seductively Sexy.</span>
+                </p>
+                <div className="mt-6 text-right">
+                  <p className="caps text-bone mb-3 text-[1.1rem] leading-[1.5] sm:text-[1.5rem] lg:text-[1.8rem]">
+                    KILL THE PAINTING TEES
+                  </p>
+                  <Link
+                    href="/gallery"
+                    className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
+                  >
+                    VIEW THE GALLERY →
+                  </Link>
+                </div>
               </figcaption>
             </figure>
-            <p className="mt-5 text-right">
-              <Link
-                href="/gallery"
-                className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
-              >
-                VIEW GALLERY →
-              </Link>
-            </p>
             <p className="mt-10 text-center">
               <Link
                 href="/making-the-merch"
                 className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
               >
-                (SEE HOW WE MADE THEM)
+                (TEE-SHIRT MAKING BEHIND THE SCENES)
               </Link>
             </p>
           </div>
@@ -196,20 +204,58 @@ export default function Home() {
               </a>
             </div>
 
-            <a
-              href={film.links.soundtrack}
-              aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
-              className="mx-auto mb-10 block w-full max-w-[24rem]"
-            >
-              <Image
-                src="/images/original-soundtrack.png"
-                alt="Kill the Painting Original Soundtrack by David and the Lenny’s"
-                width={3000}
-                height={3000}
-                sizes="(max-width: 432px) calc(100vw - 48px), 384px"
-                className="h-auto w-full"
-              />
-            </a>
+            <div className="mb-10 grid items-center gap-8 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-12">
+              <div className="max-w-[18rem]">
+                <dl className="space-y-2">
+                  {[
+                    ["Guitar", "Daniel Sofer דניאל סופר"],
+                    ["Bass", "Daniel Brandon (Daan Hutting)"],
+                    ["Drums", "James Salzer"],
+                    ["Sax", "John Layton"],
+                    ["Vocals", "Michelle Shaubi"],
+                    ["Piano", "Sampson Dahl"],
+                    ["Keys", "Michael Pezzuto"],
+                  ].map(([role, name]) => (
+                    <div key={role}>
+                      <dt className="caps text-haze text-[0.65rem]">{role}</dt>
+                      <dd className="text-bone mt-0.5 text-[1rem] leading-snug">
+                        <bdi>{name}</bdi>
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+                <dl className="mt-5 space-y-2">
+                  <div>
+                    <dt className="caps text-haze text-[0.65rem]">Recorded by</dt>
+                    <dd className="text-bone mt-0.5 text-[1rem] leading-snug">
+                      Sampson Dahl
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="caps text-haze text-[0.65rem]">At</dt>
+                    <dd className="text-bone mt-0.5 text-[1rem] leading-snug">
+                      Brothers Wash and Dry,
+                      <br />
+                      Ridgewood, Queens, NY.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+              <a
+                href={film.links.soundtrack}
+                aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
+                className="block w-full max-w-[24rem] justify-self-end"
+              >
+                <Image
+                  src="/images/original-soundtrack.png"
+                  alt="Kill the Painting Original Soundtrack by David and the Lenny’s"
+                  width={3000}
+                  height={3000}
+                  sizes="(max-width: 432px) calc(100vw - 48px), 384px"
+                  className="h-auto w-full"
+                />
+              </a>
+            </div>
 
             <p className="mt-8 text-center">
               <Link
