@@ -83,7 +83,11 @@ export function Hero() {
           <div className="mx-auto mt-9 w-full max-w-[24rem] text-center">
             <h3 className="font-display text-white">
               <span className="sr-only">NYC PREMIERE</span>
-              <svg viewBox="0 0 384 48" className="block w-full" aria-hidden="true">
+              <svg
+                viewBox="0 0 384 48"
+                className="mx-auto block w-[92%]"
+                aria-hidden="true"
+              >
                 <text
                   x="0"
                   y="39"
