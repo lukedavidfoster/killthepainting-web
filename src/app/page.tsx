@@ -62,67 +62,51 @@ export default function Home() {
           </div>
         </section>
 
-        {/* About and trailer sit together: the frame on the left, the pitch on
-            the right, the way the key art pairs image with type. */}
-        <section id="about" className="bg-ink border-t border-white/8">
-          <div className="mx-auto grid max-w-[82rem] items-center gap-12 px-6 py-20 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-16 lg:py-28">
-            <div id="watch" className="scroll-mt-28">
-              <Trailer
-                youTubeId={film.trailerYouTubeId}
-                still={publicAsset(film.aboutStill.src)}
-                stillAlt={film.aboutStill.alt}
-                filmTitle={film.title}
-              />
+        <section id="merch" className="bg-ink border-t border-white/8">
+          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
+              <h2>Merch</h2>
+              <span className="text-right">Store Coming Soon</span>
             </div>
-
-            <div className="max-w-[34rem]">
-              <h2 className="caps text-pink text-[0.82rem] leading-[1.8]">
-                {film.aboutHeading}
-              </h2>
-
-              <div className="mt-7 space-y-5 text-[1.18rem] leading-[1.65]">
-                {film.synopsis.map((para) => (
-                  <p key={para.slice(0, 24)}>
-                    {para.startsWith(film.title) ? (
-                      <>
-                        <i>{film.title}</i>
-                        {para.slice(film.title.length)}
-                      </>
-                    ) : (
-                      para
-                    )}
-                  </p>
-                ))}
+            <figure className="@container w-full">
+              <div className="mx-auto max-w-[42rem]">
+                <Trailer
+                  youTubeId="IfS3z6lp4jM"
+                  still={null}
+                  stillAlt=""
+                  filmTitle="Kill the Painting"
+                  videoTitle="Kill the Painting — Merch"
+                />
               </div>
-
-              <hr className="border-pink mt-10 w-16 border-0 border-t-2" />
-
-              <p className="caps text-haze mt-6 text-[0.72rem]">
-                {director && director !== "TODO" ? `A film by ${director} · ` : ""}
-                {film.year}
-                {film.runtimeMinutes ? ` · ${film.runtimeMinutes} min` : ""}
-              </p>
-              <div className="mt-10 flex flex-wrap items-center gap-5">
-                <p className="caps text-haze text-[0.82rem] leading-none">
-                  ADD TO YOUR WATCHLIST:
+              <figcaption className="text-haze mt-6 text-left">
+                <p className="caps text-[0.68rem] leading-[2] sm:text-[0.78rem]">
+                  <span className="block">
+                    <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
+                    Human Designed, Hand Printed,
+                  </span>
+                  <span className="block">100% Cotton, Seductively Sexy.</span>
                 </p>
-                <a
-                  href={film.links.letterboxd}
-                  aria-label="Add Kill the Painting to your watchlist on Letterboxd"
-                  className="text-bone hover:text-pink transition-colors"
-                >
-                  <svg
-                    className="block h-[0.82rem] w-auto"
-                    viewBox="2 2 44 20"
-                    aria-hidden="true"
+                <div className="mt-6 text-right">
+                  <p className="caps text-bone mb-3 text-[1.1rem] leading-[1.5] sm:text-[1.5rem] lg:text-[1.8rem]">
+                    KILL THE PAINTING TEES
+                  </p>
+                  <Link
+                    href="/gallery"
+                    className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
                   >
-                    <circle cx="12" cy="12" r="10" fill="#ff8000" />
-                    <circle cx="24" cy="12" r="10" fill="#00e054" />
-                    <circle cx="36" cy="12" r="10" fill="#40bcf4" />
-                  </svg>
-                </a>
-              </div>
-            </div>
+                    VIEW THE GALLERY →
+                  </Link>
+                </div>
+              </figcaption>
+            </figure>
+            <p className="mt-10 text-center">
+              <Link
+                href="/making-the-merch"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (TEE-SHIRT MAKING BEHIND THE SCENES)
+              </Link>
+            </p>
           </div>
         </section>
 
@@ -220,51 +204,67 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="merch" className="bg-ink border-t border-white/8">
-          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
-              <h2>Merch</h2>
-              <span className="text-right">Store Coming Soon</span>
+        {/* About and trailer sit together: the frame on the left, the pitch on
+            the right, the way the key art pairs image with type. */}
+        <section id="about" className="bg-ink border-t border-white/8">
+          <div className="mx-auto grid max-w-[82rem] items-center gap-12 px-6 py-20 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-16 lg:py-28">
+            <div id="watch" className="scroll-mt-28">
+              <Trailer
+                youTubeId={film.trailerYouTubeId}
+                still={publicAsset(film.aboutStill.src)}
+                stillAlt={film.aboutStill.alt}
+                filmTitle={film.title}
+              />
             </div>
-            <figure className="@container w-full">
-              <div className="mx-auto max-w-[42rem]">
-                <Trailer
-                  youTubeId="IfS3z6lp4jM"
-                  still={null}
-                  stillAlt=""
-                  filmTitle="Kill the Painting"
-                  videoTitle="Kill the Painting — Merch"
-                />
-              </div>
-              <figcaption className="text-haze mt-6 text-left">
-                <p className="caps text-[0.68rem] leading-[2] sm:text-[0.78rem]">
-                  <span className="block">
-                    <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
-                    Human Designed, Hand Printed,
-                  </span>
-                  <span className="block">100% Cotton, Seductively Sexy.</span>
-                </p>
-                <div className="mt-6 text-right">
-                  <p className="caps text-bone mb-3 text-[1.1rem] leading-[1.5] sm:text-[1.5rem] lg:text-[1.8rem]">
-                    KILL THE PAINTING TEES
+
+            <div className="max-w-[34rem]">
+              <h2 className="caps text-pink text-[0.82rem] leading-[1.8]">
+                {film.aboutHeading}
+              </h2>
+
+              <div className="mt-7 space-y-5 text-[1.18rem] leading-[1.65]">
+                {film.synopsis.map((para) => (
+                  <p key={para.slice(0, 24)}>
+                    {para.startsWith(film.title) ? (
+                      <>
+                        <i>{film.title}</i>
+                        {para.slice(film.title.length)}
+                      </>
+                    ) : (
+                      para
+                    )}
                   </p>
-                  <Link
-                    href="/gallery"
-                    className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
+                ))}
+              </div>
+
+              <hr className="border-pink mt-10 w-16 border-0 border-t-2" />
+
+              <p className="caps text-haze mt-6 text-[0.72rem]">
+                {director && director !== "TODO" ? `A film by ${director} · ` : ""}
+                {film.year}
+                {film.runtimeMinutes ? ` · ${film.runtimeMinutes} min` : ""}
+              </p>
+              <div className="mt-10 flex flex-wrap items-center gap-5">
+                <p className="caps text-haze text-[0.82rem] leading-none">
+                  ADD TO YOUR WATCHLIST:
+                </p>
+                <a
+                  href={film.links.letterboxd}
+                  aria-label="Add Kill the Painting to your watchlist on Letterboxd"
+                  className="text-bone hover:text-pink transition-colors"
+                >
+                  <svg
+                    className="block h-[0.82rem] w-auto"
+                    viewBox="2 2 44 20"
+                    aria-hidden="true"
                   >
-                    VIEW THE GALLERY →
-                  </Link>
-                </div>
-              </figcaption>
-            </figure>
-            <p className="mt-10 text-center">
-              <Link
-                href="/making-the-merch"
-                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
-              >
-                (TEE-SHIRT MAKING BEHIND THE SCENES)
-              </Link>
-            </p>
+                    <circle cx="12" cy="12" r="10" fill="#ff8000" />
+                    <circle cx="24" cy="12" r="10" fill="#00e054" />
+                    <circle cx="36" cy="12" r="10" fill="#40bcf4" />
+                  </svg>
+                </a>
+              </div>
+            </div>
           </div>
         </section>
 
