@@ -140,7 +140,7 @@ export default function Home() {
               </a>
             </div>
 
-            <div className="mb-10 grid items-center gap-8 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-12">
+            <div className="mb-10 grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.5fr)]">
               <div className="max-w-[18rem]">
                 <dl className="space-y-2">
                   {[
@@ -177,6 +177,14 @@ export default function Home() {
                   </div>
                 </dl>
               </div>
+              <Image
+                src="/images/album-recording/recording-5.jpg"
+                alt="Musicians gathered around a red keyboard during the soundtrack recording session"
+                width={480}
+                height={318}
+                sizes="(max-width: 767px) 288px, 25vw"
+                className="h-auto w-full max-w-[18rem] justify-self-center"
+              />
               <div className="w-full max-w-[24rem] justify-self-end">
                 <a
                   href={film.links.soundtrack}
@@ -192,14 +200,6 @@ export default function Home() {
                     className="h-auto w-full"
                   />
                 </a>
-                <Image
-                  src="/images/album-recording/recording-5.jpg"
-                  alt="Musicians gathered around a red keyboard during the soundtrack recording session"
-                  width={480}
-                  height={318}
-                  sizes="(max-width: 432px) calc(100vw - 48px), 384px"
-                  className="mt-6 h-auto w-full"
-                />
               </div>
             </div>
 
