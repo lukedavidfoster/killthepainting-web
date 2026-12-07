@@ -160,9 +160,28 @@ export default function Home() {
                   videoTitle="Kill the Painting — Merch"
                 />
               </div>
-              <figcaption className="text-haze mt-5 text-[2.9cqw] leading-[1.65] whitespace-nowrap">
-                <span className="text-bone italic">Holistically Analog</span> - Human
-                Designed - Hand Printed - 100% Cotton - Seductively Sexy.
+              <figcaption className="text-haze mt-8 max-w-[28rem] text-left italic">
+                <p>
+                  <span className="font-italic text-bone block text-[clamp(2rem,5vw,3rem)] leading-[1.2]">
+                    Holistically Analog
+                  </span>
+                  <span className="mt-3 block text-[1.4rem] leading-[1.5] sm:text-[1.6rem]">
+                    <span className="block">Human Designed</span>
+                    <span className="block">Hand Printed</span>
+                    <span className="block">100% Cotton</span>
+                    <span className="block">Seductively Sexy.</span>
+                  </span>
+                </p>
+                <svg
+                  viewBox="0 0 160 24"
+                  className="text-pink mt-4 h-6 w-40 opacity-70"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1"
+                  aria-hidden="true"
+                >
+                  <path d="M2 16C24 5 52 22 77 12S125 3 158 12M65 15C80 20 95 8 87 5C79 2 75 18 92 18M103 9C113 0 120 5 110 9" />
+                </svg>
               </figcaption>
             </figure>
             <p className="mt-5 text-right">
