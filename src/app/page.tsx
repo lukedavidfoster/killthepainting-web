@@ -160,9 +160,25 @@ export default function Home() {
                   videoTitle="Kill the Painting — Merch"
                 />
               </div>
-              <figcaption className="text-haze mt-5 text-[2.9cqw] leading-[1.65] whitespace-nowrap">
-                Holistically Analog - Human Designed - Hand Printed - 100% Cotton -
-                Seductively Sexy.
+              <figcaption className="mx-auto mt-8 max-w-[42rem]">
+                <h3 className="font-display text-bone text-3xl leading-tight sm:text-4xl">
+                  Holistically Analog
+                </h3>
+                <ul className="text-haze mt-5 grid grid-cols-1 gap-x-8 gap-y-3 text-[1.1rem] leading-relaxed sm:grid-cols-2">
+                  {[
+                    "Human Designed",
+                    "Hand Printed",
+                    "100% Cotton",
+                    "Seductively Sexy.",
+                  ].map((detail) => (
+                    <li key={detail} className="flex items-baseline gap-3">
+                      <span aria-hidden="true" className="text-pink">
+                        —
+                      </span>
+                      {detail}
+                    </li>
+                  ))}
+                </ul>
               </figcaption>
             </figure>
             <p className="mt-5 text-right">
