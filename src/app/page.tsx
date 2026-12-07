@@ -177,20 +177,30 @@ export default function Home() {
                   </div>
                 </dl>
               </div>
-              <a
-                href={film.links.soundtrack}
-                aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
-                className="block w-full max-w-[24rem] justify-self-end"
-              >
+              <div className="w-full max-w-[24rem] justify-self-end">
+                <a
+                  href={film.links.soundtrack}
+                  aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
+                  className="block w-full"
+                >
+                  <Image
+                    src="/images/original-soundtrack.png"
+                    alt="Kill the Painting Original Soundtrack by David and the Lenny’s"
+                    width={3000}
+                    height={3000}
+                    sizes="(max-width: 432px) calc(100vw - 48px), 384px"
+                    className="h-auto w-full"
+                  />
+                </a>
                 <Image
-                  src="/images/original-soundtrack.png"
-                  alt="Kill the Painting Original Soundtrack by David and the Lenny’s"
-                  width={3000}
-                  height={3000}
+                  src="/images/album-recording/recording-5.jpg"
+                  alt="Musicians gathered around a red keyboard during the soundtrack recording session"
+                  width={480}
+                  height={318}
                   sizes="(max-width: 432px) calc(100vw - 48px), 384px"
-                  className="h-auto w-full"
+                  className="mt-6 h-auto w-full"
                 />
-              </a>
+              </div>
             </div>
 
             <p className="mt-8 text-center">
