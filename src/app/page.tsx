@@ -161,7 +161,7 @@ export default function Home() {
                 />
               </div>
               <figcaption className="text-haze mt-5 text-[2.9cqw] leading-[1.65] whitespace-nowrap">
-                Human Designed - Hand Printed - 100% Cotton - Holistically Analog -
+                Holistically Analog - Human Designed - Hand Printed - 100% Cotton -
                 Seductively Sexy.
               </figcaption>
             </figure>
