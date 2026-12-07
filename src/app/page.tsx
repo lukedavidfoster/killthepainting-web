@@ -206,7 +206,7 @@ export default function Home() {
 
             <div className="mb-10 grid items-center gap-8 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-12">
               <div className="max-w-[18rem]">
-                <dl className="space-y-3">
+                <dl className="space-y-2">
                   {[
                     ["Guitar", "Daniel Sofer דניאל סופר"],
                     ["Bass", "Daniel Brandon (Daan Hutting)"],
@@ -218,22 +218,22 @@ export default function Home() {
                   ].map(([role, name]) => (
                     <div key={role}>
                       <dt className="caps text-haze text-[0.65rem]">{role}</dt>
-                      <dd className="text-bone mt-1 text-[1rem] leading-snug">
+                      <dd className="text-bone mt-0.5 text-[1rem] leading-snug">
                         <bdi>{name}</bdi>
                       </dd>
                     </div>
                   ))}
                 </dl>
-                <dl className="mt-8 space-y-3">
+                <dl className="mt-5 space-y-2">
                   <div>
                     <dt className="caps text-haze text-[0.65rem]">Recorded by</dt>
-                    <dd className="text-bone mt-1 text-[1rem] leading-snug">
+                    <dd className="text-bone mt-0.5 text-[1rem] leading-snug">
                       Sampson Dahl
                     </dd>
                   </div>
                   <div>
                     <dt className="caps text-haze text-[0.65rem]">Recorded at</dt>
-                    <dd className="text-bone mt-1 text-[1rem] leading-snug">
+                    <dd className="text-bone mt-0.5 text-[1rem] leading-snug">
                       Brothers Wash and Dry,
                       <br />
                       Ridgewood, Queens, NY.
