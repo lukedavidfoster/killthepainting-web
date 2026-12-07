@@ -168,7 +168,7 @@ export default function Home() {
                 href="/making-the-merch"
                 className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
               >
-                (TEE-SHIRT MAKING BEHIND THE SCENES)
+                (MAKING TEES - BEHIND THE SCENES)
               </Link>
             </p>
           </div>
