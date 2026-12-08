@@ -9,6 +9,7 @@ export function BehindTheScenes() {
         filmTitle="Kill the Painting"
         videoTitle="Kill the Painting — Behind the Scenes"
         portrait
+        autoPlay
       />
     </div>
   );
