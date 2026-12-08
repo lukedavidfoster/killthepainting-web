@@ -20,6 +20,18 @@ export default function BehindTheScenesPage() {
       <div className="mt-8">
         <BehindTheScenes />
       </div>
+      <video
+        controls
+        playsInline
+        preload="metadata"
+        width={1280}
+        height={720}
+        aria-label="Classical Trap — behind the scenes"
+        className="mx-auto mt-12 block h-auto w-full max-w-[52rem]"
+      >
+        <source src="/videos/classical-trap.mp4" type="video/mp4" />
+        Your browser does not support embedded video.
+      </video>
     </main>
   );
 }
