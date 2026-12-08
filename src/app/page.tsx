@@ -150,8 +150,8 @@ export default function Home() {
                   </span>
                   <span className="block">100% Cotton, Seductively Sexy.</span>
                 </p>
-                <div className="mx-auto mt-6 max-w-[42rem] text-right">
-                  <p className="caps text-bone mb-3 text-[1.1rem] leading-[1.5] sm:text-[1.5rem] lg:text-[1.8rem]">
+                <div className="mt-6 text-right">
+                  <p className="caps text-bone mx-auto mb-3 max-w-[42rem] text-[1.1rem] leading-[1.5] sm:text-[1.5rem] lg:text-[1.8rem]">
                     KILL THE PAINTING TEES
                   </p>
                   <Link
