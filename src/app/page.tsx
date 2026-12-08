@@ -151,8 +151,8 @@ export default function Home() {
                   <span className="block">100% Cotton, Seductively Sexy.</span>
                 </p>
                 <div className="mt-6 text-right">
-                  <p className="caps text-bone mx-auto mb-5 max-w-[42rem] text-[1.1rem] leading-[1.15] sm:text-[1.5rem] lg:text-[1.8rem]">
-                    <span className="relative inline-block pb-0.5 after:absolute after:right-[min(0px,calc((42rem-100cqw)/2))] after:bottom-0 after:left-0 after:border-b after:border-current">
+                  <p className="caps text-bone mx-auto mb-2.5 max-w-[42rem] text-[1.1rem] leading-none sm:text-[1.5rem] lg:text-[1.8rem]">
+                    <span className="relative inline-block after:absolute after:right-[min(0px,calc((42rem-100cqw)/2))] after:bottom-0 after:left-0 after:border-b after:border-current">
                       KILL THE PAINTING TEES
                     </span>
                   </p>
