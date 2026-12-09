@@ -150,15 +150,15 @@ export default function Home() {
                   </span>
                   <span className="block">100% Cotton, Seductively Sexy.</span>
                 </p>
-                <div className="mx-auto mt-6 max-w-[42rem] text-right">
-                  <p className="caps text-bone mx-auto mb-2 max-w-[42rem] text-[1.1rem] leading-none sm:text-[1.5rem] lg:text-[1.8rem]">
-                    <span className="relative inline-block pb-2 after:absolute after:right-0 after:bottom-0 after:left-0 after:border-b after:border-current">
+                <div className="mx-auto mt-6 flex max-w-[42rem] flex-col items-end gap-1 text-right">
+                  <p className="caps text-bone border-b border-current pb-1 text-[1.1rem] leading-none sm:text-[1.5rem] lg:text-[1.8rem]">
+                    <span className="block [text-box-edge:cap_alphabetic] [text-box-trim:trim-both]">
                       KILL THE PAINTING TEES
                     </span>
                   </p>
                   <Link
                     href="/gallery"
-                    className="caps text-pink hover:text-bone inline-block text-[0.74rem] leading-none transition-colors"
+                    className="caps text-pink hover:text-bone block text-[0.74rem] leading-none transition-colors [text-box-edge:cap_alphabetic] [text-box-trim:trim-both]"
                   >
                     VIEW THE GALLERY →
                   </Link>
