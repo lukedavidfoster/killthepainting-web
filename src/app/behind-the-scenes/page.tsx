@@ -1,3 +1,4 @@
+import { LocalVideo } from "@/components/LocalVideo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BehindTheScenes } from "@/components/BehindTheScenes";
@@ -19,6 +20,12 @@ export default function BehindTheScenesPage() {
       <h1 className="sr-only">Kill the Painting — Behind the Scenes</h1>
       <div className="mt-8">
         <BehindTheScenes />
+      </div>
+      <div className="mx-auto mt-12 w-full max-w-[24rem]">
+        <LocalVideo
+          src="/videos/classical-trap.mp4"
+          title="Classical Trap — behind the scenes"
+        />
       </div>
     </main>
   );

@@ -126,6 +126,56 @@ export default function Home() {
           </div>
         </section>
 
+        <section id="merch" className="border-t border-white/8">
+          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
+              <h2>Merch</h2>
+              <span className="text-right">Store Coming Soon</span>
+            </div>
+            <figure className="@container w-full">
+              <div className="mx-auto max-w-[42rem]">
+                <Trailer
+                  youTubeId="IfS3z6lp4jM"
+                  still={null}
+                  stillAlt=""
+                  filmTitle="Kill the Painting"
+                  videoTitle="Kill the Painting — Merch"
+                />
+              </div>
+              <figcaption className="text-haze mt-6 text-left">
+                <p className="caps mx-auto max-w-[42rem] text-[0.68rem] leading-[2] sm:text-[0.78rem]">
+                  <span className="block">
+                    <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
+                    Human Designed, Hand Printed,
+                  </span>
+                  <span className="block">100% Cotton, Seductively Sexy.</span>
+                </p>
+                <div className="mx-auto mt-6 flex max-w-[42rem] flex-col items-end gap-1 text-right">
+                  <p className="caps text-bone border-b border-current pb-1 text-[1.1rem] leading-none sm:text-[1.5rem] lg:text-[1.8rem]">
+                    <span className="block [text-box-edge:cap_alphabetic] [text-box-trim:trim-both]">
+                      KILL THE PAINTING TEES
+                    </span>
+                  </p>
+                  <Link
+                    href="/gallery"
+                    className="caps text-pink hover:text-bone block text-[0.74rem] leading-none transition-colors [text-box-edge:cap_alphabetic] [text-box-trim:trim-both]"
+                  >
+                    VIEW THE GALLERY →
+                  </Link>
+                </div>
+              </figcaption>
+            </figure>
+            <p className="mt-10 text-center">
+              <Link
+                href="/making-the-merch"
+                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+              >
+                (MAKING TEES - BEHIND THE SCENES)
+              </Link>
+            </p>
+          </div>
+        </section>
+
         {film.laurels.length > 0 && (
           <section aria-label="Selections and awards" className="border-t border-white/8">
             <ul className="mx-auto flex max-w-[82rem] flex-wrap items-center justify-center gap-x-12 gap-y-8 px-6 py-14 sm:px-10">
@@ -144,55 +194,7 @@ export default function Home() {
           </section>
         )}
 
-        <section id="merch" className="border-t border-white/8">
-          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
-              <h2>Merch</h2>
-              <span className="text-right">Store Coming Soon</span>
-            </div>
-            <figure className="@container w-full">
-              <div className="mx-auto max-w-[42rem]">
-                <Trailer
-                  youTubeId="IfS3z6lp4jM"
-                  still={null}
-                  stillAlt=""
-                  filmTitle="Kill the Painting"
-                  videoTitle="Kill the Painting — Merch"
-                />
-              </div>
-              <figcaption className="text-haze mt-6 text-left">
-                <p className="caps text-[0.68rem] leading-[2] sm:text-[0.78rem]">
-                  <span className="block">
-                    <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
-                    Human Designed, Hand Printed,
-                  </span>
-                  <span className="block">100% Cotton, Seductively Sexy.</span>
-                </p>
-                <div className="mt-6 text-right">
-                  <p className="caps text-bone mb-3 text-[1.1rem] leading-[1.5] sm:text-[1.5rem] lg:text-[1.8rem]">
-                    KILL THE PAINTING TEES
-                  </p>
-                  <Link
-                    href="/gallery"
-                    className="caps text-pink hover:text-bone text-[0.74rem] underline underline-offset-4 transition-colors"
-                  >
-                    VIEW THE GALLERY →
-                  </Link>
-                </div>
-              </figcaption>
-            </figure>
-            <p className="mt-10 text-center">
-              <Link
-                href="/making-the-merch"
-                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
-              >
-                (TEE-SHIRT MAKING BEHIND THE SCENES)
-              </Link>
-            </p>
-          </div>
-        </section>
-
-        <section id="soundtrack" className="border-t border-white/8">
+        <section id="soundtrack" className="bg-ink border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
               <h2>Soundtrack</h2>
@@ -241,20 +243,22 @@ export default function Home() {
                   </div>
                 </dl>
               </div>
-              <a
-                href={film.links.soundtrack}
-                aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
-                className="block w-full max-w-[24rem] justify-self-end"
-              >
-                <Image
-                  src="/images/original-soundtrack.png"
-                  alt="Kill the Painting Original Soundtrack by David and the Lenny’s"
-                  width={3000}
-                  height={3000}
-                  sizes="(max-width: 432px) calc(100vw - 48px), 384px"
-                  className="h-auto w-full"
-                />
-              </a>
+              <div className="w-full max-w-[24rem] justify-self-end">
+                <a
+                  href={film.links.soundtrack}
+                  aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
+                  className="block w-full"
+                >
+                  <Image
+                    src="/images/original-soundtrack.png"
+                    alt="Kill the Painting Original Soundtrack by David and the Lenny’s"
+                    width={3000}
+                    height={3000}
+                    sizes="(max-width: 432px) calc(100vw - 48px), 384px"
+                    className="h-auto w-full"
+                  />
+                </a>
+              </div>
             </div>
 
             <p className="mt-8 text-center">
@@ -262,7 +266,7 @@ export default function Home() {
                 href="/album-recording"
                 className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
               >
-                (ALBUM RECORDING BEHIND THE SCENES)
+                (ALBUM RECORDING - BEHIND THE SCENES)
               </Link>
             </p>
           </div>
@@ -287,22 +291,31 @@ export default function Home() {
           </div>
         </section>
 
-        <section aria-label="Film posters" className="border-t border-white/8">
+        <section
+          id="posters"
+          aria-label="Film posters"
+          className="bg-ink border-t border-white/8"
+        >
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div
               aria-label="Film poster triptych"
               className="grid grid-cols-3 items-start gap-3 sm:gap-6"
             >
               {film.posterTriptych.map((poster) => (
-                <Image
+                <Link
                   key={poster.src}
-                  src={poster.src}
-                  alt={poster.alt}
-                  width={1200}
-                  height={1800}
-                  sizes="(max-width: 640px) 30vw, (max-width: 1312px) 28vw, 390px"
-                  className="h-auto w-full"
-                />
+                  href="/posters-gallery"
+                  aria-label={`View posters gallery: ${poster.alt}`}
+                >
+                  <Image
+                    src={poster.src}
+                    alt={poster.alt}
+                    width={1200}
+                    height={1800}
+                    sizes="(max-width: 640px) 30vw, (max-width: 1312px) 28vw, 390px"
+                    className="h-auto w-full"
+                  />
+                </Link>
               ))}
             </div>
           </div>
