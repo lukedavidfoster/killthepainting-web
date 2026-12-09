@@ -17,8 +17,10 @@ export default function PostersGalleryPage() {
       >
         ← Back to Kill the Painting
       </Link>
-      <h1 className="caps text-pink mt-12 text-[0.74rem]">Posters Gallery</h1>
-      <div className="mt-8 grid items-start gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      <h1 className="caps text-pink mt-12 text-center text-[0.74rem]">Posters Gallery</h1>
+      <h2 className="caps text-pink mt-12 text-[0.74rem]">KTP Classic</h2>
+      <hr className="border-pink mt-4 border-0 border-t" />
+      <div className="mt-6 grid items-start gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {film.posterTriptych.map((poster) => (
           <Image
             key={poster.src}
