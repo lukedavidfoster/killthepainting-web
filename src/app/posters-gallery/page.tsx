@@ -18,7 +18,7 @@ export default function PostersGalleryPage() {
         ← Back to Kill the Painting
       </Link>
       <h1 className="caps text-pink mt-12 text-center text-[0.74rem]">Posters Gallery</h1>
-      <h2 className="caps text-pink mt-12 text-[0.74rem]">KTP Classic</h2>
+      <h2 className="caps text-pink mt-12 text-[0.74rem]">THE KTP CLASSIC COLLECTION</h2>
       <hr className="border-pink mt-4 border-0 border-t" />
       <div className="mt-6 grid items-start gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {film.posterTriptych.map((poster) => (
@@ -28,6 +28,37 @@ export default function PostersGalleryPage() {
             alt={poster.alt}
             width={1200}
             height={1800}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 390px"
+            className="h-auto w-full"
+          />
+        ))}
+      </div>
+      <h2 className="caps text-pink mt-12 text-[0.74rem]">SHOW POSTERS</h2>
+      <hr className="border-pink mt-4 border-0 border-t" />
+      <div className="mt-6 grid items-start gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        {[
+          {
+            src: "/images/show-posters/hideout.jpg",
+            alt: "Kill the Painting movie premiere at The Hideout",
+            width: 1200,
+            height: 1800,
+          },
+          {
+            src: "/images/show-posters/gutter-dec20.jpg",
+            alt: "Kill the Painting December 20 release party at The Gutter",
+            width: 1200,
+            height: 1800,
+          },
+          {
+            src: "/images/show-posters/indiana-tour.png",
+            alt: "Kill the Painting Indiana Summer ’26 Tour",
+            width: 1696,
+            height: 2528,
+          },
+        ].map((poster) => (
+          <Image
+            key={poster.src}
+            {...poster}
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 390px"
             className="h-auto w-full"
           />
