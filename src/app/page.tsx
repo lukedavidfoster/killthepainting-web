@@ -291,22 +291,31 @@ export default function Home() {
           </div>
         </section>
 
-        <section aria-label="Film posters" className="bg-ink border-t border-white/8">
+        <section
+          id="posters"
+          aria-label="Film posters"
+          className="bg-ink border-t border-white/8"
+        >
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div
               aria-label="Film poster triptych"
               className="grid grid-cols-3 items-start gap-3 sm:gap-6"
             >
               {film.posterTriptych.map((poster) => (
-                <Image
+                <Link
                   key={poster.src}
-                  src={poster.src}
-                  alt={poster.alt}
-                  width={1200}
-                  height={1800}
-                  sizes="(max-width: 640px) 30vw, (max-width: 1312px) 28vw, 390px"
-                  className="h-auto w-full"
-                />
+                  href="/posters-gallery"
+                  aria-label={`View posters gallery: ${poster.alt}`}
+                >
+                  <Image
+                    src={poster.src}
+                    alt={poster.alt}
+                    width={1200}
+                    height={1800}
+                    sizes="(max-width: 640px) 30vw, (max-width: 1312px) 28vw, 390px"
+                    className="h-auto w-full"
+                  />
+                </Link>
               ))}
             </div>
           </div>
