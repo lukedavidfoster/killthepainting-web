@@ -44,16 +44,16 @@ export default function PostersGalleryPage() {
             height: 1800,
           },
           {
-            src: "/images/show-posters/gutter-dec20.jpg",
-            alt: "Kill the Painting December 20 release party at The Gutter",
-            width: 1200,
-            height: 1800,
-          },
-          {
             src: "/images/show-posters/indiana-tour.png",
             alt: "Kill the Painting Indiana Summer ’26 Tour",
             width: 1696,
             height: 2528,
+          },
+          {
+            src: "/images/show-posters/gutter-dec20.jpg",
+            alt: "Kill the Painting December 20 release party at The Gutter",
+            width: 1200,
+            height: 1800,
           },
         ].map((poster) => (
           <Image
