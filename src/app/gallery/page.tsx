@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function GalleryPage() {
   return (
-    <main className="mx-auto min-h-[100svh] max-w-[82rem] px-6 py-10 sm:px-10 lg:px-16">
+    <main className="mx-auto min-h-[100svh] w-full min-w-0 max-w-[82rem] px-6 py-10 sm:px-10 lg:px-16">
       <Link
         href="/#merch"
         className="caps text-haze hover:text-pink text-[0.72rem] transition-colors"
