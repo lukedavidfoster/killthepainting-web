@@ -16,7 +16,7 @@ export default function GalleryPage() {
       >
         ← Back to Merch
       </Link>
-      <h1 className="caps text-pink mt-12 text-[0.74rem]">Gallery</h1>
+      <h1 className="caps text-pink mt-12 text-center text-[0.74rem]">Gallery</h1>
       <GalleryStrip />
     </main>
   );
