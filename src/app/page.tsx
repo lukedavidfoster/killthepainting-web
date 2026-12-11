@@ -15,9 +15,7 @@ export default function Home() {
   const director = film.credits.find(
     (c) => /direct/i.test(c.role) && c.name !== "TODO",
   )?.name;
-  const credits = film.credits.filter(
-    (c) => c.name !== "TODO" && c.role !== "Starring",
-  );
+  const credits = film.credits.filter((c) => c.name !== "TODO" && c.role !== "Starring");
   const email = film.links.contactEmail;
 
   return (
