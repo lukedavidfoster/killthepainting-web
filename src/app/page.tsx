@@ -15,7 +15,7 @@ export default function Home() {
   const director = film.credits.find(
     (c) => /direct/i.test(c.role) && c.name !== "TODO",
   )?.name;
-  const credits = film.credits.filter((c) => c.name !== "TODO");
+  const credits = film.credits.filter((c) => c.name !== "TODO" && c.role !== "Starring");
   const email = film.links.contactEmail;
 
   return (
@@ -284,6 +284,18 @@ export default function Home() {
                   >
                     <dt className="caps text-haze pt-1 text-[0.66rem]">{credit.role}</dt>
                     <dd className="text-bone m-0 text-[1.05rem]">{credit.name}</dd>
+                  </div>
+                ))}
+              </dl>
+              <h3 className="caps text-haze mt-8 mb-4 text-[0.66rem]">Starring</h3>
+              <dl className="space-y-4">
+                {film.cast.map((member) => (
+                  <div
+                    key={member.character}
+                    className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-x-5 sm:grid-cols-[13rem_1fr]"
+                  >
+                    <dt className="text-haze text-[1.05rem]">{member.character}</dt>
+                    <dd className="text-bone m-0 text-[1.05rem]">{member.actor}</dd>
                   </div>
                 ))}
               </dl>

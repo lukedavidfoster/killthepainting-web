@@ -103,6 +103,13 @@ export const film = {
     },
   ] satisfies Credit[],
 
+  cast: [
+    { character: "Lenny Lonnagain", actor: "Michael Pezzuto" },
+    { character: "David Mannequin", actor: "Josh Smith" },
+    { character: "Rudy Malamore", actor: "Luke David Foster" },
+    { character: "Molly", actor: "Sydney Paige" },
+  ],
+
   laurels: [] as Laurel[],
 
   press: [] as PressQuote[],
