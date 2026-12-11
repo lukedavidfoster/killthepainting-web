@@ -17,18 +17,19 @@ const photos = [
 
 export function GalleryStrip() {
   return (
-    <section aria-labelledby="skrrrrt-title" className="mt-8">
-      <div className="mb-6 flex items-center justify-between gap-4">
+    <section aria-labelledby="skrrrrt-title" className="mt-12">
+      <div className="flex items-center justify-between gap-4">
         <h2 id="skrrrrt-title" className="font-display text-white text-3xl leading-tight sm:text-4xl lg:text-5xl">
           skrrrrt
         </h2>
       </div>
+      <hr className="border-pink mt-4 border-0 border-t" />
       <div
         id="skrrrrt-photos"
         role="region"
         aria-label="skrrrrt photo collection, scroll left or right"
         tabIndex={0}
-        className="gallery-scroll flex snap-x snap-proximity gap-4 overflow-x-auto overscroll-x-contain pb-5 focus-visible:outline-2 focus-visible:outline-pink"
+        className="gallery-scroll mt-6 flex snap-x snap-proximity gap-4 overflow-x-auto overscroll-x-contain pb-5 focus-visible:outline-2 focus-visible:outline-pink"
       >
         {photos.map(([name, width, alt], index) => (
           <Image
