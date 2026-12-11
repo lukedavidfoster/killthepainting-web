@@ -296,7 +296,7 @@ export default function Home() {
                     key={member.character}
                     className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-x-5 sm:grid-cols-[13rem_1fr]"
                   >
-                    <dt className="text-haze text-[1.05rem]">{member.character}</dt>
+                    <dt className="caps text-haze pt-1 text-[0.66rem]">{member.character}</dt>
                     <dd className="text-bone m-0 text-[1.05rem]">{member.actor}</dd>
                   </div>
                 ))}
