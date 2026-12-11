@@ -28,7 +28,7 @@ export function GalleryStrip() {
         role="region"
         aria-label="SKRRRRT photo collection, scroll left or right"
         tabIndex={0}
-        className="flex snap-x snap-proximity gap-4 overflow-x-auto overscroll-x-contain pb-5 focus-visible:outline-2 focus-visible:outline-pink"
+        className="gallery-scroll flex snap-x snap-proximity gap-4 overflow-x-auto overscroll-x-contain pb-5 focus-visible:outline-2 focus-visible:outline-pink"
       >
         {photos.map(([name, width, alt], index) => (
           <Image
