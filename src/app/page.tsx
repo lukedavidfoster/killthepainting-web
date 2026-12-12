@@ -152,7 +152,7 @@ export default function Home() {
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem] lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1.3fr)] lg:gap-10">
               <h2>Merch</h2>
-              <span className="text-right">Store Coming Soon</span>
+              <span className="text-right lg:col-start-3">Store Coming Soon</span>
             </div>
             <figure className="@container w-full">
               <div className="mx-auto max-w-[42rem]">
@@ -170,7 +170,9 @@ export default function Home() {
                     <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
                     Human Designed, Hand Printed,
                   </span>
-                  <span className="block">100% Cotton, Seductively Sexy.</span>
+                  <span className="block">
+                    100% Cotton, <span className="text-pink">Seductively Sexy.</span>
+                  </span>
                 </p>
                 <div className="mx-auto mt-6 flex max-w-[42rem] flex-col items-end gap-1 text-right">
                   <p className="caps text-bone border-b border-current pb-1 text-[1.1rem] leading-none sm:text-[1.5rem] lg:text-[1.8rem]">
@@ -354,7 +356,7 @@ export default function Home() {
               aria-label="Film poster triptych"
               className="grid grid-cols-3 items-start gap-3 sm:gap-6"
             >
-              {film.posterTriptych.map((poster) => (
+              {film.painterTriptych.map((poster) => (
                 <Link
                   key={poster.src}
                   href="/posters-gallery"
@@ -363,8 +365,9 @@ export default function Home() {
                   <Image
                     src={poster.src}
                     alt={poster.alt}
-                    width={1200}
-                    height={1800}
+                    width={2448}
+                    height={4338}
+                    unoptimized
                     sizes="(max-width: 640px) 30vw, (max-width: 1312px) 28vw, 390px"
                     className="h-auto w-full"
                   />
