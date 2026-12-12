@@ -5,18 +5,18 @@ import { film } from "@/content/film";
 
 const goodbyeLenny = [
   {
-    src: "/images/goodbye-lenny/02.jpg",
-    width: 808,
+    src: "/images/goodbye-lenny/02-bordered.svg",
+    width: 816,
     alt: "Lenny looking upward in a tilted close-up",
   },
   {
-    src: "/images/goodbye-lenny/01.jpg",
-    width: 815,
+    src: "/images/goodbye-lenny/01-bordered.svg",
+    width: 816,
     alt: "Lenny looking forward in a close-up framed by long hair",
   },
   {
-    src: "/images/goodbye-lenny/05.jpg",
-    width: 809,
+    src: "/images/goodbye-lenny/05-bordered.svg",
+    width: 816,
     alt: "Lenny grinning in a tilted close-up",
   },
 ];
@@ -48,8 +48,7 @@ export default function PostersGalleryPage() {
           },
           {
             title: "LENNY/THE PAINTER",
-            cropped: true,
-            posters: goodbyeLenny.map((poster) => ({ ...poster, height: 1440 })),
+            posters: goodbyeLenny.map((poster) => ({ ...poster, height: 1446 })),
           },
           {
             title: "SHOW POSTERS",
