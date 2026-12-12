@@ -4,7 +4,7 @@ import Image from "next/image";
 
 const collections = [
   {
-    title: "skrrrrt.",
+    title: "SKRRRRRRT",
     href: "/gallery/skrrrrt",
     cover: "/images/gallery/skrrrrt/cover.webp",
     alt: "Rooftop portrait in a green Kill the Painting shirt against city lights",
@@ -36,7 +36,7 @@ export default function GalleryPage() {
             className="group block"
             aria-label={`View the ${collection.title} collection`}
           >
-            <h2 className="font-display group-hover:text-pink text-3xl leading-tight text-white transition-colors sm:text-4xl lg:text-5xl">
+            <h2 className="font-display text-pink text-3xl leading-tight transition-colors group-hover:text-white group-focus-visible:text-white sm:text-4xl lg:text-5xl">
               {collection.title}
             </h2>
             <hr className="border-pink mt-4 border-0 border-t" />
