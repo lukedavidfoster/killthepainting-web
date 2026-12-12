@@ -1,12 +1,4 @@
-import Image from "next/image";
-import { Concert_One } from "next/font/google";
-
-const collectionTitle = Concert_One({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
+import { GalleryPhotos } from "./GalleryPhotos";
 const photos = [
   ["DSC02271", 2400, "Looking down at the shirt with city lights behind"],
   ["DSC02352", 1067, "Side view in sunglasses, a dark jacket and long skirt"],
@@ -29,31 +21,12 @@ export function GalleryStrip({ headingLevel = "h2" }: { headingLevel?: "h1" | "h
       <div className="py-8 text-center sm:py-12">
         <Heading
           id="skrrrrt-title"
-          className={`${collectionTitle.className} text-[clamp(2.5rem,10vw,9rem)] leading-none text-[#c3c7c4]`}
+          className="font-display text-[clamp(2rem,8vw,7rem)] leading-none text-[#c3c7c4]"
         >
           SKRRRRRRT
         </Heading>
       </div>
-      <div
-        id="skrrrrt-photos"
-        role="region"
-        aria-label="skrrrrt photo collection, scroll left or right"
-        tabIndex={0}
-        className="gallery-scroll focus-visible:outline-pink mt-6 flex snap-x snap-proximity gap-4 overflow-x-auto overscroll-x-contain pb-5 focus-visible:outline-2"
-      >
-        {photos.map(([name, width, alt], index) => (
-          <Image
-            key={name}
-            src={`/images/gallery/skrrrrt/${name}.webp`}
-            alt={alt}
-            width={width}
-            height={1600}
-            unoptimized
-            loading={index < 3 ? "eager" : "lazy"}
-            className="h-[min(65svh,40rem)] w-auto max-w-none shrink-0 snap-start"
-          />
-        ))}
-      </div>
+      <GalleryPhotos photos={photos} />
     </section>
   );
 }
