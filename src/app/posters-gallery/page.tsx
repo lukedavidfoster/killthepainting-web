@@ -5,19 +5,19 @@ import { film } from "@/content/film";
 
 const goodbyeLenny = [
   {
-    src: "/images/goodbye-lenny/05.jpg",
-    width: 809,
-    alt: "Lenny grinning in a tilted close-up",
-  },
-  {
-    src: "/images/goodbye-lenny/04.jpg",
-    width: 810,
-    alt: "Lenny looking forward through strands of hair",
-  },
-  {
     src: "/images/goodbye-lenny/02.jpg",
     width: 808,
     alt: "Lenny looking upward in a tilted close-up",
+  },
+  {
+    src: "/images/goodbye-lenny/01.jpg",
+    width: 815,
+    alt: "Lenny looking forward in a close-up framed by long hair",
+  },
+  {
+    src: "/images/goodbye-lenny/05.jpg",
+    width: 809,
+    alt: "Lenny grinning in a tilted close-up",
   },
 ];
 
