@@ -10,7 +10,7 @@ const goodbyeLenny = [
     alt: "Lenny looking upward in a tilted close-up",
   },
   {
-    src: "/images/goodbye-lenny/01-bordered.svg",
+    src: "/images/goodbye-lenny/01-credits.svg",
     width: 816,
     alt: "Lenny looking forward in a close-up framed by long hair",
   },

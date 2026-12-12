@@ -226,7 +226,11 @@ export function PosterEditor() {
               {["02", "01", "05"].map((name, index) => (
                 <div key={name} className="relative" style={{ aspectRatio: `${W}/${H}` }}>
                   <Image
-                    src={`/images/goodbye-lenny/${name}-bordered.svg`}
+                    src={
+                      name === "01"
+                        ? "/images/goodbye-lenny/01-credits.svg"
+                        : `/images/goodbye-lenny/${name}-bordered.svg`
+                    }
                     alt={`${["Left", "Center", "Right"][index]} triptych poster`}
                     width={W}
                     height={H}
