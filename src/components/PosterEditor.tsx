@@ -216,7 +216,38 @@ export function PosterEditor() {
             )}
           </div>
         </div>
-        <aside className="w-full max-w-sm space-y-6 md:sticky md:top-8">
+        <aside className="w-full min-w-0 space-y-6 md:sticky md:top-8">
+          <section aria-label="Live triptych preview">
+            <h2 className="caps text-pink mb-4 text-xs">Triptych preview</h2>
+            <div className="grid grid-cols-3 items-start gap-2">
+              {["02", "01", "05"].map((name, index) => (
+                <div key={name} className="relative" style={{ aspectRatio: `${W}/${H}` }}>
+                  <Image
+                    src={`/images/goodbye-lenny/${name}-bordered.svg`}
+                    alt={`${["Left", "Center", "Right"][index]} triptych poster`}
+                    width={W}
+                    height={H}
+                    unoptimized
+                    className="h-full w-full"
+                  />
+                  {index === 0 && (
+                    <Image
+                      src="/images/title-treatment.png"
+                      alt="Logo placement in triptych"
+                      width={1217}
+                      height={1194}
+                      className="absolute h-auto"
+                      style={{
+                        left: `${(placement.x / W) * 100}%`,
+                        top: `${(placement.y / H) * 100}%`,
+                        width: `${(placement.width / W) * 100}%`,
+                      }}
+                    />
+                  )}
+                </div>
+              ))}
+            </div>
+          </section>
           <label className="block text-sm">
             Logo size
             <input
