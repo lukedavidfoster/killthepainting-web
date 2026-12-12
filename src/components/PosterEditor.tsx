@@ -100,9 +100,10 @@ export function PosterEditor() {
         placement.width,
         placement.width * ratio,
       );
-      ctx.strokeStyle = "white";
-      ctx.lineWidth = 6;
-      ctx.strokeRect(3, 3, 810, 1440);
+      ctx.fillStyle = "white";
+      ctx.font = "32px Arial";
+      ctx.textAlign = "center";
+      ctx.fillText("December 20, 2026", 408, 1396);
       const blob = await new Promise<Blob | null>((resolve) =>
         canvas.toBlob(resolve, "image/png"),
       );
@@ -128,7 +129,7 @@ export function PosterEditor() {
           style={{ aspectRatio: `${W}/${H}` }}
         >
           <Image
-            src="/images/goodbye-lenny/02-bordered.svg"
+            src="/images/goodbye-lenny/02-caption.svg"
             alt="Left triptych poster"
             width={W}
             height={H}
@@ -229,7 +230,7 @@ export function PosterEditor() {
                     src={
                       name === "01"
                         ? "/images/goodbye-lenny/01-credits.svg"
-                        : `/images/goodbye-lenny/${name}-bordered.svg`
+                        : `/images/goodbye-lenny/${name}-caption.svg`
                     }
                     alt={`${["Left", "Center", "Right"][index]} triptych poster`}
                     width={W}
