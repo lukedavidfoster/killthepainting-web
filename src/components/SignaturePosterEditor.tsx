@@ -5,7 +5,7 @@ import Image from "next/image";
 
 const W = 816,
   H = 1446,
-  ratio = 1170 / 1345;
+  ratio = 1106 / 1422;
 const initial = { x: 360, y: 1040, width: 400 };
 type Placement = typeof initial;
 function constrain(p: Placement): Placement {
@@ -71,7 +71,7 @@ export function SignaturePosterEditor() {
     try {
       const [photo, signature] = await Promise.all([
         loadImage("/images/goodbye-lenny/05.jpg"),
-        loadImage("/images/goodbye-lenny/signature-textured.png"),
+        loadImage("/images/goodbye-lenny/signature-black.png"),
       ]);
       const canvas = document.createElement("canvas");
       canvas.width = W;
@@ -141,7 +141,7 @@ export function SignaturePosterEditor() {
               left: `${(placement.x / W) * 100}%`,
               top: `${(placement.y / H) * 100}%`,
               width: `${(placement.width / W) * 100}%`,
-              aspectRatio: `1345/1170`,
+              aspectRatio: `1422/1106`,
               outline: guides ? "1px solid #ee9bc9" : undefined,
             }}
             onPointerDown={(event) => {
@@ -200,10 +200,10 @@ export function SignaturePosterEditor() {
             }}
           >
             <Image
-              src="/images/goodbye-lenny/signature-textured.png"
+              src="/images/goodbye-lenny/signature-black.png"
               alt="Lenny signature"
-              width={1345}
-              height={1170}
+              width={1422}
+              height={1106}
               draggable={false}
               className="pointer-events-none h-full w-full"
             />
@@ -232,10 +232,10 @@ export function SignaturePosterEditor() {
                   />
                   {index === 2 && (
                     <Image
-                      src="/images/goodbye-lenny/signature-textured.png"
+                      src="/images/goodbye-lenny/signature-black.png"
                       alt="Signature placement in triptych"
-                      width={1345}
-                      height={1170}
+                      width={1422}
+                      height={1106}
                       className="absolute h-auto"
                       style={{
                         left: `${(placement.x / W) * 100}%`,
@@ -286,7 +286,7 @@ export function SignaturePosterEditor() {
                       JSON.stringify(
                         {
                           image: "05.jpg",
-                          signature: "signature-textured.png",
+                          signature: "signature-black.png",
                           canvas: { width: W, height: H },
                           ...placement,
                         },
