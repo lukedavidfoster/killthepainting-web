@@ -220,7 +220,7 @@ export default function Home() {
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
             <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem] lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1.3fr)] lg:gap-10">
               <h2>Soundtrack</h2>
-              <h3 className="caps text-haze hidden text-[0.65rem] lg:block">
+              <h3 className="caps text-haze hidden text-[0.74rem] lg:block">
                 Track List
               </h3>
               <a
