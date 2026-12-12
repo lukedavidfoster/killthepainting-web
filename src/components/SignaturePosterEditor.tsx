@@ -101,8 +101,7 @@ export function SignaturePosterEditor() {
         placement.width * ratio,
       );
       ctx.fillStyle = "white";
-      ctx.font = 'bold 34px "DIN Condensed", Impact, "Arial Narrow", sans-serif';
-      ctx.letterSpacing = "2px";
+      ctx.font = "32px Arial";
       ctx.textAlign = "center";
       ctx.fillText("DECEMBER 20, 2026", 408, 1396);
       const blob = await new Promise<Blob | null>((resolve) =>
