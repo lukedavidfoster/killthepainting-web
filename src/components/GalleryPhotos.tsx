@@ -5,6 +5,48 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 type Photo = readonly [name: string, width: number, alt: string];
 
+// Trim the stray object at the left edge without modifying the source photos.
+const leftCrop: Record<string, number> = { DSC02369: 40, DSC02370: 10 };
+
+function CroppedPhoto({
+  name,
+  width,
+  alt,
+  viewer = false,
+}: {
+  name: string;
+  width: number;
+  alt: string;
+  viewer?: boolean;
+}) {
+  const crop = leftCrop[name];
+  const clipId = `${name}-${viewer ? "viewer" : "grid"}-crop`;
+  return (
+    <svg
+      role="img"
+      aria-label={alt}
+      viewBox={`${crop} 0 ${width - crop} 1600`}
+      preserveAspectRatio="xMidYMid meet"
+      className={
+        viewer ? "h-full w-full overflow-hidden" : "h-auto w-full overflow-hidden"
+      }
+      style={viewer ? undefined : { aspectRatio: `${width - crop} / 1600` }}
+    >
+      <defs>
+        <clipPath id={clipId}>
+          <rect x={crop} y={0} width={width - crop} height={1600} />
+        </clipPath>
+      </defs>
+      <image
+        href={`/images/gallery/skrrrrt/${name}.webp`}
+        width={width}
+        height={1600}
+        clipPath={`url(#${clipId})`}
+      />
+    </svg>
+  );
+}
+
 export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const slides = useRef<HTMLDivElement>(null);
@@ -59,18 +101,22 @@ export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
                   type="button"
                   aria-label={`Open photo: ${alt}`}
                   onClick={() => open(photos.findIndex((photo) => photo[0] === name))}
-                  style={{ flexGrow: width / 1600 }}
+                  style={{ flexGrow: (width - (leftCrop[name] ?? 0)) / 1600 }}
                   className="focus-visible:outline-pink min-w-0 basis-[calc(50%-0.375rem)] cursor-zoom-in overflow-hidden focus-visible:outline-2 sm:basis-0 sm:last:only:max-w-[20%]"
                 >
-                  <Image
-                    src={`/images/gallery/skrrrrt/${name}.webp`}
-                    alt={alt}
-                    width={width}
-                    height={1600}
-                    unoptimized
-                    loading={rowIndex === 0 ? "eager" : "lazy"}
-                    className="aspect-[3/4] h-full w-full object-cover sm:aspect-auto sm:h-auto"
-                  />
+                  {leftCrop[name] ? (
+                    <CroppedPhoto name={name} width={width} alt={alt} />
+                  ) : (
+                    <Image
+                      src={`/images/gallery/skrrrrt/${name}.webp`}
+                      alt={alt}
+                      width={width}
+                      height={1600}
+                      unoptimized
+                      loading={rowIndex === 0 ? "eager" : "lazy"}
+                      className="aspect-[3/4] h-full w-full object-cover sm:aspect-auto sm:h-auto"
+                    />
+                  )}
                 </button>
               ))}
             </div>
@@ -111,14 +157,18 @@ export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
               key={name}
               className="relative flex h-full w-full shrink-0 snap-center snap-always items-center justify-center px-4 py-16 sm:px-12"
             >
-              <Image
-                src={`/images/gallery/skrrrrt/${name}.webp`}
-                alt={alt}
-                width={width}
-                height={1600}
-                unoptimized
-                className="h-full w-full object-contain"
-              />
+              {leftCrop[name] ? (
+                <CroppedPhoto name={name} width={width} alt={alt} viewer />
+              ) : (
+                <Image
+                  src={`/images/gallery/skrrrrt/${name}.webp`}
+                  alt={alt}
+                  width={width}
+                  height={1600}
+                  unoptimized
+                  className="h-full w-full object-contain"
+                />
+              )}
               <figcaption className="absolute bottom-6 text-xs text-white/60">
                 {index + 1} / {photos.length}
               </figcaption>
