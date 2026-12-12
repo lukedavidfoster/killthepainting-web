@@ -8,10 +8,10 @@ export const metadata: Metadata = {
 };
 
 const variations = [
-  [5, 4, 2],
-  [3, 4, 5],
-  [3, 1, 5],
-  [5, 1, 2],
+  [5, 4, 3],
+  [2, 4, 5],
+  [2, 1, 5],
+  [5, 1, 3],
 ];
 const widths: Record<number, number> = { 1: 815, 2: 808, 3: 811, 4: 810, 5: 809 };
 
