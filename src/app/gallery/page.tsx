@@ -30,26 +30,39 @@ export default function GalleryPage() {
       <h1 className="caps text-pink mt-12 text-center text-[0.74rem]">Gallery</h1>
       <div className="mt-12 space-y-12">
         {collections.map((collection) => (
-          <Link
-            key={collection.href}
-            href={collection.href}
-            className="group block"
-            aria-label={`View the ${collection.title} collection`}
-          >
-            <h2 className="font-display group-hover:text-pink group-focus-visible:text-pink text-left text-3xl leading-tight text-[#c3c7c4] transition-colors sm:text-4xl lg:text-5xl">
-              {collection.title}
-            </h2>
+          <section key={collection.href}>
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <h2 className="font-display text-left text-3xl leading-tight text-[#c3c7c4] transition-colors sm:text-4xl lg:text-5xl">
+                <Link
+                  href={collection.href}
+                  className="hover:text-pink focus-visible:text-pink transition-colors"
+                >
+                  {collection.title}
+                </Link>
+              </h2>
+              <Link
+                href={collection.href}
+                className="caps text-pink hover:text-bone block text-[0.74rem] leading-none transition-colors [text-box-edge:cap_alphabetic] [text-box-trim:trim-both]"
+              >
+                VIEW COLLECTION →
+              </Link>
+            </div>
             <hr className="border-pink mt-4 border-0 border-t" />
-            <Image
-              src={collection.cover}
-              alt={collection.alt}
-              width={collection.width}
-              height={collection.height}
-              sizes="(max-width: 1312px) 100vw, 1184px"
-              className="mt-6 h-auto w-full"
-              priority
-            />
-          </Link>
+            <Link
+              href={collection.href}
+              aria-label={`View the ${collection.title} collection`}
+            >
+              <Image
+                src={collection.cover}
+                alt={collection.alt}
+                width={collection.width}
+                height={collection.height}
+                sizes="(max-width: 1312px) 100vw, 1184px"
+                className="mt-6 h-auto w-full"
+                priority
+              />
+            </Link>
+          </section>
         ))}
       </div>
     </main>
