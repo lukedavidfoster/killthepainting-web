@@ -15,16 +15,17 @@ const photos = [
   ["DSC02371", 1067, "Back of the green shirt overlooking the city lights"],
 ] as const;
 
-export function GalleryStrip() {
+export function GalleryStrip({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" }) {
+  const Heading = headingLevel;
   return (
     <section aria-labelledby="skrrrrt-title" className="mt-12">
       <div className="flex items-center justify-between gap-4">
-        <h2
+        <Heading
           id="skrrrrt-title"
           className="font-display text-3xl leading-tight text-white sm:text-4xl lg:text-5xl"
         >
           skrrrrt.
-        </h2>
+        </Heading>
       </div>
       <hr className="border-pink mt-4 border-0 border-t" />
       <div
