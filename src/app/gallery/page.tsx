@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { galleryTitleFont } from "@/components/galleryTitleFont";
 
 const collections = [
   {
@@ -37,9 +36,7 @@ export default function GalleryPage() {
             className="group block"
             aria-label={`View the ${collection.title} collection`}
           >
-            <h2
-              className={`${galleryTitleFont.className} group-hover:text-pink group-focus-visible:text-pink text-3xl leading-tight text-[#c3c7c4] transition-colors sm:text-4xl lg:text-5xl`}
-            >
+            <h2 className="font-display group-hover:text-pink group-focus-visible:text-pink text-right text-3xl leading-tight text-[#c3c7c4] transition-colors sm:text-4xl lg:text-5xl">
               {collection.title}
             </h2>
             <hr className="border-pink mt-4 border-0 border-t" />
