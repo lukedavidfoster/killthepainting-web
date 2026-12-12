@@ -71,7 +71,7 @@ export function SignaturePosterEditor() {
     try {
       const [photo, signature] = await Promise.all([
         loadImage("/images/goodbye-lenny/05.jpg"),
-        loadImage("/images/goodbye-lenny/signature-black.png"),
+        loadImage("/images/goodbye-lenny/signature-black-alpha.png"),
       ]);
       const canvas = document.createElement("canvas");
       canvas.width = W;
@@ -200,7 +200,7 @@ export function SignaturePosterEditor() {
             }}
           >
             <Image
-              src="/images/goodbye-lenny/signature-black.png"
+              src="/images/goodbye-lenny/signature-black-alpha.png"
               alt="Lenny signature"
               width={1422}
               height={1106}
@@ -232,7 +232,7 @@ export function SignaturePosterEditor() {
                   />
                   {index === 2 && (
                     <Image
-                      src="/images/goodbye-lenny/signature-black.png"
+                      src="/images/goodbye-lenny/signature-black-alpha.png"
                       alt="Signature placement in triptych"
                       width={1422}
                       height={1106}
@@ -286,7 +286,7 @@ export function SignaturePosterEditor() {
                       JSON.stringify(
                         {
                           image: "05.jpg",
-                          signature: "signature-black.png",
+                          signature: "signature-black-alpha.png",
                           canvas: { width: W, height: H },
                           ...placement,
                         },
