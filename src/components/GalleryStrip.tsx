@@ -19,14 +19,14 @@ const photos = [
 export function GalleryStrip() {
   return (
     <section aria-labelledby="skrrrrt-title" className="mt-12">
-      <div className="flex items-center justify-between gap-4">
+      <div className="flex flex-wrap items-center justify-between gap-4">
         <h2
           id="skrrrrt-title"
           className="font-display text-3xl leading-tight text-white sm:text-4xl lg:text-5xl"
         >
           skrrrrt.
         </h2>
-        <GalleryMusic trackId="5Gs73ar2LrvAgeNvS2fA1Y" />
+        <GalleryMusic videoId="dDDFsQ26FEY" />
       </div>
       <hr className="border-pink mt-4 border-0 border-t" />
       <div
