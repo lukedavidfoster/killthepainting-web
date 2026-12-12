@@ -91,7 +91,7 @@ export function PosterCollections({ collections }: { collections: PosterCollecti
                   {...poster}
                   alt={poster.alt}
                   sizes="(max-width: 640px) 30vw, 390px"
-                  unoptimized={collection.cropped}
+                  unoptimized={collection.cropped || poster.src.endsWith("-final.png")}
                   className={
                     collection.cropped
                       ? "aspect-[9/16] h-auto w-full border border-white object-cover"
@@ -166,6 +166,7 @@ export function PosterCollections({ collections }: { collections: PosterCollecti
                         {...poster}
                         alt={poster.alt}
                         sizes="100vw"
+                        unoptimized={poster.src.endsWith("-final.png")}
                         className="h-full w-full object-contain"
                       />
                       <figcaption className="absolute bottom-8 text-xs text-white/60">
