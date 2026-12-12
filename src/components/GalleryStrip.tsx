@@ -1,4 +1,5 @@
 import { GalleryPhotos } from "./GalleryPhotos";
+import { galleryTitleFont } from "./galleryTitleFont";
 const photos = [
   ["DSC02271", 2400, "Looking down at the shirt with city lights behind"],
   ["DSC02352", 1067, "Side view in sunglasses, a dark jacket and long skirt"],
@@ -20,7 +21,7 @@ export function GalleryStrip({ headingLevel = "h2" }: { headingLevel?: "h1" | "h
       <div className="pt-8 pb-4 text-center sm:pt-12 sm:pb-6">
         <Heading
           id="skrrrrt-title"
-          className="font-display text-[clamp(2rem,8vw,7rem)] leading-none text-[#c3c7c4]"
+          className={`${galleryTitleFont.className} text-[clamp(2rem,8vw,7rem)] leading-none text-[#c3c7c4]`}
         >
           SKRRRRRRT
         </Heading>
