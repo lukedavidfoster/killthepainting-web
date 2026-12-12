@@ -7,6 +7,28 @@ import { film } from "@/content/film";
 import { publicAsset } from "@/lib/assets";
 import { movieJsonLd } from "@/lib/jsonld";
 
+const soundtrackTracks = [
+  "Lenny Waltz",
+  "Pastel Feelings",
+  "Malamore 4 Prez",
+  "This Fucking Thing",
+  "Like Drugs",
+  "Try Drugs",
+  "Paint Thinner",
+  "Meaningless Mindless Garble",
+  "Muse",
+  "Paint Nothing",
+  "Signature",
+  "Mr. Masterpiece",
+  "Rudy Waltz",
+  "Lennys Lost It",
+  "The Transference",
+  "Hideous",
+  "Obsessus Carbasus",
+  "Finally, The Flute",
+  "Rudy's Theme",
+];
+
 function SectionLabel({ children }: { children: React.ReactNode }) {
   return <h2 className="caps text-pink mb-8 text-[0.74rem]">{children}</h2>;
 }
@@ -128,7 +150,7 @@ export default function Home() {
 
         <section id="merch" className="border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem] lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1.3fr)] lg:gap-10">
               <h2>Merch</h2>
               <span className="text-right">Store Coming Soon</span>
             </div>
@@ -142,8 +164,8 @@ export default function Home() {
                   videoTitle="Kill the Painting — Merch"
                 />
               </div>
-              <figcaption className="text-haze mt-6 text-left">
-                <p className="caps mx-auto max-w-[42rem] text-[0.68rem] leading-[2] sm:text-[0.78rem]">
+              <figcaption className="text-haze mx-auto mt-6 max-w-[42rem] text-left">
+                <p className="caps w-fit max-w-[42rem] text-right text-[0.68rem] leading-[2] sm:text-[0.78rem]">
                   <span className="block">
                     <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
                     Human Designed, Hand Printed,
@@ -196,8 +218,11 @@ export default function Home() {
 
         <section id="soundtrack" className="bg-ink border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem] lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1.3fr)] lg:gap-10">
               <h2>Soundtrack</h2>
+              <h3 className="caps text-haze hidden text-[0.74rem] lg:block">
+                Track List
+              </h3>
               <a
                 href={film.links.soundtrack}
                 className="text-right underline underline-offset-4"
@@ -206,8 +231,8 @@ export default function Home() {
               </a>
             </div>
 
-            <div className="mb-10 grid items-center gap-8 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-12">
-              <div className="max-w-[18rem]">
+            <div className="mb-10 grid grid-cols-2 items-start gap-x-4 gap-y-8 sm:gap-x-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1.3fr)] lg:gap-10">
+              <div className="order-2 max-w-[18rem] min-w-0 lg:order-1">
                 <dl className="space-y-2">
                   {[
                     ["Guitar", "Daniel Sofer דניאל סופר"],
@@ -243,7 +268,23 @@ export default function Home() {
                   </div>
                 </dl>
               </div>
-              <div className="w-full max-w-[24rem] justify-self-end">
+              <div className="order-3 min-w-0 lg:order-2">
+                <h3 className="caps text-haze mb-3 text-[0.65rem] lg:hidden">
+                  Track List
+                </h3>
+                <ol className="space-y-1.5">
+                  {soundtrackTracks.map((title, index) => (
+                    <li
+                      key={title}
+                      className="text-bone grid grid-cols-[1.5rem_minmax(0,1fr)] gap-2 text-[0.95rem] leading-snug"
+                    >
+                      <span className="text-haze tabular-nums">{index + 1}.</span>
+                      <span>{title}</span>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+              <div className="order-1 col-span-2 w-full max-w-[24rem] justify-self-center lg:order-3 lg:col-span-1 lg:self-center lg:justify-self-end">
                 <a
                   href={film.links.soundtrack}
                   aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
