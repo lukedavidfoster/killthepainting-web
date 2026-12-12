@@ -49,6 +49,16 @@ export function GalleryMusic({ trackId }: { trackId: string }) {
 
   useEffect(() => {
     let disposed = false;
+    const observer = new MutationObserver(() => {
+      const frame = host.current?.querySelector("iframe");
+      if (frame) {
+        frame.loading = "eager";
+        frame.tabIndex = -1;
+        frame.title = "TALK SH!T by Ellisar audio";
+        observer.disconnect();
+      }
+    });
+    if (host.current) observer.observe(host.current, { childList: true, subtree: true });
     const timeout = window.setTimeout(() => {
       if (!disposed) setUnavailable(true);
     }, 15000);
@@ -83,6 +93,7 @@ export function GalleryMusic({ trackId }: { trackId: string }) {
       });
     return () => {
       disposed = true;
+      observer.disconnect();
       window.clearTimeout(timeout);
       controller.current?.destroy();
       controller.current = null;
