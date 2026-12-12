@@ -103,7 +103,7 @@ export function PosterEditor() {
       ctx.fillStyle = "white";
       ctx.font = "32px Arial";
       ctx.textAlign = "center";
-      ctx.fillText("december '26", 408, 1396);
+      ctx.fillText("a film by Luke David Foster", 408, 1396);
       const blob = await new Promise<Blob | null>((resolve) =>
         canvas.toBlob(resolve, "image/png"),
       );
