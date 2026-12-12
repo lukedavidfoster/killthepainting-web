@@ -39,16 +39,16 @@ export default function PostersGalleryPage() {
       <PosterCollections
         collections={[
           {
+            title: "LENNY/THE PAINTER",
+            posters: goodbyeLenny.map((poster) => ({ ...poster, height: 1446 })),
+          },
+          {
             title: "KTP CLASSIC COLLECTION",
             posters: film.posterTriptych.map((poster) => ({
               ...poster,
               width: 1200,
               height: 1800,
             })),
-          },
-          {
-            title: "LENNY/THE PAINTER",
-            posters: goodbyeLenny.map((poster) => ({ ...poster, height: 1446 })),
           },
           {
             title: "SHOW POSTERS",

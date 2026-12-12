@@ -7,6 +7,16 @@ const nextConfig: NextConfig = {
     remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com" }],
   },
 
+  // Keep local Webpack previews styled like the Turbopack production build.
+  webpack(config) {
+    config.module.rules.push({
+      test: /globals\.css$/,
+      enforce: "pre",
+      use: ["@tailwindcss/turbopack"],
+    });
+    return config;
+  },
+
   // The site is fully static. No dynamic data means no need for the newer
   // caching model; keep the build simple and prerender everything.
   turbopack: {

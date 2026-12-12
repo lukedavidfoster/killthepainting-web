@@ -75,7 +75,23 @@ export const film = {
     alt: "Kill the Painting poster: Lenny stands at a blank canvas",
   },
 
-  /** Credits triptych, ordered from left to right. */
+  /** Lenny/The Painter triptych, ordered from left to right. */
+  painterTriptych: [
+    {
+      src: "/images/goodbye-lenny/02-final.png",
+      alt: "Kill the Painting: Lenny looking upward, a film by Luke David Foster",
+    },
+    {
+      src: "/images/goodbye-lenny/01-final.png",
+      alt: "Lenny looking forward, starring Michael Pezzuto",
+    },
+    {
+      src: "/images/goodbye-lenny/05-final.png",
+      alt: "Lenny grinning, December 20, 2026",
+    },
+  ],
+
+  /** Classic posters, ordered from left to right. */
   posterTriptych: [
     {
       src: "/images/poster-1.jpg",

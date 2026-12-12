@@ -47,7 +47,21 @@ function CroppedPhoto({
   );
 }
 
-export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
+export function GalleryPhotos({
+  photos,
+  directory = "/images/gallery/skrrrrt",
+  extension = "webp",
+  photoHeight = 1600,
+  title = "SKRRRRRRT",
+  landscape = false,
+}: {
+  photos: readonly Photo[];
+  directory?: string;
+  extension?: string;
+  photoHeight?: number;
+  title?: string;
+  landscape?: boolean;
+}) {
   const dialog = useRef<HTMLDialogElement>(null);
   const slides = useRef<HTMLDivElement>(null);
   const selected = useRef(0);
@@ -91,8 +105,13 @@ export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
 
   return (
     <>
-      <div className="mt-6 space-y-1.5" aria-label="SKRRRRRRT photo collection">
-        {[photos.slice(0, 5), photos.slice(5)].map((row, rowIndex) => (
+      <div className="mt-6 space-y-1.5" aria-label={`${title} photo collection`}>
+        {(landscape
+          ? Array.from({ length: Math.ceil(photos.length / 4) }, (_, i) =>
+              photos.slice(i * 4, i * 4 + 4),
+            )
+          : [photos.slice(0, 5), photos.slice(5)]
+        ).map((row, rowIndex) => (
           <div key={rowIndex} className="flex flex-wrap gap-1.5 sm:flex-nowrap">
             {row.map(([name, width, alt]) => (
               <button
@@ -100,20 +119,24 @@ export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
                 type="button"
                 aria-label={`Open photo: ${alt}`}
                 onClick={() => open(photos.findIndex((photo) => photo[0] === name))}
-                style={{ flexGrow: (width - (leftCrop[name] ?? 0)) / 1600 }}
+                style={{ flexGrow: (width - (leftCrop[name] ?? 0)) / photoHeight }}
                 className="focus-visible:outline-pink min-w-0 basis-[calc(50%-0.375rem)] cursor-zoom-in overflow-hidden focus-visible:outline-2 sm:basis-0 sm:last:only:max-w-[20%]"
               >
                 {leftCrop[name] ? (
                   <CroppedPhoto name={name} width={width} alt={alt} />
                 ) : (
                   <Image
-                    src={`/images/gallery/skrrrrt/${name}.webp`}
+                    src={`${directory}/${name}.${extension}`}
                     alt={alt}
                     width={width}
-                    height={1600}
+                    height={photoHeight}
                     unoptimized
                     loading={rowIndex === 0 ? "eager" : "lazy"}
-                    className="aspect-[3/4] h-full w-full object-cover sm:aspect-auto sm:h-auto"
+                    className={
+                      landscape
+                        ? "h-auto w-full"
+                        : "aspect-[3/4] h-full w-full object-cover sm:aspect-auto sm:h-auto"
+                    }
                   />
                 )}
               </button>
@@ -123,7 +146,7 @@ export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
       </div>
       <dialog
         ref={dialog}
-        aria-label="SKRRRRRRT photo viewer"
+        aria-label={`${title} photo viewer`}
         className="fixed inset-0 m-0 h-[100dvh] max-h-none w-screen max-w-none bg-black p-0 text-white backdrop:bg-black"
         onClose={() => {
           setIsOpen(false);
@@ -159,10 +182,10 @@ export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
                 <CroppedPhoto name={name} width={width} alt={alt} viewer />
               ) : (
                 <Image
-                  src={`/images/gallery/skrrrrt/${name}.webp`}
+                  src={`${directory}/${name}.${extension}`}
                   alt={alt}
                   width={width}
-                  height={1600}
+                  height={photoHeight}
                   unoptimized
                   className="h-full w-full object-contain"
                 />
