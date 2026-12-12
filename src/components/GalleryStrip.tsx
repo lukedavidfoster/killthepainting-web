@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { GalleryMusic } from "@/components/GalleryMusic";
 
 const photos = [
   ["DSC02271", 2400, "Looking down at the shirt with city lights behind"],
@@ -25,6 +26,7 @@ export function GalleryStrip() {
         >
           skrrrrt.
         </h2>
+        <GalleryMusic trackId="5Gs73ar2LrvAgeNvS2fA1Y" />
       </div>
       <hr className="border-pink mt-4 border-0 border-t" />
       <div
