@@ -228,8 +228,8 @@ export default function Home() {
               </a>
             </div>
 
-            <div className="mb-10 grid items-start gap-8 sm:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1.3fr)] lg:gap-10">
-              <div className="max-w-[18rem]">
+            <div className="mb-10 grid grid-cols-2 items-start gap-x-4 gap-y-8 sm:gap-x-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1.3fr)] lg:gap-10">
+              <div className="order-2 max-w-[18rem] min-w-0 lg:order-1">
                 <dl className="space-y-2">
                   {[
                     ["Guitar", "Daniel Sofer דניאל סופר"],
@@ -265,7 +265,7 @@ export default function Home() {
                   </div>
                 </dl>
               </div>
-              <div>
+              <div className="order-3 min-w-0 lg:order-2">
                 <h3 className="caps text-haze mb-3 text-[0.65rem]">Track List</h3>
                 <ol className="space-y-1.5">
                   {soundtrackTracks.map((title, index) => (
@@ -279,7 +279,7 @@ export default function Home() {
                   ))}
                 </ol>
               </div>
-              <div className="w-full max-w-[24rem] justify-self-end sm:col-span-2 lg:col-span-1 lg:self-center">
+              <div className="order-1 col-span-2 w-full max-w-[24rem] justify-self-center lg:order-3 lg:col-span-1 lg:self-center lg:justify-self-end">
                 <a
                   href={film.links.soundtrack}
                   aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
