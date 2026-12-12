@@ -63,7 +63,7 @@ export default function PostersGalleryPage() {
               {...photo}
               height={1440}
               unoptimized
-              className="h-auto w-full border border-white"
+              className="aspect-[9/16] h-auto w-full border border-white object-cover object-center"
             />
           ))}
         </div>
