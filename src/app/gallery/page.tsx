@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GalleryStrip } from "@/components/GalleryStrip";
+import { GalleryMusic } from "@/components/GalleryMusic";
 
 export const metadata: Metadata = {
   title: "Gallery",
@@ -17,6 +18,7 @@ export default function GalleryPage() {
         ← Back to Merch
       </Link>
       <h1 className="caps text-pink mt-12 text-center text-[0.74rem]">Gallery</h1>
+      <GalleryMusic trackId="5Gs73ar2LrvAgeNvS2fA1Y" />
       <GalleryStrip />
     </main>
   );
