@@ -1,0 +1,24 @@
+{
+  "canvas": {
+    "width": 816,
+    "height": 1446
+  },
+  "placements": [
+    {
+      "name": "02",
+      "asset": "title-treatment.png",
+      "x": 87.92563200000001,
+      "y": 104.48260979999999,
+      "width": 558.779664,
+      "ratio": 0.981101068200493
+    },
+    {
+      "name": "05",
+      "asset": "goodbye-lenny/signature-black-alpha.png",
+      "x": 600.1884,
+      "y": 1233.906504,
+      "width": 188.00313599999998,
+      "ratio": 0.7777777777777778
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { film } from "@/content/film";
 
 const goodbyeLenny = [
   {
-    src: "/images/goodbye-lenny/02-bordered.svg",
+    src: "/images/goodbye-lenny/02-final.png",
     width: 816,
     alt: "Lenny looking upward in a tilted close-up",
   },
@@ -15,7 +15,7 @@ const goodbyeLenny = [
     alt: "Lenny looking forward in a close-up framed by long hair",
   },
   {
-    src: "/images/goodbye-lenny/05-bordered.svg",
+    src: "/images/goodbye-lenny/05-final.png",
     width: 816,
     alt: "Lenny grinning in a tilted close-up",
   },
