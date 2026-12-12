@@ -18,7 +18,7 @@ export function GalleryStrip({ headingLevel = "h2" }: { headingLevel?: "h1" | "h
   const Heading = headingLevel;
   return (
     <section aria-labelledby="skrrrrt-title" className="mt-12">
-      <div className="py-8 text-center sm:py-12">
+      <div className="pt-8 pb-4 text-center sm:pt-12 sm:pb-6">
         <Heading
           id="skrrrrt-title"
           className="font-display text-[clamp(2rem,8vw,7rem)] leading-none text-[#c3c7c4]"
