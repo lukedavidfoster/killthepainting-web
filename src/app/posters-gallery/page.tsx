@@ -53,7 +53,7 @@ export default function PostersGalleryPage() {
       </div>
       <section aria-labelledby="goodbye-lenny-title" className="mt-12">
         <h2 id="goodbye-lenny-title" className="caps text-pink text-[0.74rem]">
-          GOODBYE LENNY
+          LENNY/THE PAINTER TRIPTYCH
         </h2>
         <hr className="border-pink mt-4 border-0 border-t" />
         <div className="mt-6 grid grid-cols-3 items-start gap-2 sm:gap-4 lg:gap-8">

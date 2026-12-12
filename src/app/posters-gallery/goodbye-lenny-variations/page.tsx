@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "GOODBYE LENNY — Variations",
+  title: "LENNY/THE PAINTER TRIPTYCH — Variations",
   robots: { index: false, follow: false },
 };
 
@@ -24,7 +24,7 @@ export default function GoodbyeLennyVariations() {
         ← Posters Gallery
       </Link>
       <h1 className="caps text-pink mt-12 text-center text-sm">
-        GOODBYE LENNY — VARIATIONS
+        LENNY/THE PAINTER TRIPTYCH — VARIATIONS
       </h1>
       <div className="mt-12 space-y-16">
         {variations.map((order, index) => (
@@ -41,7 +41,7 @@ export default function GoodbyeLennyVariations() {
                 <Image
                   key={number}
                   src={`/images/goodbye-lenny/0${number}.jpg`}
-                  alt={`GOODBYE LENNY image ${number}`}
+                  alt={`LENNY/THE PAINTER TRIPTYCH image ${number}`}
                   width={widths[number]}
                   height={1440}
                   unoptimized
