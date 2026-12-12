@@ -11,7 +11,6 @@ const photos = [
   ["DSC02369", 1067, "Smiling while showing the green shirt"],
   ["DSC02370", 1067, "Dancing in sunglasses and a dark jacket"],
   ["DSC02274", 2400, "Moving across the rooftop in a green shirt and sunglasses"],
-  ["DSC02371", 1067, "Back of the green shirt overlooking the city lights"],
 ] as const;
 
 export function GalleryStrip({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" }) {

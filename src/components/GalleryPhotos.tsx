@@ -92,36 +92,34 @@ export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
   return (
     <>
       <div className="mt-6 space-y-1.5" aria-label="SKRRRRRRT photo collection">
-        {[photos.slice(0, 5), photos.slice(5, 11), photos.slice(11)].map(
-          (row, rowIndex) => (
-            <div key={rowIndex} className="flex flex-wrap gap-1.5 sm:flex-nowrap">
-              {row.map(([name, width, alt]) => (
-                <button
-                  key={name}
-                  type="button"
-                  aria-label={`Open photo: ${alt}`}
-                  onClick={() => open(photos.findIndex((photo) => photo[0] === name))}
-                  style={{ flexGrow: (width - (leftCrop[name] ?? 0)) / 1600 }}
-                  className="focus-visible:outline-pink min-w-0 basis-[calc(50%-0.375rem)] cursor-zoom-in overflow-hidden focus-visible:outline-2 sm:basis-0 sm:last:only:max-w-[20%]"
-                >
-                  {leftCrop[name] ? (
-                    <CroppedPhoto name={name} width={width} alt={alt} />
-                  ) : (
-                    <Image
-                      src={`/images/gallery/skrrrrt/${name}.webp`}
-                      alt={alt}
-                      width={width}
-                      height={1600}
-                      unoptimized
-                      loading={rowIndex === 0 ? "eager" : "lazy"}
-                      className="aspect-[3/4] h-full w-full object-cover sm:aspect-auto sm:h-auto"
-                    />
-                  )}
-                </button>
-              ))}
-            </div>
-          ),
-        )}
+        {[photos.slice(0, 5), photos.slice(5)].map((row, rowIndex) => (
+          <div key={rowIndex} className="flex flex-wrap gap-1.5 sm:flex-nowrap">
+            {row.map(([name, width, alt]) => (
+              <button
+                key={name}
+                type="button"
+                aria-label={`Open photo: ${alt}`}
+                onClick={() => open(photos.findIndex((photo) => photo[0] === name))}
+                style={{ flexGrow: (width - (leftCrop[name] ?? 0)) / 1600 }}
+                className="focus-visible:outline-pink min-w-0 basis-[calc(50%-0.375rem)] cursor-zoom-in overflow-hidden focus-visible:outline-2 sm:basis-0 sm:last:only:max-w-[20%]"
+              >
+                {leftCrop[name] ? (
+                  <CroppedPhoto name={name} width={width} alt={alt} />
+                ) : (
+                  <Image
+                    src={`/images/gallery/skrrrrt/${name}.webp`}
+                    alt={alt}
+                    width={width}
+                    height={1600}
+                    unoptimized
+                    loading={rowIndex === 0 ? "eager" : "lazy"}
+                    className="aspect-[3/4] h-full w-full object-cover sm:aspect-auto sm:h-auto"
+                  />
+                )}
+              </button>
+            ))}
+          </div>
+        ))}
       </div>
       <dialog
         ref={dialog}
