@@ -164,7 +164,7 @@ export default function Home() {
                   videoTitle="Kill the Painting — Merch"
                 />
               </div>
-              <figcaption className="text-haze mt-6 text-left">
+              <figcaption className="text-haze mx-auto mt-6 max-w-[42rem] text-left">
                 <p className="caps w-fit max-w-[42rem] text-right text-[0.68rem] leading-[2] sm:text-[0.78rem]">
                   <span className="block">
                     <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
