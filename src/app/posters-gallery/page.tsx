@@ -5,9 +5,9 @@ import { film } from "@/content/film";
 
 const goodbyeLenny = [
   {
-    src: "/images/goodbye-lenny/02.jpg",
-    width: 808,
-    alt: "Lenny looking upward in a tilted close-up",
+    src: "/images/goodbye-lenny/03.jpg",
+    width: 811,
+    alt: "Lenny smiling in a close-up",
   },
   {
     src: "/images/goodbye-lenny/04.jpg",
