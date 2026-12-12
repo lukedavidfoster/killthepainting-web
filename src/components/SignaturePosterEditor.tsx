@@ -229,8 +229,10 @@ export function SignaturePosterEditor() {
                   <Image
                     src={
                       name === "01"
-                        ? "/images/goodbye-lenny/01-credits.svg"
-                        : `/images/goodbye-lenny/${name}-caption.svg`
+                        ? "/images/goodbye-lenny/01-final.png"
+                        : name === "02"
+                          ? "/images/goodbye-lenny/02-final.png"
+                          : `/images/goodbye-lenny/${name}-caption.svg`
                     }
                     alt={`${["Left", "Center", "Right"][index]} triptych poster`}
                     width={W}
