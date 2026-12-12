@@ -165,7 +165,7 @@ export default function Home() {
                 />
               </div>
               <figcaption className="text-haze mt-6 text-left">
-                <p className="caps mx-auto max-w-[42rem] text-[0.68rem] leading-[2] sm:text-[0.78rem]">
+                <p className="caps mx-auto max-w-[42rem] text-right text-[0.68rem] leading-[2] sm:text-[0.78rem]">
                   <span className="block">
                     <span className="text-bone text-[1.1em]">Holistically Analog,</span>{" "}
                     Human Designed, Hand Printed,
