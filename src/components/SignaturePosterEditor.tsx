@@ -118,7 +118,9 @@ export function SignaturePosterEditor() {
   }
   return (
     <main className="text-bone mx-auto max-w-6xl px-5 py-8">
-      <h1 className="caps text-pink text-sm">LENNY/THE PAINTER — right poster</h1>
+      <h1 className="caps text-pink text-sm">
+        LENNY/THE PAINTER TRIPTYCH — right poster
+      </h1>
       <p className="text-haze mt-3 text-sm">
         Drag the signature to place it. Drag its bottom-right corner to resize.
       </p>

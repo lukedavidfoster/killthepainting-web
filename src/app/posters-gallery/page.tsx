@@ -47,7 +47,7 @@ export default function PostersGalleryPage() {
             })),
           },
           {
-            title: "LENNY/THE PAINTER",
+            title: "LENNY/THE PAINTER TRIPTYCH",
             posters: goodbyeLenny.map((poster) => ({ ...poster, height: 1446 })),
           },
           {
