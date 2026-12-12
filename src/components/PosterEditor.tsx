@@ -100,6 +100,9 @@ export function PosterEditor() {
         placement.width,
         placement.width * ratio,
       );
+      ctx.strokeStyle = "white";
+      ctx.lineWidth = 6;
+      ctx.strokeRect(3, 3, 810, 1440);
       const blob = await new Promise<Blob | null>((resolve) =>
         canvas.toBlob(resolve, "image/png"),
       );
