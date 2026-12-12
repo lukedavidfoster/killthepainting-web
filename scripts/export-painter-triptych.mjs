@@ -1,7 +1,8 @@
-const sharp = require("sharp");
-const fs = require("node:fs");
-const path = require("node:path");
-const root = path.resolve(__dirname, "../public/images");
+import sharp from "sharp";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+const root = fileURLToPath(new URL("../public/images", import.meta.url));
 const output = process.argv[2];
 const placements = JSON.parse(
   fs.readFileSync(path.join(root, "goodbye-lenny/final-placements.json")),
