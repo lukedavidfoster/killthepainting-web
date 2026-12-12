@@ -8,10 +8,11 @@ export const metadata: Metadata = {
 };
 
 const variations = [
-  [5, 4, 3],
-  [2, 4, 5],
   [2, 1, 5],
   [5, 1, 3],
+  [5, 4, 2],
+  [5, 4, 2],
+  [5, 1, 2],
 ];
 const widths: Record<number, number> = { 1: 815, 2: 808, 3: 811, 4: 810, 5: 809 };
 
@@ -29,7 +30,10 @@ export default function GoodbyeLennyVariations() {
       </h1>
       <div className="mt-12 space-y-16">
         {variations.map((order, index) => (
-          <section key={order.join("-")} aria-labelledby={`variation-${index}`}>
+          <section
+            key={`${index}-${order.join("-")}`}
+            aria-labelledby={`variation-${index}`}
+          >
             <h2 id={`variation-${index}`} className="caps text-pink text-sm">
               {String.fromCharCode(65 + index)} · {order.join(" — ")}
             </h2>
