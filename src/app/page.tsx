@@ -150,7 +150,7 @@ export default function Home() {
 
         <section id="merch" className="border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem] lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1.3fr)] lg:gap-10">
               <h2>Merch</h2>
               <span className="text-right">Store Coming Soon</span>
             </div>
@@ -218,8 +218,11 @@ export default function Home() {
 
         <section id="soundtrack" className="bg-ink border-t border-white/8">
           <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem]">
+            <div className="caps text-pink mb-8 flex items-start justify-between gap-4 text-[0.74rem] lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1.3fr)] lg:gap-10">
               <h2>Soundtrack</h2>
+              <h3 className="caps text-haze hidden text-[0.65rem] lg:block">
+                Track List
+              </h3>
               <a
                 href={film.links.soundtrack}
                 className="text-right underline underline-offset-4"
@@ -266,7 +269,9 @@ export default function Home() {
                 </dl>
               </div>
               <div className="order-3 min-w-0 lg:order-2">
-                <h3 className="caps text-haze mb-3 text-[0.65rem]">Track List</h3>
+                <h3 className="caps text-haze mb-3 text-[0.65rem] lg:hidden">
+                  Track List
+                </h3>
                 <ol className="space-y-1.5">
                   {soundtrackTracks.map((title, index) => (
                     <li
