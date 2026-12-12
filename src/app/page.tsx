@@ -7,6 +7,28 @@ import { film } from "@/content/film";
 import { publicAsset } from "@/lib/assets";
 import { movieJsonLd } from "@/lib/jsonld";
 
+const soundtrackTracks = [
+  "Lenny Waltz",
+  "Pastel Feelings",
+  "Malamore 4 Prez",
+  "This Fucking Thing",
+  "Like Drugs",
+  "Try Drugs",
+  "Paint Thinner",
+  "Meaningless Mindless Garble",
+  "Muse",
+  "Paint Nothing",
+  "Signature",
+  "Mr. Masterpiece",
+  "Rudy Waltz",
+  "Lennys Lost It",
+  "The Transference",
+  "Hideous",
+  "Obsessus Carbasus",
+  "Finally, The Flute",
+  "Rudy's Theme",
+];
+
 function SectionLabel({ children }: { children: React.ReactNode }) {
   return <h2 className="caps text-pink mb-8 text-[0.74rem]">{children}</h2>;
 }
@@ -206,7 +228,7 @@ export default function Home() {
               </a>
             </div>
 
-            <div className="mb-10 grid items-center gap-8 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-12">
+            <div className="mb-10 grid items-start gap-8 sm:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1.3fr)] lg:gap-10">
               <div className="max-w-[18rem]">
                 <dl className="space-y-2">
                   {[
@@ -243,7 +265,21 @@ export default function Home() {
                   </div>
                 </dl>
               </div>
-              <div className="w-full max-w-[24rem] justify-self-end">
+              <div>
+                <h3 className="caps text-haze mb-3 text-[0.65rem]">Track List</h3>
+                <ol className="space-y-1.5">
+                  {soundtrackTracks.map((title, index) => (
+                    <li
+                      key={title}
+                      className="text-bone grid grid-cols-[1.5rem_minmax(0,1fr)] gap-2 text-[0.95rem] leading-snug"
+                    >
+                      <span className="text-haze tabular-nums">{index + 1}.</span>
+                      <span>{title}</span>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+              <div className="w-full max-w-[24rem] justify-self-end sm:col-span-2 lg:col-span-1 lg:self-center">
                 <a
                   href={film.links.soundtrack}
                   aria-label="Listen to the Kill the Painting soundtrack on Bandcamp"
