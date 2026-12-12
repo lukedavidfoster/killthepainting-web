@@ -38,7 +38,7 @@ export default function GalleryPage() {
             aria-label={`View the ${collection.title} collection`}
           >
             <h2
-              className={`${galleryTitleFont.className} text-haze group-hover:text-pink group-focus-visible:text-pink text-3xl leading-tight transition-colors sm:text-4xl lg:text-5xl`}
+              className={`${galleryTitleFont.className} group-hover:text-pink group-focus-visible:text-pink text-3xl leading-tight text-[#c3c7c4] transition-colors sm:text-4xl lg:text-5xl`}
             >
               {collection.title}
             </h2>
