@@ -3,7 +3,7 @@ import Link from "next/link";
 import { GalleryStrip } from "@/components/GalleryStrip";
 
 export const metadata: Metadata = {
-  title: "skrrrrt. — Gallery",
+  title: "SKRRRRRRT — Gallery",
   alternates: { canonical: "/gallery/skrrrrt" },
 };
 

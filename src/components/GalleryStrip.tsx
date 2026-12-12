@@ -1,4 +1,11 @@
 import Image from "next/image";
+import { Concert_One } from "next/font/google";
+
+const collectionTitle = Concert_One({
+  subsets: ["latin"],
+  weight: "400",
+  display: "swap",
+});
 
 const photos = [
   ["DSC02271", 2400, "Looking down at the shirt with city lights behind"],
@@ -19,15 +26,14 @@ export function GalleryStrip({ headingLevel = "h2" }: { headingLevel?: "h1" | "h
   const Heading = headingLevel;
   return (
     <section aria-labelledby="skrrrrt-title" className="mt-12">
-      <div className="flex items-center justify-between gap-4">
+      <div className="py-8 text-center sm:py-12">
         <Heading
           id="skrrrrt-title"
-          className="font-display text-3xl leading-tight text-white sm:text-4xl lg:text-5xl"
+          className={`${collectionTitle.className} text-[clamp(2.5rem,10vw,9rem)] leading-none text-[#c3c7c4]`}
         >
-          skrrrrt.
+          SKRRRRRRT
         </Heading>
       </div>
-      <hr className="border-pink mt-4 border-0 border-t" />
       <div
         id="skrrrrt-photos"
         role="region"
