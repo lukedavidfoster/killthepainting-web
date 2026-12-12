@@ -80,7 +80,7 @@ export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
       <dialog
         ref={dialog}
         aria-label="SKRRRRRRT photo viewer"
-        className="fixed inset-0 m-0 h-[100dvh] max-h-none w-screen max-w-none bg-[#111] p-0 text-white backdrop:bg-black"
+        className="fixed inset-0 m-0 h-[100dvh] max-h-none w-screen max-w-none bg-black p-0 text-white backdrop:bg-black"
         onClose={() => {
           setIsOpen(false);
         }}
@@ -94,10 +94,11 @@ export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
         <button
           type="button"
           autoFocus
+          aria-label="Close photo viewer"
           onClick={close}
-          className="absolute top-4 right-6 z-10 cursor-pointer bg-[#111]/80 px-3 py-2 text-sm text-white focus-visible:outline-white"
+          className="absolute top-4 right-6 z-10 flex h-11 w-11 cursor-pointer items-center justify-center bg-black text-2xl text-white focus-visible:outline-white"
         >
-          Close ×
+          ×
         </button>
         <div
           ref={slides}
