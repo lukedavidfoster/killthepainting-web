@@ -11,6 +11,7 @@ const variations = [
   [5, 4, 2],
   [2, 4, 5],
   [2, 1, 5],
+  [3, 1, 5],
 ];
 const widths: Record<number, number> = { 1: 815, 2: 808, 3: 811, 4: 810, 5: 809 };
 
