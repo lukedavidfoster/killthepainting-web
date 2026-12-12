@@ -1,13 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 type Photo = readonly [name: string, width: number, alt: string];
 
 export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const slides = useRef<HTMLDivElement>(null);
+  const selected = useRef(0);
   const [isOpen, setIsOpen] = useState(false);
   useEffect(() => {
     if (!isOpen) return;
@@ -18,10 +19,17 @@ export function GalleryPhotos({ photos }: { photos: readonly Photo[] }) {
     };
   }, [isOpen]);
 
-  function open(index: number) {
-    setIsOpen(true);
+  useLayoutEffect(() => {
+    if (!isOpen) return;
     dialog.current?.showModal();
-    if (slides.current) slides.current.scrollLeft = index * slides.current.clientWidth;
+    const strip = slides.current;
+    if (strip)
+      strip.scrollTo({ left: selected.current * strip.clientWidth, behavior: "instant" });
+  }, [isOpen]);
+
+  function open(index: number) {
+    selected.current = index;
+    setIsOpen(true);
   }
 
   function close() {
