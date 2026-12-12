@@ -3,6 +3,20 @@ import Image from "next/image";
 import Link from "next/link";
 import { film } from "@/content/film";
 
+const goodbyeLenny = [
+  {
+    src: "/images/goodbye-lenny/02.jpg",
+    width: 808,
+    alt: "Lenny looking upward in a tilted close-up",
+  },
+  { src: "/images/goodbye-lenny/03.jpg", width: 811, alt: "Lenny smiling in a close-up" },
+  {
+    src: "/images/goodbye-lenny/04.jpg",
+    width: 810,
+    alt: "Lenny looking forward through strands of hair",
+  },
+];
+
 export const metadata: Metadata = {
   title: "Posters Gallery",
   alternates: { canonical: "/posters-gallery" },
@@ -33,6 +47,23 @@ export default function PostersGalleryPage() {
           />
         ))}
       </div>
+      <section aria-labelledby="goodbye-lenny-title" className="mt-12">
+        <h2 id="goodbye-lenny-title" className="caps text-pink text-[0.74rem]">
+          GOODBYE LENNY
+        </h2>
+        <hr className="border-pink mt-4 border-0 border-t" />
+        <div className="mt-6 grid grid-cols-3 items-start gap-2 sm:gap-4 lg:gap-8">
+          {goodbyeLenny.map((photo) => (
+            <Image
+              key={photo.src}
+              {...photo}
+              height={1440}
+              unoptimized
+              className="h-auto w-full"
+            />
+          ))}
+        </div>
+      </section>
       <h2 className="caps text-pink mt-12 text-[0.74rem]">SHOW POSTERS</h2>
       <hr className="border-pink mt-4 border-0 border-t" />
       <div className="mt-6 grid items-start gap-8 sm:grid-cols-2 lg:grid-cols-3">
