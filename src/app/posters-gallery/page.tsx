@@ -64,6 +64,9 @@ export default function PostersGalleryPage() {
               height={1440}
               unoptimized
               className="aspect-[9/16] h-auto w-full border border-white object-cover object-center"
+              style={{
+                objectPosition: photo.src.endsWith("/01.jpg") ? "center" : "center top",
+              }}
             />
           ))}
         </div>
