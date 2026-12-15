@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Link from "next/link";
 import { film, sections } from "@/content/film";
 
 function Instagram() {
@@ -130,12 +131,12 @@ export function Nav() {
         >
           {shown.map((section) => (
             <li key={section.id}>
-              <a
-                href={`#${section.id}`}
+              <Link
+                href={"href" in section ? section.href : `/#${section.id}`}
                 className="caps text-bone hover:border-pink hover:text-pink border-b-2 border-transparent pb-1 text-[0.7rem] transition-colors sm:text-[0.78rem]"
               >
                 {section.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { TitleLockup } from "@/components/TitleLockup";
 import { Trailer } from "@/components/Trailer";
 import { film } from "@/content/film";
@@ -57,26 +58,14 @@ export function Hero() {
                 GET TICKETS.
               </a>
             </h3>
-            <div className="@container mx-auto w-full max-w-[24rem] bg-white">
-              <div className="px-[2.565%] pt-[2.169%]">
-                <div className="relative">
-                  <Trailer
-                    youTubeId="DVgcdMSuCLI"
-                    still={null}
-                    stillAlt="Please Release Me teaser thumbnail"
-                    filmTitle={film.title}
-                    videoTitle="Kill the Painting — Please Release Me"
-                    portrait
-                    autoPlay
-                  />
-                  <p className="pointer-events-none absolute inset-x-0 bottom-[0.8cqw] text-center font-[Arial,sans-serif] text-[4cqw] leading-none font-bold text-white">
-                    starring Michael Pezzuto
-                  </p>
-                </div>
-              </div>
-              <p className="flex h-[4.56cqw] items-start justify-center text-center font-[Arial,sans-serif] text-[4cqw] leading-[1.1] font-bold text-black">
-                a film by Luke David Foster
-              </p>
+            <div className="w-full border border-white">
+              <Trailer
+                youTubeId="6EGvedCnnR4"
+                still={null}
+                stillAlt=""
+                filmTitle={film.title}
+                autoPlay
+              />
             </div>
           </div>
 
@@ -144,11 +133,11 @@ export function Hero() {
             </svg>
           </p>
 
-          <a
-            href="#watch"
+          <Link
+            href="/trailers"
             className="caps border-pink text-pink hover:bg-pink hover:text-night mt-9 inline-flex items-center gap-3 border-2 px-8 py-4 text-[0.72rem] transition-colors sm:text-[0.8rem] lg:gap-4 lg:px-10 lg:py-5 lg:text-[1rem]"
           >
-            WATCH THE TRAILER
+            WATCH MORE TRAILERS
             <svg
               width="11"
               height="13"
@@ -158,7 +147,7 @@ export function Hero() {
             >
               <path d="M0 0l11 6.5L0 13z" />
             </svg>
-          </a>
+          </Link>
         </div>
       </div>
     </section>
