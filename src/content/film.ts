@@ -133,6 +133,7 @@ export const film = {
   screenings: [] as Screening[],
 
   links: {
+    movie: "https://youtu.be/T2gvlJsGzhk?si=clSJ_z44GPAF0j9B",
     /** Press kit. Drop the PDF at public/press-kit.pdf. */
     pressKit: "/press-kit.pdf",
     instagram: "https://www.instagram.com/killthepainting/",
@@ -154,7 +155,7 @@ export const film = {
 
 export const sections = [
   { id: "top", label: "Home" },
-  { id: "watch-the-movie", label: "WATCH THE MOVIE" },
+  { id: "watch-the-movie", label: "WATCH THE MOVIE", href: film.links.movie },
   { id: "about", label: "About" },
   { id: "trailers", label: "Trailers", href: "/trailers" },
   { id: "merch", label: "Merch" },
