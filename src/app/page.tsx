@@ -62,6 +62,17 @@ export default function Home() {
                 stillAlt={film.aboutStill.alt}
                 filmTitle={film.title}
               />
+              <div className="mt-6 flex justify-center">
+                <Link
+                  href="/trailers"
+                  className="caps border-pink text-pink hover:bg-pink hover:text-night inline-flex items-center gap-3 border-2 px-6 py-3 text-[0.74rem] transition-colors"
+                >
+                  WATCH MORE TRAILERS
+                  <svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true" className="fill-current">
+                    <path d="M0 0l11 6.5L0 13z" />
+                  </svg>
+                </Link>
+              </div>
             </div>
 
             <div className="max-w-[34rem]">
