@@ -51,14 +51,6 @@ export function Hero() {
             <h2 className="font-display text-pink mb-4 text-3xl leading-tight sm:text-4xl lg:text-5xl">
               NOW STREAMING.
             </h2>
-            <a
-              href={movieUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="caps text-bone hover:text-pink mb-4 inline-block text-[0.9rem] underline underline-offset-4 transition-colors sm:text-[1.1rem]"
-            >
-              WATCH IT HERE.
-            </a>
             <div className="w-full border border-white">
               <Trailer
                 youTubeId="6EGvedCnnR4"
