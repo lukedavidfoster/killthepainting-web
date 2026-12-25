@@ -69,9 +69,6 @@ export default function Home() {
                 filmTitle="Kill the Painting"
                 videoTitle="Kill the Painting — Release Announcement Teaser"
               />
-              <p className="text-bone mt-6 text-[1.1rem] leading-[1.65] lg:text-[1.4rem]">
-                coming fucking soon.
-              </p>
             </div>
             <p className="mt-16 text-center">
               <Link
