@@ -62,7 +62,7 @@ export default function Home() {
                 stillAlt={film.aboutStill.alt}
                 filmTitle={film.title}
               />
-              <div className="mt-6 flex justify-center">
+              <div className="mt-6 flex justify-end">
                 <Link
                   href="/trailers"
                   className="caps border-pink text-pink hover:bg-pink hover:text-night inline-flex items-center gap-3 border-2 px-6 py-3 text-[0.74rem] transition-colors"
