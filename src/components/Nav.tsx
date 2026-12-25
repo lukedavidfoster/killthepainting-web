@@ -133,6 +133,8 @@ export function Nav() {
             <li key={section.id}>
               <Link
                 href={"href" in section ? section.href : `/#${section.id}`}
+                target={section.id === "watch-the-movie" ? "_blank" : undefined}
+                rel={section.id === "watch-the-movie" ? "noopener noreferrer" : undefined}
                 className="caps text-bone hover:border-pink hover:text-pink border-b-2 border-transparent pb-1 text-[0.7rem] transition-colors sm:text-[0.78rem]"
               >
                 {section.label}

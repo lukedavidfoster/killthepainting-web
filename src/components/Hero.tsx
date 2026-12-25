@@ -4,8 +4,6 @@ import { Trailer } from "@/components/Trailer";
 import { film } from "@/content/film";
 import { publicAsset } from "@/lib/assets";
 
-const movieUrl = "https://youtu.be/T2gvlJsGzhk?si=clSJ_z44GPAF0j9B";
-
 export function Hero() {
   const still = publicAsset(film.heroStill.src);
 
@@ -63,7 +61,7 @@ export function Hero() {
           </div>
 
           <a
-            href={movieUrl}
+            href={film.links.movie}
             target="_blank"
             rel="noopener noreferrer"
             className="caps border-pink text-pink hover:bg-pink hover:text-night mt-9 inline-flex items-center gap-3 border-2 px-8 py-4 text-[0.72rem] transition-colors sm:text-[0.8rem] lg:gap-4 lg:px-10 lg:py-5 lg:text-[1rem]"
