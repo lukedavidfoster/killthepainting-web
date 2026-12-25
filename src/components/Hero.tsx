@@ -1,9 +1,10 @@
 import Image from "next/image";
-import Link from "next/link";
 import { TitleLockup } from "@/components/TitleLockup";
 import { Trailer } from "@/components/Trailer";
 import { film } from "@/content/film";
 import { publicAsset } from "@/lib/assets";
+
+const movieUrl = "https://youtu.be/T2gvlJsGzhk?si=clSJ_z44GPAF0j9B";
 
 export function Hero() {
   const still = publicAsset(film.heroStill.src);
@@ -48,8 +49,16 @@ export function Hero() {
         <div className="flex w-full max-w-[34rem] flex-col items-center text-center lg:max-w-[52rem]">
           <div id="watch-the-movie" className="mt-9 w-full scroll-mt-28">
             <h2 className="font-display text-pink mb-4 text-3xl leading-tight sm:text-4xl lg:text-5xl">
-              THE WAIT IS OVER.
+              NOW STREAMING.
             </h2>
+            <a
+              href={movieUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="caps text-bone hover:text-pink mb-4 inline-block text-[0.9rem] underline underline-offset-4 transition-colors sm:text-[1.1rem]"
+            >
+              WATCH IT HERE.
+            </a>
             <div className="w-full border border-white">
               <Trailer
                 youTubeId="6EGvedCnnR4"
@@ -61,8 +70,10 @@ export function Hero() {
             </div>
           </div>
 
-          <Link
-            href="/trailers"
+          <a
+            href={movieUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="caps border-pink text-pink hover:bg-pink hover:text-night mt-9 inline-flex items-center gap-3 border-2 px-8 py-4 text-[0.72rem] transition-colors sm:text-[0.8rem] lg:gap-4 lg:px-10 lg:py-5 lg:text-[1rem]"
           >
             WATCH THE MOVIE
@@ -75,7 +86,7 @@ export function Hero() {
             >
               <path d="M0 0l11 6.5L0 13z" />
             </svg>
-          </Link>
+          </a>
         </div>
       </div>
     </section>
