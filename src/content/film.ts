@@ -160,5 +160,6 @@ export const sections = [
   { id: "trailers", label: "Trailers", href: "/trailers" },
   { id: "merch", label: "Merch" },
   { id: "soundtrack", label: "Soundtrack" },
+  { id: "posters", label: "Posters" },
   { id: "contact", label: "Contact" },
 ] as const;
