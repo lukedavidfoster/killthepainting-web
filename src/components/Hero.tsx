@@ -47,7 +47,14 @@ export function Hero() {
         <div className="flex w-full max-w-[34rem] flex-col items-center text-center lg:max-w-[52rem]">
           <div id="watch-the-movie" className="mt-9 w-full scroll-mt-28">
             <h2 className="font-display text-pink mb-4 text-3xl leading-tight sm:text-4xl lg:text-5xl">
-              NOW STREAMING.
+              <a
+                href={film.links.movie}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-bone transition-colors"
+              >
+                NOW STREAMING.
+              </a>
             </h2>
             <div className="w-full border border-white">
               <Trailer
