@@ -161,5 +161,5 @@ export const sections = [
   { id: "merch", label: "Merch" },
   { id: "soundtrack", label: "Soundtrack" },
   { id: "posters", label: "Posters" },
-  { id: "contact", label: "Contact" },
+  { id: "contact", label: "Contact", href: `mailto:${film.links.contactEmail}` },
 ] as const;
