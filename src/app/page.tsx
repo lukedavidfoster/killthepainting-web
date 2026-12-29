@@ -111,6 +111,7 @@ export default function Home() {
                   </svg>
                 </a>
               </div>
+              <p className="caps text-haze mt-6 text-[0.82rem] leading-none">SEE MORE:</p>
               <nav
                 aria-label="Explore the film"
                 className="text-pink mt-1 flex items-center gap-[2cqw] overflow-x-auto [font-family:var(--font-ui)] text-[clamp(0.5625rem,3cqw,0.75rem)] font-medium whitespace-nowrap uppercase @[26rem]:tracking-widest"
