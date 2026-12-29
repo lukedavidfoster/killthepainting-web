@@ -68,7 +68,6 @@ export default function Home() {
               <h2 className="caps text-pink text-[0.82rem] leading-[1.8]">
                 {film.aboutHeading}
               </h2>
-
               <div className="mt-7 space-y-5 text-[1.18rem] leading-[1.65]">
                 {film.synopsis.map((para) => (
                   <p key={para.slice(0, 24)}>
@@ -83,37 +82,15 @@ export default function Home() {
                   </p>
                 ))}
               </div>
-
               <hr className="border-pink mt-10 w-16 border-0 border-t-2" />
-
               <p className="caps text-haze mt-6 text-[0.72rem]">
                 {director && director !== "TODO" ? `A film by ${director} · ` : ""}
                 {film.year}
                 {film.runtimeMinutes ? ` · ${film.runtimeMinutes} min` : ""}
               </p>
-              <div className="mt-10 flex flex-wrap items-center gap-5">
-                <p className="caps text-haze text-[0.82rem] leading-none">
-                  ADD TO YOUR WATCHLIST:
-                </p>
-                <a
-                  href={film.links.letterboxd}
-                  aria-label="Add Kill the Painting to your watchlist on Letterboxd"
-                  className="text-bone hover:text-pink transition-colors"
-                >
-                  <svg
-                    className="block h-[0.82rem] w-auto"
-                    viewBox="2 2 44 20"
-                    aria-hidden="true"
-                  >
-                    <circle cx="12" cy="12" r="10" fill="#ff8000" />
-                    <circle cx="24" cy="12" r="10" fill="#00e054" />
-                    <circle cx="36" cy="12" r="10" fill="#40bcf4" />
-                  </svg>
-                </a>
-              </div>
               <nav
                 aria-label="Explore the film"
-                className="text-pink mt-3 flex items-center gap-[1.4cqw] overflow-x-auto [font-family:var(--font-ui)] text-[clamp(0.5625rem,3.1cqw,0.75rem)] font-medium whitespace-nowrap uppercase @[30rem]:tracking-widest"
+                className="text-pink mt-7 flex items-center gap-[1.4cqw] overflow-x-auto [font-family:var(--font-ui)] text-[clamp(0.5625rem,3.1cqw,0.75rem)] font-medium whitespace-nowrap uppercase @[30rem]:tracking-widest"
               >
                 <span className="text-haze @[26rem]:text-[0.82rem] @[26rem]:tracking-[0.2em]">
                   SEE MORE:
@@ -136,6 +113,26 @@ export default function Home() {
                   </span>
                 ))}
               </nav>
+              <div className="mt-3 flex flex-wrap items-center gap-5">
+                <p className="caps text-haze text-[0.82rem] leading-none">
+                  ADD TO YOUR WATCHLIST:
+                </p>
+                <a
+                  href={film.links.letterboxd}
+                  aria-label="Add Kill the Painting to your watchlist on Letterboxd"
+                  className="text-bone hover:text-pink transition-colors"
+                >
+                  <svg
+                    className="block h-[0.82rem] w-auto"
+                    viewBox="2 2 44 20"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10" fill="#ff8000" />
+                    <circle cx="24" cy="12" r="10" fill="#00e054" />
+                    <circle cx="36" cy="12" r="10" fill="#40bcf4" />
+                  </svg>
+                </a>
+              </div>{" "}
             </div>
           </div>
         </section>
