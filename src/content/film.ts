@@ -42,7 +42,7 @@ export const film = {
   aboutHeading: "What is a painting actually worth?",
 
   synopsis: [
-    "Abandoned by his muse. Creatively void. Vulnerable. Painting sensation Lenny Lonnagain needs something to inspire him. Anything, to inspire him.",
+    "Abandoned by his muse. Creatively void. Vulnerable. Painting sensation Lenny Lonnagain needs something to inspire him. Anything... to inspire him.",
   ],
 
   /** Runtime in minutes, or null while it is not locked. */
@@ -87,7 +87,7 @@ export const film = {
     },
     {
       src: "/images/goodbye-lenny/05-final.png",
-      alt: "Lenny grinning, December 20, 2026",
+      alt: "Lenny grinning, December 24, 2026",
     },
   ],
 
@@ -143,10 +143,10 @@ export const film = {
     soundtrack:
       "https://lukedavidfoster.bandcamp.com/album/kill-the-painting-original-soundtrack",
     /**
-     * Set this to publish the contact section. While it is empty the section,
-     * its navigation entry, and the screener link are all left off the page.
+     * Set this to publish the contact section. While it is empty the section and
+     * its navigation entry are both left off the page.
      */
-    contactEmail: "",
+    contactEmail: "contact@killthepainting.com",
   },
 
   /** Canonical origin, no trailing slash. Set once the domain is live. */
@@ -160,5 +160,6 @@ export const sections = [
   { id: "trailers", label: "Trailers", href: "/trailers" },
   { id: "merch", label: "Merch" },
   { id: "soundtrack", label: "Soundtrack" },
-  { id: "contact", label: "Contact" },
+  { id: "posters", label: "Posters" },
+  { id: "contact", label: "Contact", href: `mailto:${film.links.contactEmail}` },
 ] as const;

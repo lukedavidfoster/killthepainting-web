@@ -12,10 +12,10 @@ export default function BehindTheScenesPage() {
   return (
     <main className="mx-auto min-h-[100svh] max-w-[82rem] px-6 py-10 sm:px-10">
       <Link
-        href="/#announcement"
+        href="/trailers#release-teaser"
         className="caps text-haze hover:text-pink text-[0.72rem] transition-colors"
       >
-        ← Back to Kill the Painting
+        ← Back to Trailers
       </Link>
       <h1 className="sr-only">Kill the Painting — Behind the Scenes</h1>
       <div className="mt-8">

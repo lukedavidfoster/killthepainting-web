@@ -64,11 +64,10 @@ export default function Home() {
               />
             </div>
 
-            <div className="max-w-[34rem]">
+            <div className="@container max-w-[34rem] min-w-0">
               <h2 className="caps text-pink text-[0.82rem] leading-[1.8]">
                 {film.aboutHeading}
               </h2>
-
               <div className="mt-7 space-y-5 text-[1.18rem] leading-[1.65]">
                 {film.synopsis.map((para) => (
                   <p key={para.slice(0, 24)}>
@@ -83,15 +82,38 @@ export default function Home() {
                   </p>
                 ))}
               </div>
-
               <hr className="border-pink mt-10 w-16 border-0 border-t-2" />
-
               <p className="caps text-haze mt-6 text-[0.72rem]">
                 {director && director !== "TODO" ? `A film by ${director} · ` : ""}
                 {film.year}
                 {film.runtimeMinutes ? ` · ${film.runtimeMinutes} min` : ""}
               </p>
-              <div className="mt-10 flex flex-wrap items-center gap-5">
+              <nav
+                aria-label="Explore the film"
+                className="text-pink mt-7 flex items-center gap-[1.4cqw] overflow-x-auto [font-family:var(--font-ui)] text-[clamp(0.5625rem,3.1cqw,0.75rem)] font-medium whitespace-nowrap uppercase @[30rem]:tracking-widest"
+              >
+                <span className="text-haze @[26rem]:text-[0.82rem] @[26rem]:tracking-[0.2em]">
+                  SEE MORE:
+                </span>
+                {[
+                  ["Trailers", "/trailers"],
+                  ["Merch", "#merch"],
+                  ["Soundtrack", "#soundtrack"],
+                  ["Posters", "#posters"],
+                ].map(([label, href], index) => (
+                  <span key={href} className="flex items-center gap-[1.4cqw]">
+                    {index > 0 && (
+                      <span aria-hidden="true" className="text-haze">
+                        /
+                      </span>
+                    )}
+                    <Link href={href} className="py-3 transition-colors hover:text-white">
+                      {label}
+                    </Link>
+                  </span>
+                ))}
+              </nav>
+              <div className="mt-3 flex flex-wrap items-center gap-5">
                 <p className="caps text-haze text-[0.82rem] leading-none">
                   ADD TO YOUR WATCHLIST:
                 </p>
@@ -110,7 +132,7 @@ export default function Home() {
                     <circle cx="36" cy="12" r="10" fill="#40bcf4" />
                   </svg>
                 </a>
-              </div>
+              </div>{" "}
             </div>
           </div>
         </section>
@@ -314,36 +336,6 @@ export default function Home() {
         </section>
 
         <section
-          id="announcement"
-          aria-label="Release announcement teaser"
-          className="border-t border-white/8"
-        >
-          <div className="mx-auto max-w-[82rem] px-6 py-20 sm:px-10 lg:px-16">
-            <SectionLabel>Release announcement teaser</SectionLabel>
-            <div className="mx-auto max-w-[52rem] text-center">
-              <h3 className="font-display text-pink mb-8 text-3xl leading-tight sm:text-4xl lg:text-5xl">
-                TWO YEARS IN THE MAKING.
-              </h3>
-              <Trailer
-                youTubeId="CM-RmHYANlE"
-                still={null}
-                stillAlt=""
-                filmTitle="Kill the Painting"
-                videoTitle="Kill the Painting — Release Announcement Teaser"
-              />
-            </div>
-            <p className="mt-16 text-center">
-              <Link
-                href="/behind-the-scenes"
-                className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
-              >
-                (WATCH THE BEHIND THE SCENES)
-              </Link>
-            </p>
-          </div>
-        </section>
-
-        <section
           id="posters"
           aria-label="Film posters"
           className="bg-ink border-t border-white/8"
@@ -375,21 +367,18 @@ export default function Home() {
         </section>
       </main>
 
-      <footer id="contact" className="border-t border-white/8">
-        <div className="mx-auto flex max-w-[82rem] flex-col gap-8 px-6 py-16 sm:px-10 lg:flex-row lg:items-end lg:justify-between lg:px-16">
+      <footer id="contact" className="caps border-t border-white/8 text-[0.66rem]">
+        <div className="mx-auto flex max-w-[82rem] flex-col items-start gap-1 px-6 py-16 sm:px-10 lg:px-16">
           {email && (
-            <div>
-              <SectionLabel>Contact</SectionLabel>
-              <a
-                href={`mailto:${email}`}
-                className="text-bone hover:text-pink text-[1.3rem] transition-colors"
-              >
-                {email}
-              </a>
-            </div>
+            <a
+              href={`mailto:${email}`}
+              className="text-bone hover:text-pink text-sm tracking-normal normal-case transition-colors"
+            >
+              {email}
+            </a>
           )}
 
-          <p className="caps text-haze text-[0.66rem]">
+          <p className="text-haze">
             &copy; {film.year} {film.title}
           </p>
         </div>
