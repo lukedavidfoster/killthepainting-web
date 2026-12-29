@@ -113,21 +113,24 @@ export default function Home() {
               </div>
               <nav
                 aria-label="Explore the film"
-                className="text-pink mt-4 flex items-center justify-between gap-2 overflow-x-auto [font-family:var(--font-ui)] text-[clamp(0.5625rem,3cqw,0.75rem)] font-medium whitespace-nowrap uppercase @[26rem]:tracking-widest"
+                className="text-pink mt-1 flex items-center gap-[2cqw] overflow-x-auto [font-family:var(--font-ui)] text-[clamp(0.5625rem,3cqw,0.75rem)] font-medium whitespace-nowrap uppercase @[26rem]:tracking-widest"
               >
                 {[
-                  ["Watch more trailers", "/trailers"],
+                  ["Trailers", "/trailers"],
                   ["Merch", "#merch"],
                   ["Soundtrack", "#soundtrack"],
                   ["Posters", "#posters"],
-                ].map(([label, href]) => (
-                  <Link
-                    key={href}
-                    href={href}
-                    className="hover:text-bone py-3 transition-colors"
-                  >
-                    {label}
-                  </Link>
+                ].map(([label, href], index) => (
+                  <span key={href} className="flex items-center gap-[2cqw]">
+                    {index > 0 && (
+                      <span aria-hidden="true" className="text-haze">
+                        /
+                      </span>
+                    )}
+                    <Link href={href} className="py-3 transition-colors hover:text-white">
+                      {label}
+                    </Link>
+                  </span>
                 ))}
               </nav>
             </div>
@@ -365,9 +368,9 @@ export default function Home() {
       </main>
 
       <footer id="contact" className="caps border-t border-white/8 text-[0.66rem]">
-        <div className="mx-auto flex max-w-[82rem] flex-col gap-8 px-6 py-16 sm:px-10 lg:flex-row lg:items-end lg:justify-between lg:px-16">
+        <div className="mx-auto flex max-w-[82rem] flex-col gap-2 px-6 py-16 sm:px-10 lg:flex-row lg:items-end lg:justify-between lg:px-16">
           {email && (
-            <p className="text-pink">
+            <p className="text-haze">
               CONTACT <span aria-hidden="true">|</span>{" "}
               <a
                 href={`mailto:${email}`}
