@@ -369,17 +369,14 @@ export default function Home() {
       </main>
 
       <footer id="contact" className="caps border-t border-white/8 text-[0.66rem]">
-        <div className="mx-auto flex max-w-[82rem] flex-col gap-2 px-6 py-16 sm:px-10 lg:flex-row lg:items-end lg:justify-between lg:px-16">
+        <div className="mx-auto flex max-w-[82rem] flex-col items-start gap-1 px-6 py-16 sm:px-10 lg:px-16">
           {email && (
-            <p className="text-haze">
-              CONTACT <span aria-hidden="true">|</span>{" "}
-              <a
-                href={`mailto:${email}`}
-                className="hover:text-bone tracking-normal normal-case transition-colors"
-              >
-                {email}
-              </a>
-            </p>
+            <a
+              href={`mailto:${email}`}
+              className="text-bone hover:text-pink tracking-normal normal-case transition-colors"
+            >
+              {email}
+            </a>
           )}
 
           <p className="text-haze">
