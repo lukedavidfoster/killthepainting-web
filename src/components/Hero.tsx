@@ -1,3 +1,4 @@
+import { ClassicFrame } from "@/components/ClassicFrame";
 import Image from "next/image";
 import { TitleLockup } from "@/components/TitleLockup";
 import { Trailer } from "@/components/Trailer";
@@ -56,15 +57,17 @@ export function Hero() {
                 NOW STREAMING.
               </a>
             </h2>
-            <div className="w-full border border-white">
+            <ClassicFrame>
               <Trailer
-                youTubeId="6EGvedCnnR4"
+                youTubeId="-CIO_qKPdRA"
                 still={null}
                 stillAlt=""
                 filmTitle={film.title}
+                videoTitle="Kill the Painting | Short"
+                portrait
                 autoPlay
               />
-            </div>
+            </ClassicFrame>
           </div>
 
           <a
