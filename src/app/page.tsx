@@ -4,8 +4,37 @@ import { Nav } from "@/components/Nav";
 import Link from "next/link";
 import { Trailer } from "@/components/Trailer";
 import { film } from "@/content/film";
-import { publicAsset } from "@/lib/assets";
 import { movieJsonLd } from "@/lib/jsonld";
+
+const creditInstagram: Record<string, string> = {
+  "Michelle Shaubi": "https://www.instagram.com/misha_rose1/",
+  "James Salzer": "https://www.instagram.com/salzerjame/",
+  "John Layton": "https://www.instagram.com/john_layton7/",
+  "Brothers Wash and Dry": "https://www.instagram.com/brotherswashanddry/",
+  "Daniel Brandon (Daan Hutting)": "https://www.instagram.com/daniel.brandon.ams/",
+  "Daniel Sofer דניאל סופר": "https://www.instagram.com/danny_boy_jack/",
+  "Josh Smith": "https://www.instagram.com/ipromiseimnotasloth/",
+  "Lucas Washington": "https://www.instagram.com/lucas_wash/",
+  "Luke David Foster": "https://www.instagram.com/lukedavidfoster/",
+  "Michael Pezzuto": "https://www.instagram.com/michael.pezzuto/",
+  "Sydney Paige": "https://www.instagram.com/the.feral.feline/",
+  "Sampson Dahl": "https://www.instagram.com/sampson.dhw/",
+};
+
+function CreditName({ name }: { name: string }) {
+  const href = creditInstagram[name];
+  if (!href) return name;
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="hover:text-pink focus-visible:text-pink transition-colors"
+    >
+      {name}
+    </a>
+  );
+}
 
 const soundtrackTracks = [
   "Lenny Waltz",
@@ -58,9 +87,10 @@ export default function Home() {
             <div id="watch" className="scroll-mt-28">
               <Trailer
                 youTubeId="6EGvedCnnR4"
-                still={publicAsset(film.aboutStill.src)}
-                stillAlt={film.aboutStill.alt}
+                still={null}
+                stillAlt=""
                 filmTitle={film.title}
+                videoTitle="KILL THE PAINTING | OFFICIAL TRAILER"
               />
             </div>
 
@@ -237,7 +267,9 @@ export default function Home() {
                     <div key={role}>
                       <dt className="caps text-haze text-[0.65rem]">{role}</dt>
                       <dd className="text-bone mt-0.5 text-[1rem] leading-snug">
-                        <bdi>{name}</bdi>
+                        <bdi>
+                          <CreditName name={name} />
+                        </bdi>
                       </dd>
                     </div>
                   ))}
@@ -246,13 +278,13 @@ export default function Home() {
                   <div>
                     <dt className="caps text-haze text-[0.65rem]">Recorded by</dt>
                     <dd className="text-bone mt-0.5 text-[1rem] leading-snug">
-                      Sampson Dahl
+                      <CreditName name="Sampson Dahl" />
                     </dd>
                   </div>
                   <div>
                     <dt className="caps text-haze text-[0.65rem]">At</dt>
                     <dd className="text-bone mt-0.5 text-[1rem] leading-snug">
-                      Brothers Wash and Dry,
+                      <CreditName name="Brothers Wash and Dry" />,
                       <br />
                       Ridgewood, Queens, NY.
                     </dd>
@@ -315,7 +347,9 @@ export default function Home() {
                     className="grid grid-cols-[13rem_1fr] gap-x-5 gap-y-1 max-[30rem]:grid-cols-1"
                   >
                     <dt className="caps text-haze pt-1 text-[0.66rem]">{credit.role}</dt>
-                    <dd className="text-bone m-0 text-[1.05rem]">{credit.name}</dd>
+                    <dd className="text-bone m-0 text-[1.05rem]">
+                      <CreditName name={credit.name} />
+                    </dd>
                   </div>
                 ))}
               </dl>
@@ -327,7 +361,9 @@ export default function Home() {
                     className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-x-5 sm:grid-cols-[13rem_1fr]"
                   >
                     <dt className="text-haze text-[1.05rem]">{member.character}</dt>
-                    <dd className="text-bone m-0 text-[1.05rem]">{member.actor}</dd>
+                    <dd className="text-bone m-0 text-[1.05rem]">
+                      <CreditName name={member.actor} />
+                    </dd>
                   </div>
                 ))}
               </dl>

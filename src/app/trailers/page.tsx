@@ -1,3 +1,4 @@
+import { ClassicFrame } from "@/components/ClassicFrame";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Trailer } from "@/components/Trailer";
@@ -27,27 +28,17 @@ export default function TrailersPage() {
           >
             {`"Please Release Me" | Date Announcement Teaser`}
           </h2>
-          <div className="@container mx-auto w-full max-w-[24rem] bg-white">
-            <div className="px-[2.565%] pt-[2.169%]">
-              <div className="relative">
-                <Trailer
-                  youTubeId="DVgcdMSuCLI"
-                  still={null}
-                  stillAlt="Please Release Me teaser thumbnail"
-                  filmTitle={film.title}
-                  videoTitle={`"Please Release Me" | Date Announcement Teaser`}
-                  portrait
-                  autoPlay
-                />
-                <p className="pointer-events-none absolute inset-x-0 bottom-[0.8cqw] text-center font-[Arial,sans-serif] text-[4cqw] leading-none font-bold text-white">
-                  starring Michael Pezzuto
-                </p>
-              </div>
-            </div>
-            <p className="flex h-[4.56cqw] items-start justify-center text-center font-[Arial,sans-serif] text-[4cqw] leading-[1.1] font-bold text-black">
-              a film by Luke David Foster
-            </p>
-          </div>
+          <ClassicFrame>
+            <Trailer
+              youTubeId="DVgcdMSuCLI"
+              still={null}
+              stillAlt="Please Release Me teaser thumbnail"
+              filmTitle={film.title}
+              videoTitle={`"Please Release Me" | Date Announcement Teaser`}
+              portrait
+              autoPlay
+            />
+          </ClassicFrame>
         </section>
         <section aria-labelledby="official-trailer">
           <h2 id="official-trailer" className="caps text-bone mb-6 text-[0.74rem]">
