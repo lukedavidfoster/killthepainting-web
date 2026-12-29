@@ -65,6 +65,9 @@ export default function TrailersPage() {
           <h2 id="release-teaser" className="caps text-bone mb-6 text-[0.74rem]">
             RELEASE ANNOUNCEMENT TEASER - NOVEMBER 2026
           </h2>
+          <h3 className="font-display text-pink mb-8 text-center text-3xl leading-tight sm:text-4xl lg:text-5xl">
+            TWO YEARS IN THE MAKING.
+          </h3>
           <Trailer
             youTubeId="CM-RmHYANlE"
             still={null}
@@ -72,6 +75,14 @@ export default function TrailersPage() {
             filmTitle={film.title}
             videoTitle="RELEASE ANNOUNCEMENT TEASER - NOVEMBER 2026"
           />
+          <p className="mt-16 text-center">
+            <Link
+              href="/behind-the-scenes"
+              className="caps text-haze hover:text-pink text-[0.82rem] underline underline-offset-4 transition-colors"
+            >
+              (WATCH THE BEHIND THE SCENES)
+            </Link>
+          </p>
         </section>
         <section aria-labelledby="i-cant-paint-teaser">
           <h2 id="i-cant-paint-teaser" className="caps text-bone mb-6 text-[0.74rem]">

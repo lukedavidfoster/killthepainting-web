@@ -87,7 +87,7 @@ export const film = {
     },
     {
       src: "/images/goodbye-lenny/05-final.png",
-      alt: "Lenny grinning, December 20, 2026",
+      alt: "Lenny grinning, December 24, 2026",
     },
   ],
 

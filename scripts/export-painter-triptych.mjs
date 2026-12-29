@@ -22,7 +22,7 @@ const placements = JSON.parse(
     const text = [
       "a film by Luke David Foster",
       "starring Michael Pezzuto",
-      "December 20, 2026",
+      "December 24, 2026",
     ][index];
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="816" height="1446" viewBox="0 0 816 1446"><rect width="816" height="1446" fill="white"/><svg x="3" y="3" width="810" height="1440" overflow="hidden"><image width="810" height="1440" preserveAspectRatio="${name === "01" ? "xMidYMid" : "xMidYMin"} slice" href="data:image/jpeg;base64,${photo}"/></svg>${layer}<text x="408" y="${name === "05" ? 1384 : 1396}" fill="white" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="400">${text}</text></svg>`;
     const png = await sharp(Buffer.from(svg), { density: 216 })
