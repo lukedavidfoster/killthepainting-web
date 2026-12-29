@@ -352,7 +352,7 @@ export default function Home() {
               <SectionLabel>Contact</SectionLabel>
               <a
                 href={`mailto:${email}`}
-                className="text-bone hover:text-pink text-[1.3rem] transition-colors"
+                className="text-pink hover:text-bone text-lg break-all transition-colors sm:text-[1.3rem]"
               >
                 {email}
               </a>

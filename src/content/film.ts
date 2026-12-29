@@ -143,10 +143,10 @@ export const film = {
     soundtrack:
       "https://lukedavidfoster.bandcamp.com/album/kill-the-painting-original-soundtrack",
     /**
-     * Set this to publish the contact section. While it is empty the section,
-     * its navigation entry, and the screener link are all left off the page.
+     * Set this to publish the contact section. While it is empty the section and
+     * its navigation entry are both left off the page.
      */
-    contactEmail: "",
+    contactEmail: "contact@killthepainting.com",
   },
 
   /** Canonical origin, no trailing slash. Set once the domain is live. */
