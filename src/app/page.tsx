@@ -375,7 +375,7 @@ export default function Home() {
           {email && (
             <a
               href={`mailto:${email}`}
-              className="text-bone hover:text-pink tracking-normal normal-case transition-colors"
+              className="text-bone hover:text-pink text-sm tracking-normal normal-case transition-colors"
             >
               {email}
             </a>
