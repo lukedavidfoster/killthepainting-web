@@ -64,7 +64,7 @@ export default function Home() {
               />
             </div>
 
-            <div className="max-w-[34rem]">
+            <div className="@container max-w-[34rem] min-w-0">
               <h2 className="caps text-pink text-[0.82rem] leading-[1.8]">
                 {film.aboutHeading}
               </h2>
@@ -111,6 +111,25 @@ export default function Home() {
                   </svg>
                 </a>
               </div>
+              <nav
+                aria-label="Explore the film"
+                className="text-pink mt-4 flex items-center justify-between gap-2 overflow-x-auto [font-family:var(--font-ui)] text-[clamp(0.5625rem,3cqw,0.75rem)] font-medium whitespace-nowrap uppercase @[26rem]:tracking-widest"
+              >
+                {[
+                  ["Watch more trailers", "/trailers"],
+                  ["Merch", "#merch"],
+                  ["Soundtrack", "#soundtrack"],
+                  ["Posters", "#posters"],
+                ].map(([label, href]) => (
+                  <Link
+                    key={href}
+                    href={href}
+                    className="hover:text-bone py-3 transition-colors"
+                  >
+                    {label}
+                  </Link>
+                ))}
+              </nav>
             </div>
           </div>
         </section>
