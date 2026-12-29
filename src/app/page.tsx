@@ -364,21 +364,21 @@ export default function Home() {
         </section>
       </main>
 
-      <footer id="contact" className="border-t border-white/8">
+      <footer id="contact" className="caps border-t border-white/8 text-[0.66rem]">
         <div className="mx-auto flex max-w-[82rem] flex-col gap-8 px-6 py-16 sm:px-10 lg:flex-row lg:items-end lg:justify-between lg:px-16">
           {email && (
-            <div>
-              <SectionLabel>Contact</SectionLabel>
+            <p className="text-pink">
+              CONTACT <span aria-hidden="true">|</span>{" "}
               <a
                 href={`mailto:${email}`}
-                className="text-pink hover:text-bone text-lg break-all transition-colors sm:text-[1.3rem]"
+                className="hover:text-bone tracking-normal normal-case transition-colors"
               >
                 {email}
               </a>
-            </div>
+            </p>
           )}
 
-          <p className="caps text-haze text-[0.66rem]">
+          <p className="text-haze">
             &copy; {film.year} {film.title}
           </p>
         </div>
