@@ -1,123 +1,98 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
-import { film } from "@/content/film";
 
-export const alt = `${film.title} — a film`;
+export const alt =
+  "Kill the Painting — starring Michael Pezzuto, a film by Luke David Foster";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-const NIGHT = "#0b0b0d";
-const PINK = "#f67fdd";
-const PLATE = "#1f7f99";
-const HAZE = "#9b9699";
-const BONE = "#f0ebe6";
-
-/** Pulls one Google font file so the card uses the same face as the page. */
-async function displayFont(text: string) {
-  try {
-    const css = await fetch(
-      `https://fonts.googleapis.com/css2?family=Archivo+Black&text=${encodeURIComponent(text)}`,
-      { headers: { "User-Agent": "Mozilla/5.0" } },
-    ).then((r) => r.text());
-    const url = css.match(/src: url\((\S+?)\) format/)?.[1];
-    if (!url) return null;
-    return await fetch(url).then((r) => r.arrayBuffer());
-  } catch {
-    return null;
-  }
-}
-
-async function dataUrl(src: string, mime: string) {
-  try {
-    const file = await readFile(path.join(process.cwd(), "public", src));
-    return `data:${mime};base64,${file.toString("base64")}`;
-  } catch {
-    return null;
-  }
+async function artwork(file: string) {
+  const bytes = await readFile(path.join(process.cwd(), "public/images", file));
+  return "data:image/png;base64," + bytes.toString("base64");
 }
 
 export default async function Image() {
-  const words = ["KILL", "THE", "PAINTING"];
-  const [font, poster] = await Promise.all([
-    displayFont(words.join("")),
-    dataUrl(film.poster.src, "image/jpeg"),
+  const [still, logo] = await Promise.all([
+    artwork("movie-stills/06.png"),
+    artwork("title-treatment.png"),
   ]);
-
-  // The off-register plate: a teal copy of the words sitting behind the pink.
-  const plate = (color: string, dx: number, dy: number) => (
-    <div
-      style={{
-        position: "absolute",
-        left: dx,
-        top: dy,
-        display: "flex",
-        flexDirection: "column",
-        color,
-        fontFamily: font ? "Archivo Black" : "sans-serif",
-        fontSize: 104,
-        lineHeight: 1.02,
-        letterSpacing: "-0.015em",
-      }}
-    >
-      {words.map((word) => (
-        <span key={word}>{word}</span>
-      ))}
-    </div>
-  );
 
   return new ImageResponse(
     <div
       style={{
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
         width: "100%",
         height: "100%",
-        display: "flex",
-        background: NIGHT,
-        color: BONE,
+        background: "white",
+        padding: 7,
+        paddingBottom: 0,
+        fontSize: 32,
       }}
     >
-      {poster ? (
-        <img
-          src={poster}
-          alt=""
-          width={420}
-          height={630}
-          style={{ objectFit: "cover" }}
-        />
-      ) : null}
-
       <div
         style={{
-          flex: 1,
           display: "flex",
-          flexDirection: "column",
+          position: "relative",
+          width: 1186,
+          height: 578,
+          overflow: "hidden",
+          alignItems: "center",
           justifyContent: "center",
-          padding: "0 72px",
         }}
       >
+        <img
+          alt=""
+          src={still}
+          width={1186}
+          height={667}
+          style={{ position: "absolute", top: -44, left: 0 }}
+        />
         <div
-          style={{ display: "flex", position: "relative", height: 330, width: "100%" }}
+          style={{
+            position: "absolute",
+            inset: 0,
+            width: "100%",
+            height: "100%",
+            backgroundImage:
+              "linear-gradient(to right, rgba(0,0,0,0.4), transparent 60%)",
+          }}
+        />
+        <img
+          alt=""
+          src={logo}
+          width={463}
+          height={454}
+          style={{ position: "absolute", left: 59, top: 62 }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            bottom: 0,
+            width: "100%",
+            height: 115,
+            backgroundImage: "linear-gradient(to bottom, transparent, rgba(0,0,0,0.58))",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            bottom: 0,
+            height: 45,
+            display: "flex",
+            alignItems: "center",
+            color: "white",
+          }}
         >
-          {plate(PLATE, 8, 9)}
-          {plate(PINK, 0, 0)}
-        </div>
-
-        {!film.tagline.startsWith("TODO") && (
-          <div style={{ display: "flex", fontSize: 26, color: BONE, maxWidth: 580 }}>
-            {film.tagline}
-          </div>
-        )}
-
-        <div style={{ display: "flex", marginTop: 22, fontSize: 20, color: HAZE }}>
-          {film.year}
+          starring Michael Pezzuto
         </div>
       </div>
+      <div style={{ display: "flex", height: 45, alignItems: "center", color: "black" }}>
+        a film by Luke David Foster
+      </div>
     </div>,
-    {
-      ...size,
-      fonts: font
-        ? [{ name: "Archivo Black", data: font, style: "normal" as const }]
-        : [],
-    },
+    size,
   );
 }

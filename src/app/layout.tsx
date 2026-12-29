@@ -46,6 +46,7 @@ const bodoni = Bodoni_Moda({
   display: "swap",
 });
 
+const shareDescription = `${film.tagline} Watch the full film free on YouTube.`;
 export const metadata: Metadata = {
   metadataBase: new URL(film.siteUrl),
   title: {
@@ -57,8 +58,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "video.movie",
     siteName: film.title,
-    title: film.title,
-    description: film.tagline,
+    title: `${film.title} (${film.year})`,
+    description: shareDescription,
     url: "/",
   },
   twitter: { card: "summary_large_image" },
