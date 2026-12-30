@@ -2,7 +2,6 @@
 
 import { useRef, useState } from "react";
 import { ContactButton } from "@/components/ContactButton";
-import Image from "next/image";
 import Link from "next/link";
 import { film, sections } from "@/content/film";
 
@@ -142,7 +141,19 @@ export function Nav() {
               aria-label="Kill the Painting home"
               onClick={() => setOpen(false)}
             >
-              <Image src="/icon.svg" alt="" width={36} height={36} className="m-1" />
+              <svg aria-hidden="true" width="44" height="44" viewBox="0 0 64 64">
+                <svg
+                  x="15"
+                  y="8"
+                  width="34"
+                  height="48"
+                  viewBox="7 65 297 684"
+                  preserveAspectRatio="none"
+                  overflow="hidden"
+                >
+                  <image href={film.titleArtwork.src} width="1217" height="1194" />
+                </svg>
+              </svg>
             </Link>
           )}
         </div>
