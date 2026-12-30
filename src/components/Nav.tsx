@@ -110,7 +110,30 @@ export function Nav() {
     >
       <div className="mx-auto grid w-full max-w-[82rem] grid-cols-[1fr_auto] items-center gap-y-3 lg:grid-cols-[1fr_auto_1fr]">
         <span className="hidden lg:block" aria-hidden="true" />
-        <div className="flex items-center gap-3 lg:hidden">
+        <div
+          className={`flex items-center lg:hidden ${open ? "col-span-2 justify-between" : ""}`}
+        >
+          {open && (
+            <Link
+              href="/#top"
+              aria-label="Kill the Painting home"
+              onClick={() => setOpen(false)}
+            >
+              <svg aria-hidden="true" width="44" height="44" viewBox="0 0 64 64">
+                <svg
+                  x="0"
+                  y="8"
+                  width="34"
+                  height="48"
+                  viewBox="7 65 297 684"
+                  preserveAspectRatio="none"
+                  overflow="hidden"
+                >
+                  <image href={film.titleArtwork.src} width="1217" height="1194" />
+                </svg>
+              </svg>
+            </Link>
+          )}
           <button
             ref={toggle}
             type="button"
@@ -135,32 +158,11 @@ export function Nav() {
               />
             </svg>
           </button>
-          {open && (
-            <Link
-              href="/#top"
-              aria-label="Kill the Painting home"
-              onClick={() => setOpen(false)}
-            >
-              <svg aria-hidden="true" width="44" height="44" viewBox="0 0 64 64">
-                <svg
-                  x="15"
-                  y="8"
-                  width="34"
-                  height="48"
-                  viewBox="7 65 297 684"
-                  preserveAspectRatio="none"
-                  overflow="hidden"
-                >
-                  <image href={film.titleArtwork.src} width="1217" height="1194" />
-                </svg>
-              </svg>
-            </Link>
-          )}
         </div>
         <ul
           id="navigation-links"
           onClick={() => setOpen(false)}
-          className={`${open ? "flex" : "hidden"} col-span-2 row-start-2 flex-col items-start gap-5 border-t border-white/8 pt-5 pb-2 lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:flex lg:flex-row lg:flex-wrap lg:items-center lg:justify-center lg:gap-x-10 lg:gap-y-2 lg:border-0 lg:p-0`}
+          className={`${open ? "flex" : "hidden"} col-span-2 row-start-2 flex-col items-start gap-4 border-t border-white/8 pt-5 pb-2 lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:flex lg:flex-row lg:flex-wrap lg:items-center lg:justify-center lg:gap-x-10 lg:gap-y-2 lg:border-0 lg:p-0`}
         >
           {shown.map((section) => (
             <li
@@ -169,7 +171,7 @@ export function Nav() {
                 !mobileSections.has(section.id)
                   ? "hidden lg:block"
                   : section.id === "watch-the-movie"
-                    ? "max-lg:[&>a]:text-pink max-lg:mb-3"
+                    ? "max-lg:[&>a]:text-pink max-lg:mb-2"
                     : undefined
               }
             >
@@ -198,7 +200,9 @@ export function Nav() {
         </ul>
 
         {live.length > 0 && (
-          <ul className="col-start-2 row-start-1 flex items-center justify-end gap-5 lg:col-start-3">
+          <ul
+            className={`col-start-2 row-start-1 items-center justify-end gap-5 lg:col-start-3 lg:flex ${open ? "hidden" : "flex"}`}
+          >
             {live.map((social) => (
               <li key={social.key}>
                 <a
