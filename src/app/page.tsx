@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Hero } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
+import { ContactButton } from "@/components/ContactButton";
 import Link from "next/link";
 import { Trailer } from "@/components/Trailer";
 import { film } from "@/content/film";
@@ -406,12 +407,7 @@ export default function Home() {
       <footer id="contact" className="caps border-t border-white/8 text-[0.66rem]">
         <div className="mx-auto flex max-w-[82rem] flex-col items-start gap-1 px-6 py-16 sm:px-10 lg:px-16">
           {email && (
-            <a
-              href={`mailto:${email}`}
-              className="text-bone hover:text-pink text-sm tracking-normal normal-case transition-colors"
-            >
-              {email}
-            </a>
+            <ContactButton className="text-bone hover:text-pink text-sm tracking-normal normal-case transition-colors" />
           )}
 
           <p className="text-haze">
