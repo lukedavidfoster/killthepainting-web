@@ -142,7 +142,7 @@ export function Nav() {
               aria-label="Kill the Painting home"
               onClick={() => setOpen(false)}
             >
-              <Image src={film.titleArtwork.src} alt="" width={44} height={43} />
+              <Image src="/icon.svg" alt="" width={36} height={36} className="m-1" />
             </Link>
           )}
         </div>
